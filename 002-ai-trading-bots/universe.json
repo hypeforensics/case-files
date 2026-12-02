@@ -1,0 +1,6032 @@
+{
+"sp500": [
+{
+"t": "MMM",
+"s": "Industrials"
+},
+{
+"t": "AOS",
+"s": "Industrials"
+},
+{
+"t": "ABT",
+"s": "Health Care"
+},
+{
+"t": "ABBV",
+"s": "Health Care"
+},
+{
+"t": "ACN",
+"s": "Information Technology"
+},
+{
+"t": "ADBE",
+"s": "Information Technology"
+},
+{
+"t": "AMD",
+"s": "Information Technology"
+},
+{
+"t": "AES",
+"s": "Utilities"
+},
+{
+"t": "AFL",
+"s": "Financials"
+},
+{
+"t": "A",
+"s": "Health Care"
+},
+{
+"t": "APD",
+"s": "Materials"
+},
+{
+"t": "ABNB",
+"s": "Consumer Discretionary"
+},
+{
+"t": "AKAM",
+"s": "Information Technology"
+},
+{
+"t": "ALB",
+"s": "Materials"
+},
+{
+"t": "ARE",
+"s": "Real Estate"
+},
+{
+"t": "ALGN",
+"s": "Health Care"
+},
+{
+"t": "ALLE",
+"s": "Industrials"
+},
+{
+"t": "LNT",
+"s": "Utilities"
+},
+{
+"t": "ALL",
+"s": "Financials"
+},
+{
+"t": "GOOGL",
+"s": "Communication Services"
+},
+{
+"t": "GOOG",
+"s": "Communication Services"
+},
+{
+"t": "MO",
+"s": "Consumer Staples"
+},
+{
+"t": "AMZN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "AMCR",
+"s": "Materials"
+},
+{
+"t": "AEE",
+"s": "Utilities"
+},
+{
+"t": "AEP",
+"s": "Utilities"
+},
+{
+"t": "AXP",
+"s": "Financials"
+},
+{
+"t": "AIG",
+"s": "Financials"
+},
+{
+"t": "AMT",
+"s": "Real Estate"
+},
+{
+"t": "AWK",
+"s": "Utilities"
+},
+{
+"t": "AMP",
+"s": "Financials"
+},
+{
+"t": "AME",
+"s": "Industrials"
+},
+{
+"t": "AMGN",
+"s": "Health Care"
+},
+{
+"t": "APH",
+"s": "Information Technology"
+},
+{
+"t": "ADI",
+"s": "Information Technology"
+},
+{
+"t": "AON",
+"s": "Financials"
+},
+{
+"t": "APA",
+"s": "Energy"
+},
+{
+"t": "APO",
+"s": "Financials"
+},
+{
+"t": "AAPL",
+"s": "Information Technology"
+},
+{
+"t": "AMAT",
+"s": "Information Technology"
+},
+{
+"t": "APP",
+"s": "Communication Services"
+},
+{
+"t": "APTV",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ACGL",
+"s": "Financials"
+},
+{
+"t": "ADM",
+"s": "Consumer Staples"
+},
+{
+"t": "ARES",
+"s": "Financials"
+},
+{
+"t": "ANET",
+"s": "Information Technology"
+},
+{
+"t": "AJG",
+"s": "Financials"
+},
+{
+"t": "AIZ",
+"s": "Financials"
+},
+{
+"t": "T",
+"s": "Communication Services"
+},
+{
+"t": "ATO",
+"s": "Utilities"
+},
+{
+"t": "ADSK",
+"s": "Information Technology"
+},
+{
+"t": "ADP",
+"s": "Industrials"
+},
+{
+"t": "AZO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "AVY",
+"s": "Materials"
+},
+{
+"t": "AXON",
+"s": "Industrials"
+},
+{
+"t": "BKR",
+"s": "Energy"
+},
+{
+"t": "BALL",
+"s": "Materials"
+},
+{
+"t": "BAC",
+"s": "Financials"
+},
+{
+"t": "BAX",
+"s": "Health Care"
+},
+{
+"t": "BDX",
+"s": "Health Care"
+},
+{
+"t": "BRK-B",
+"s": "Financials"
+},
+{
+"t": "BBY",
+"s": "Consumer Discretionary"
+},
+{
+"t": "TECH",
+"s": "Health Care"
+},
+{
+"t": "BIIB",
+"s": "Health Care"
+},
+{
+"t": "BLK",
+"s": "Financials"
+},
+{
+"t": "BX",
+"s": "Financials"
+},
+{
+"t": "XYZ",
+"s": "Financials"
+},
+{
+"t": "BE",
+"s": "Industrials"
+},
+{
+"t": "BNY",
+"s": "Financials"
+},
+{
+"t": "BA",
+"s": "Industrials"
+},
+{
+"t": "BKNG",
+"s": "Consumer Discretionary"
+},
+{
+"t": "BSX",
+"s": "Health Care"
+},
+{
+"t": "BMY",
+"s": "Health Care"
+},
+{
+"t": "AVGO",
+"s": "Information Technology"
+},
+{
+"t": "BR",
+"s": "Industrials"
+},
+{
+"t": "BRO",
+"s": "Financials"
+},
+{
+"t": "BF-B",
+"s": "Consumer Staples"
+},
+{
+"t": "BG",
+"s": "Consumer Staples"
+},
+{
+"t": "BXP",
+"s": "Real Estate"
+},
+{
+"t": "CHRW",
+"s": "Industrials"
+},
+{
+"t": "CDNS",
+"s": "Information Technology"
+},
+{
+"t": "CPT",
+"s": "Real Estate"
+},
+{
+"t": "COF",
+"s": "Financials"
+},
+{
+"t": "CAH",
+"s": "Health Care"
+},
+{
+"t": "CCL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CARR",
+"s": "Industrials"
+},
+{
+"t": "CVNA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CASY",
+"s": "Consumer Staples"
+},
+{
+"t": "CAT",
+"s": "Industrials"
+},
+{
+"t": "CBOE",
+"s": "Financials"
+},
+{
+"t": "CBRE",
+"s": "Real Estate"
+},
+{
+"t": "CDW",
+"s": "Information Technology"
+},
+{
+"t": "COR",
+"s": "Health Care"
+},
+{
+"t": "CNC",
+"s": "Health Care"
+},
+{
+"t": "CNP",
+"s": "Utilities"
+},
+{
+"t": "CF",
+"s": "Materials"
+},
+{
+"t": "CRL",
+"s": "Health Care"
+},
+{
+"t": "SCHW",
+"s": "Financials"
+},
+{
+"t": "CHTR",
+"s": "Communication Services"
+},
+{
+"t": "CVX",
+"s": "Energy"
+},
+{
+"t": "CMG",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CB",
+"s": "Financials"
+},
+{
+"t": "CHD",
+"s": "Consumer Staples"
+},
+{
+"t": "CIEN",
+"s": "Information Technology"
+},
+{
+"t": "CI",
+"s": "Health Care"
+},
+{
+"t": "CINF",
+"s": "Financials"
+},
+{
+"t": "CTAS",
+"s": "Industrials"
+},
+{
+"t": "CSCO",
+"s": "Information Technology"
+},
+{
+"t": "C",
+"s": "Financials"
+},
+{
+"t": "CFG",
+"s": "Financials"
+},
+{
+"t": "CLX",
+"s": "Consumer Staples"
+},
+{
+"t": "CME",
+"s": "Financials"
+},
+{
+"t": "CMS",
+"s": "Utilities"
+},
+{
+"t": "KO",
+"s": "Consumer Staples"
+},
+{
+"t": "CTSH",
+"s": "Information Technology"
+},
+{
+"t": "COHR",
+"s": "Information Technology"
+},
+{
+"t": "COIN",
+"s": "Financials"
+},
+{
+"t": "CL",
+"s": "Consumer Staples"
+},
+{
+"t": "CMCSA",
+"s": "Communication Services"
+},
+{
+"t": "FIX",
+"s": "Industrials"
+},
+{
+"t": "COP",
+"s": "Energy"
+},
+{
+"t": "ED",
+"s": "Utilities"
+},
+{
+"t": "STZ",
+"s": "Consumer Staples"
+},
+{
+"t": "CEG",
+"s": "Utilities"
+},
+{
+"t": "COO",
+"s": "Health Care"
+},
+{
+"t": "CPRT",
+"s": "Industrials"
+},
+{
+"t": "GLW",
+"s": "Information Technology"
+},
+{
+"t": "CPAY",
+"s": "Financials"
+},
+{
+"t": "CSGP",
+"s": "Real Estate"
+},
+{
+"t": "COST",
+"s": "Consumer Staples"
+},
+{
+"t": "CRH",
+"s": "Materials"
+},
+{
+"t": "CRWD",
+"s": "Information Technology"
+},
+{
+"t": "CCI",
+"s": "Real Estate"
+},
+{
+"t": "CSX",
+"s": "Industrials"
+},
+{
+"t": "CMI",
+"s": "Industrials"
+},
+{
+"t": "CVS",
+"s": "Health Care"
+},
+{
+"t": "DHR",
+"s": "Health Care"
+},
+{
+"t": "DRI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DDOG",
+"s": "Information Technology"
+},
+{
+"t": "DVA",
+"s": "Health Care"
+},
+{
+"t": "DECK",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DE",
+"s": "Industrials"
+},
+{
+"t": "DELL",
+"s": "Information Technology"
+},
+{
+"t": "DAL",
+"s": "Industrials"
+},
+{
+"t": "DVN",
+"s": "Energy"
+},
+{
+"t": "DXCM",
+"s": "Health Care"
+},
+{
+"t": "FANG",
+"s": "Energy"
+},
+{
+"t": "DLR",
+"s": "Real Estate"
+},
+{
+"t": "DG",
+"s": "Consumer Staples"
+},
+{
+"t": "DLTR",
+"s": "Consumer Staples"
+},
+{
+"t": "D",
+"s": "Utilities"
+},
+{
+"t": "DPZ",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DASH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DOV",
+"s": "Industrials"
+},
+{
+"t": "DOW",
+"s": "Materials"
+},
+{
+"t": "DHI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DTE",
+"s": "Utilities"
+},
+{
+"t": "DUK",
+"s": "Utilities"
+},
+{
+"t": "DD",
+"s": "Industrials"
+},
+{
+"t": "ETN",
+"s": "Industrials"
+},
+{
+"t": "EBAY",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ECHO",
+"s": "Communication Services"
+},
+{
+"t": "ECL",
+"s": "Materials"
+},
+{
+"t": "EIX",
+"s": "Utilities"
+},
+{
+"t": "EW",
+"s": "Health Care"
+},
+{
+"t": "ELV",
+"s": "Health Care"
+},
+{
+"t": "EME",
+"s": "Industrials"
+},
+{
+"t": "EMR",
+"s": "Industrials"
+},
+{
+"t": "ETR",
+"s": "Utilities"
+},
+{
+"t": "EOG",
+"s": "Energy"
+},
+{
+"t": "EQT",
+"s": "Energy"
+},
+{
+"t": "EFX",
+"s": "Industrials"
+},
+{
+"t": "EQIX",
+"s": "Real Estate"
+},
+{
+"t": "ERIE",
+"s": "Financials"
+},
+{
+"t": "ESS",
+"s": "Real Estate"
+},
+{
+"t": "EL",
+"s": "Consumer Staples"
+},
+{
+"t": "EG",
+"s": "Financials"
+},
+{
+"t": "EVRG",
+"s": "Utilities"
+},
+{
+"t": "P",
+"s": "Information Technology"
+},
+{
+"t": "ES",
+"s": "Utilities"
+},
+{
+"t": "EXC",
+"s": "Utilities"
+},
+{
+"t": "EXE",
+"s": "Energy"
+},
+{
+"t": "EXPE",
+"s": "Consumer Discretionary"
+},
+{
+"t": "EXPD",
+"s": "Industrials"
+},
+{
+"t": "EXR",
+"s": "Real Estate"
+},
+{
+"t": "XOM",
+"s": "Energy"
+},
+{
+"t": "FFIV",
+"s": "Information Technology"
+},
+{
+"t": "FDS",
+"s": "Financials"
+},
+{
+"t": "FICO",
+"s": "Information Technology"
+},
+{
+"t": "FAST",
+"s": "Industrials"
+},
+{
+"t": "FRT",
+"s": "Real Estate"
+},
+{
+"t": "FDX",
+"s": "Industrials"
+},
+{
+"t": "FDXF",
+"s": "Industrials"
+},
+{
+"t": "FERG",
+"s": "Industrials"
+},
+{
+"t": "FIS",
+"s": "Financials"
+},
+{
+"t": "FITB",
+"s": "Financials"
+},
+{
+"t": "FSLR",
+"s": "Information Technology"
+},
+{
+"t": "FE",
+"s": "Utilities"
+},
+{
+"t": "FISV",
+"s": "Financials"
+},
+{
+"t": "FLEX",
+"s": "Information Technology"
+},
+{
+"t": "F",
+"s": "Consumer Discretionary"
+},
+{
+"t": "FTNT",
+"s": "Information Technology"
+},
+{
+"t": "FTV",
+"s": "Industrials"
+},
+{
+"t": "FOXA",
+"s": "Communication Services"
+},
+{
+"t": "FOX",
+"s": "Communication Services"
+},
+{
+"t": "BEN",
+"s": "Financials"
+},
+{
+"t": "FCX",
+"s": "Materials"
+},
+{
+"t": "GRMN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "IT",
+"s": "Information Technology"
+},
+{
+"t": "GE",
+"s": "Industrials"
+},
+{
+"t": "GEHC",
+"s": "Health Care"
+},
+{
+"t": "GEV",
+"s": "Industrials"
+},
+{
+"t": "GEN",
+"s": "Information Technology"
+},
+{
+"t": "GNRC",
+"s": "Industrials"
+},
+{
+"t": "GD",
+"s": "Industrials"
+},
+{
+"t": "GIS",
+"s": "Consumer Staples"
+},
+{
+"t": "GM",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GPC",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GILD",
+"s": "Health Care"
+},
+{
+"t": "GPN",
+"s": "Financials"
+},
+{
+"t": "GL",
+"s": "Financials"
+},
+{
+"t": "GDDY",
+"s": "Information Technology"
+},
+{
+"t": "GS",
+"s": "Financials"
+},
+{
+"t": "HAL",
+"s": "Energy"
+},
+{
+"t": "HIG",
+"s": "Financials"
+},
+{
+"t": "HAS",
+"s": "Consumer Discretionary"
+},
+{
+"t": "HCA",
+"s": "Health Care"
+},
+{
+"t": "DOC",
+"s": "Real Estate"
+},
+{
+"t": "HSIC",
+"s": "Health Care"
+},
+{
+"t": "HSY",
+"s": "Consumer Staples"
+},
+{
+"t": "HPE",
+"s": "Information Technology"
+},
+{
+"t": "HLT",
+"s": "Consumer Discretionary"
+},
+{
+"t": "HD",
+"s": "Consumer Discretionary"
+},
+{
+"t": "HONA",
+"s": "Industrials"
+},
+{
+"t": "HON",
+"s": "Industrials"
+},
+{
+"t": "HRL",
+"s": "Consumer Staples"
+},
+{
+"t": "HST",
+"s": "Real Estate"
+},
+{
+"t": "HWM",
+"s": "Industrials"
+},
+{
+"t": "HPQ",
+"s": "Information Technology"
+},
+{
+"t": "HUBB",
+"s": "Industrials"
+},
+{
+"t": "HUM",
+"s": "Health Care"
+},
+{
+"t": "HBAN",
+"s": "Financials"
+},
+{
+"t": "HII",
+"s": "Industrials"
+},
+{
+"t": "IBM",
+"s": "Information Technology"
+},
+{
+"t": "IEX",
+"s": "Industrials"
+},
+{
+"t": "IDXX",
+"s": "Health Care"
+},
+{
+"t": "ITW",
+"s": "Industrials"
+},
+{
+"t": "ILMN",
+"s": "Health Care"
+},
+{
+"t": "INCY",
+"s": "Health Care"
+},
+{
+"t": "IR",
+"s": "Industrials"
+},
+{
+"t": "PODD",
+"s": "Health Care"
+},
+{
+"t": "INTC",
+"s": "Information Technology"
+},
+{
+"t": "IBKR",
+"s": "Financials"
+},
+{
+"t": "ICE",
+"s": "Financials"
+},
+{
+"t": "IFF",
+"s": "Materials"
+},
+{
+"t": "IP",
+"s": "Materials"
+},
+{
+"t": "INTU",
+"s": "Information Technology"
+},
+{
+"t": "ISRG",
+"s": "Health Care"
+},
+{
+"t": "IVZ",
+"s": "Financials"
+},
+{
+"t": "INVH",
+"s": "Real Estate"
+},
+{
+"t": "IQV",
+"s": "Health Care"
+},
+{
+"t": "IRM",
+"s": "Real Estate"
+},
+{
+"t": "JBHT",
+"s": "Industrials"
+},
+{
+"t": "JBL",
+"s": "Information Technology"
+},
+{
+"t": "JKHY",
+"s": "Financials"
+},
+{
+"t": "J",
+"s": "Industrials"
+},
+{
+"t": "JNJ",
+"s": "Health Care"
+},
+{
+"t": "JCI",
+"s": "Industrials"
+},
+{
+"t": "JPM",
+"s": "Financials"
+},
+{
+"t": "KDP",
+"s": "Consumer Staples"
+},
+{
+"t": "KEY",
+"s": "Financials"
+},
+{
+"t": "KEYS",
+"s": "Information Technology"
+},
+{
+"t": "KMB",
+"s": "Consumer Staples"
+},
+{
+"t": "KIM",
+"s": "Real Estate"
+},
+{
+"t": "KMI",
+"s": "Energy"
+},
+{
+"t": "KKR",
+"s": "Financials"
+},
+{
+"t": "KLAC",
+"s": "Information Technology"
+},
+{
+"t": "KHC",
+"s": "Consumer Staples"
+},
+{
+"t": "KR",
+"s": "Consumer Staples"
+},
+{
+"t": "LHX",
+"s": "Industrials"
+},
+{
+"t": "LH",
+"s": "Health Care"
+},
+{
+"t": "LRCX",
+"s": "Information Technology"
+},
+{
+"t": "LVS",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LDOS",
+"s": "Industrials"
+},
+{
+"t": "LEN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LII",
+"s": "Industrials"
+},
+{
+"t": "LLY",
+"s": "Health Care"
+},
+{
+"t": "LIN",
+"s": "Materials"
+},
+{
+"t": "LYV",
+"s": "Communication Services"
+},
+{
+"t": "LMT",
+"s": "Industrials"
+},
+{
+"t": "L",
+"s": "Financials"
+},
+{
+"t": "LOW",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LULU",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LITE",
+"s": "Information Technology"
+},
+{
+"t": "LYB",
+"s": "Materials"
+},
+{
+"t": "MTB",
+"s": "Financials"
+},
+{
+"t": "MPC",
+"s": "Energy"
+},
+{
+"t": "MAR",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MRSH",
+"s": "Financials"
+},
+{
+"t": "MLM",
+"s": "Materials"
+},
+{
+"t": "MRVL",
+"s": "Information Technology"
+},
+{
+"t": "MAS",
+"s": "Industrials"
+},
+{
+"t": "MA",
+"s": "Financials"
+},
+{
+"t": "MKC",
+"s": "Consumer Staples"
+},
+{
+"t": "MCD",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MCK",
+"s": "Health Care"
+},
+{
+"t": "MDT",
+"s": "Health Care"
+},
+{
+"t": "MRK",
+"s": "Health Care"
+},
+{
+"t": "META",
+"s": "Communication Services"
+},
+{
+"t": "MET",
+"s": "Financials"
+},
+{
+"t": "MTD",
+"s": "Health Care"
+},
+{
+"t": "MGM",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MCHP",
+"s": "Information Technology"
+},
+{
+"t": "MU",
+"s": "Information Technology"
+},
+{
+"t": "MSFT",
+"s": "Information Technology"
+},
+{
+"t": "MAA",
+"s": "Real Estate"
+},
+{
+"t": "MRNA",
+"s": "Health Care"
+},
+{
+"t": "MDLZ",
+"s": "Consumer Staples"
+},
+{
+"t": "MPWR",
+"s": "Information Technology"
+},
+{
+"t": "MNST",
+"s": "Consumer Staples"
+},
+{
+"t": "MCO",
+"s": "Financials"
+},
+{
+"t": "MS",
+"s": "Financials"
+},
+{
+"t": "MOS",
+"s": "Materials"
+},
+{
+"t": "MSI",
+"s": "Information Technology"
+},
+{
+"t": "MSCI",
+"s": "Financials"
+},
+{
+"t": "NDAQ",
+"s": "Financials"
+},
+{
+"t": "NTAP",
+"s": "Information Technology"
+},
+{
+"t": "NFLX",
+"s": "Communication Services"
+},
+{
+"t": "NEM",
+"s": "Materials"
+},
+{
+"t": "NWSA",
+"s": "Communication Services"
+},
+{
+"t": "NWS",
+"s": "Communication Services"
+},
+{
+"t": "NEE",
+"s": "Utilities"
+},
+{
+"t": "NKE",
+"s": "Consumer Discretionary"
+},
+{
+"t": "NI",
+"s": "Utilities"
+},
+{
+"t": "NDSN",
+"s": "Industrials"
+},
+{
+"t": "NSC",
+"s": "Industrials"
+},
+{
+"t": "NTRS",
+"s": "Financials"
+},
+{
+"t": "NOC",
+"s": "Industrials"
+},
+{
+"t": "NCLH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "NRG",
+"s": "Utilities"
+},
+{
+"t": "NUE",
+"s": "Materials"
+},
+{
+"t": "NVDA",
+"s": "Information Technology"
+},
+{
+"t": "NVR",
+"s": "Consumer Discretionary"
+},
+{
+"t": "NXPI",
+"s": "Information Technology"
+},
+{
+"t": "ORLY",
+"s": "Consumer Discretionary"
+},
+{
+"t": "OXY",
+"s": "Energy"
+},
+{
+"t": "OKTA",
+"s": "Information Technology"
+},
+{
+"t": "ODFL",
+"s": "Industrials"
+},
+{
+"t": "OMC",
+"s": "Communication Services"
+},
+{
+"t": "ON",
+"s": "Information Technology"
+},
+{
+"t": "OKE",
+"s": "Energy"
+},
+{
+"t": "ORCL",
+"s": "Information Technology"
+},
+{
+"t": "OTIS",
+"s": "Industrials"
+},
+{
+"t": "PCAR",
+"s": "Industrials"
+},
+{
+"t": "PKG",
+"s": "Materials"
+},
+{
+"t": "PLTR",
+"s": "Information Technology"
+},
+{
+"t": "PANW",
+"s": "Information Technology"
+},
+{
+"t": "PH",
+"s": "Industrials"
+},
+{
+"t": "PAYX",
+"s": "Industrials"
+},
+{
+"t": "PYPL",
+"s": "Financials"
+},
+{
+"t": "PNR",
+"s": "Industrials"
+},
+{
+"t": "PEP",
+"s": "Consumer Staples"
+},
+{
+"t": "PFE",
+"s": "Health Care"
+},
+{
+"t": "PCG",
+"s": "Utilities"
+},
+{
+"t": "PM",
+"s": "Consumer Staples"
+},
+{
+"t": "PSX",
+"s": "Energy"
+},
+{
+"t": "PNW",
+"s": "Utilities"
+},
+{
+"t": "PNC",
+"s": "Financials"
+},
+{
+"t": "PPG",
+"s": "Materials"
+},
+{
+"t": "PPL",
+"s": "Utilities"
+},
+{
+"t": "PFG",
+"s": "Financials"
+},
+{
+"t": "PG",
+"s": "Consumer Staples"
+},
+{
+"t": "PGR",
+"s": "Financials"
+},
+{
+"t": "PLD",
+"s": "Real Estate"
+},
+{
+"t": "PRU",
+"s": "Financials"
+},
+{
+"t": "PTC",
+"s": "Information Technology"
+},
+{
+"t": "PEG",
+"s": "Utilities"
+},
+{
+"t": "PSA",
+"s": "Real Estate"
+},
+{
+"t": "PHM",
+"s": "Consumer Discretionary"
+},
+{
+"t": "Q",
+"s": "Information Technology"
+},
+{
+"t": "QCOM",
+"s": "Information Technology"
+},
+{
+"t": "PWR",
+"s": "Industrials"
+},
+{
+"t": "DGX",
+"s": "Health Care"
+},
+{
+"t": "RL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "RJF",
+"s": "Financials"
+},
+{
+"t": "RDDT",
+"s": "Communication Services"
+},
+{
+"t": "O",
+"s": "Real Estate"
+},
+{
+"t": "REG",
+"s": "Real Estate"
+},
+{
+"t": "REGN",
+"s": "Health Care"
+},
+{
+"t": "RF",
+"s": "Financials"
+},
+{
+"t": "RSG",
+"s": "Industrials"
+},
+{
+"t": "RMD",
+"s": "Health Care"
+},
+{
+"t": "RVTY",
+"s": "Health Care"
+},
+{
+"t": "HOOD",
+"s": "Financials"
+},
+{
+"t": "ROK",
+"s": "Industrials"
+},
+{
+"t": "ROL",
+"s": "Industrials"
+},
+{
+"t": "ROP",
+"s": "Information Technology"
+},
+{
+"t": "ROST",
+"s": "Consumer Discretionary"
+},
+{
+"t": "RCL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "RTX",
+"s": "Industrials"
+},
+{
+"t": "SPGI",
+"s": "Financials"
+},
+{
+"t": "CRM",
+"s": "Information Technology"
+},
+{
+"t": "SNDK",
+"s": "Information Technology"
+},
+{
+"t": "SBAC",
+"s": "Real Estate"
+},
+{
+"t": "SLB",
+"s": "Energy"
+},
+{
+"t": "STX",
+"s": "Information Technology"
+},
+{
+"t": "SRE",
+"s": "Utilities"
+},
+{
+"t": "NOW",
+"s": "Information Technology"
+},
+{
+"t": "SHW",
+"s": "Materials"
+},
+{
+"t": "SPG",
+"s": "Real Estate"
+},
+{
+"t": "SKYD",
+"s": "Communication Services"
+},
+{
+"t": "SWKS",
+"s": "Information Technology"
+},
+{
+"t": "SJM",
+"s": "Consumer Staples"
+},
+{
+"t": "SW",
+"s": "Materials"
+},
+{
+"t": "SNA",
+"s": "Industrials"
+},
+{
+"t": "SOLV",
+"s": "Health Care"
+},
+{
+"t": "SO",
+"s": "Utilities"
+},
+{
+"t": "LUV",
+"s": "Industrials"
+},
+{
+"t": "SWK",
+"s": "Industrials"
+},
+{
+"t": "SBUX",
+"s": "Consumer Discretionary"
+},
+{
+"t": "STT",
+"s": "Financials"
+},
+{
+"t": "STLD",
+"s": "Materials"
+},
+{
+"t": "STE",
+"s": "Health Care"
+},
+{
+"t": "SYK",
+"s": "Health Care"
+},
+{
+"t": "SMCI",
+"s": "Information Technology"
+},
+{
+"t": "SYF",
+"s": "Financials"
+},
+{
+"t": "SNPS",
+"s": "Information Technology"
+},
+{
+"t": "SYY",
+"s": "Consumer Staples"
+},
+{
+"t": "TMUS",
+"s": "Communication Services"
+},
+{
+"t": "TROW",
+"s": "Financials"
+},
+{
+"t": "TTWO",
+"s": "Communication Services"
+},
+{
+"t": "TPR",
+"s": "Consumer Discretionary"
+},
+{
+"t": "TRGP",
+"s": "Energy"
+},
+{
+"t": "TGT",
+"s": "Consumer Staples"
+},
+{
+"t": "TEL",
+"s": "Information Technology"
+},
+{
+"t": "TDY",
+"s": "Information Technology"
+},
+{
+"t": "TER",
+"s": "Information Technology"
+},
+{
+"t": "TSLA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "TXN",
+"s": "Information Technology"
+},
+{
+"t": "TPL",
+"s": "Energy"
+},
+{
+"t": "TXT",
+"s": "Industrials"
+},
+{
+"t": "TMO",
+"s": "Health Care"
+},
+{
+"t": "TJX",
+"s": "Consumer Discretionary"
+},
+{
+"t": "TKO",
+"s": "Communication Services"
+},
+{
+"t": "TSCO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "TT",
+"s": "Industrials"
+},
+{
+"t": "TDG",
+"s": "Industrials"
+},
+{
+"t": "TRV",
+"s": "Financials"
+},
+{
+"t": "TRMB",
+"s": "Information Technology"
+},
+{
+"t": "TFC",
+"s": "Financials"
+},
+{
+"t": "TWLO",
+"s": "Information Technology"
+},
+{
+"t": "TYL",
+"s": "Information Technology"
+},
+{
+"t": "TSN",
+"s": "Consumer Staples"
+},
+{
+"t": "USB",
+"s": "Financials"
+},
+{
+"t": "UBER",
+"s": "Industrials"
+},
+{
+"t": "UDR",
+"s": "Real Estate"
+},
+{
+"t": "ULTA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "UNP",
+"s": "Industrials"
+},
+{
+"t": "UAL",
+"s": "Industrials"
+},
+{
+"t": "UPS",
+"s": "Industrials"
+},
+{
+"t": "URI",
+"s": "Industrials"
+},
+{
+"t": "UNH",
+"s": "Health Care"
+},
+{
+"t": "UHS",
+"s": "Health Care"
+},
+{
+"t": "VLO",
+"s": "Energy"
+},
+{
+"t": "VEEV",
+"s": "Health Care"
+},
+{
+"t": "VTR",
+"s": "Real Estate"
+},
+{
+"t": "VLTO",
+"s": "Industrials"
+},
+{
+"t": "VRSN",
+"s": "Information Technology"
+},
+{
+"t": "VRSK",
+"s": "Industrials"
+},
+{
+"t": "VZ",
+"s": "Communication Services"
+},
+{
+"t": "VRTX",
+"s": "Health Care"
+},
+{
+"t": "VRT",
+"s": "Industrials"
+},
+{
+"t": "VTRS",
+"s": "Health Care"
+},
+{
+"t": "VICI",
+"s": "Real Estate"
+},
+{
+"t": "V",
+"s": "Financials"
+},
+{
+"t": "VST",
+"s": "Utilities"
+},
+{
+"t": "VMRK",
+"s": "Real Estate"
+},
+{
+"t": "VMC",
+"s": "Materials"
+},
+{
+"t": "VYLR",
+"s": "Consumer Staples"
+},
+{
+"t": "WRB",
+"s": "Financials"
+},
+{
+"t": "GWW",
+"s": "Industrials"
+},
+{
+"t": "WAB",
+"s": "Industrials"
+},
+{
+"t": "WMT",
+"s": "Consumer Staples"
+},
+{
+"t": "DIS",
+"s": "Communication Services"
+},
+{
+"t": "WM",
+"s": "Industrials"
+},
+{
+"t": "WAT",
+"s": "Health Care"
+},
+{
+"t": "WEC",
+"s": "Utilities"
+},
+{
+"t": "WFC",
+"s": "Financials"
+},
+{
+"t": "WELL",
+"s": "Real Estate"
+},
+{
+"t": "WST",
+"s": "Health Care"
+},
+{
+"t": "WDC",
+"s": "Information Technology"
+},
+{
+"t": "WY",
+"s": "Real Estate"
+},
+{
+"t": "WSM",
+"s": "Consumer Discretionary"
+},
+{
+"t": "WMB",
+"s": "Energy"
+},
+{
+"t": "WTW",
+"s": "Financials"
+},
+{
+"t": "WDAY",
+"s": "Information Technology"
+},
+{
+"t": "WYNN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "XEL",
+"s": "Utilities"
+},
+{
+"t": "XYL",
+"s": "Industrials"
+},
+{
+"t": "YUM",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ZBRA",
+"s": "Information Technology"
+},
+{
+"t": "ZBH",
+"s": "Health Care"
+},
+{
+"t": "ZTS",
+"s": "Health Care"
+}
+],
+"sp400": [
+{
+"t": "AA",
+"s": "Materials"
+},
+{
+"t": "AAL",
+"s": "Industrials"
+},
+{
+"t": "AAON",
+"s": "Industrials"
+},
+{
+"t": "ACI",
+"s": "Consumer Staples"
+},
+{
+"t": "ACM",
+"s": "Industrials"
+},
+{
+"t": "ADC",
+"s": "Real Estate"
+},
+{
+"t": "AEIS",
+"s": "Information Technology"
+},
+{
+"t": "AFG",
+"s": "Financials"
+},
+{
+"t": "AGCO",
+"s": "Industrials"
+},
+{
+"t": "AGNC",
+"s": "Financials"
+},
+{
+"t": "AHR",
+"s": "Real Estate"
+},
+{
+"t": "AIT",
+"s": "Industrials"
+},
+{
+"t": "ALGM",
+"s": "Information Technology"
+},
+{
+"t": "ALK",
+"s": "Industrials"
+},
+{
+"t": "ALLY",
+"s": "Financials"
+},
+{
+"t": "ALSN",
+"s": "Industrials"
+},
+{
+"t": "ALV",
+"s": "Consumer Discretionary"
+},
+{
+"t": "AM",
+"s": "Energy"
+},
+{
+"t": "AMG",
+"s": "Financials"
+},
+{
+"t": "AMH",
+"s": "Real Estate"
+},
+{
+"t": "AMKR",
+"s": "Information Technology"
+},
+{
+"t": "AN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ANF",
+"s": "Consumer Discretionary"
+},
+{
+"t": "APG",
+"s": "Industrials"
+},
+{
+"t": "APPF",
+"s": "Information Technology"
+},
+{
+"t": "AR",
+"s": "Energy"
+},
+{
+"t": "ARMK",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ARW",
+"s": "Information Technology"
+},
+{
+"t": "ARWR",
+"s": "Health Care"
+},
+{
+"t": "ASB",
+"s": "Financials"
+},
+{
+"t": "ASH",
+"s": "Materials"
+},
+{
+"t": "ATI",
+"s": "Industrials"
+},
+{
+"t": "ATR",
+"s": "Materials"
+},
+{
+"t": "AVAV",
+"s": "Industrials"
+},
+{
+"t": "AVNT",
+"s": "Materials"
+},
+{
+"t": "AVT",
+"s": "Information Technology"
+},
+{
+"t": "AVTR",
+"s": "Health Care"
+},
+{
+"t": "AXTA",
+"s": "Materials"
+},
+{
+"t": "AYI",
+"s": "Industrials"
+},
+{
+"t": "BAH",
+"s": "Industrials"
+},
+{
+"t": "BBWI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "BC",
+"s": "Consumer Discretionary"
+},
+{
+"t": "BCO",
+"s": "Industrials"
+},
+{
+"t": "BDC",
+"s": "Information Technology"
+},
+{
+"t": "BHF",
+"s": "Financials"
+},
+{
+"t": "BILL",
+"s": "Information Technology"
+},
+{
+"t": "BIO",
+"s": "Health Care"
+},
+{
+"t": "BJ",
+"s": "Consumer Staples"
+},
+{
+"t": "BMRN",
+"s": "Health Care"
+},
+{
+"t": "BRKR",
+"s": "Health Care"
+},
+{
+"t": "BROS",
+"s": "Consumer Discretionary"
+},
+{
+"t": "BRX",
+"s": "Real Estate"
+},
+{
+"t": "BSY",
+"s": "Information Technology"
+},
+{
+"t": "BTSG",
+"s": "Health Care"
+},
+{
+"t": "BURL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "BWA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "BWXT",
+"s": "Industrials"
+},
+{
+"t": "BYD",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CACI",
+"s": "Industrials"
+},
+{
+"t": "CAR",
+"s": "Industrials"
+},
+{
+"t": "CART",
+"s": "Consumer Staples"
+},
+{
+"t": "CAVA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CBSH",
+"s": "Financials"
+},
+{
+"t": "CBT",
+"s": "Materials"
+},
+{
+"t": "CCK",
+"s": "Materials"
+},
+{
+"t": "CDE",
+"s": "Materials"
+},
+{
+"t": "CDP",
+"s": "Real Estate"
+},
+{
+"t": "CELH",
+"s": "Consumer Staples"
+},
+{
+"t": "CFR",
+"s": "Financials"
+},
+{
+"t": "CG",
+"s": "Financials"
+},
+{
+"t": "CGNX",
+"s": "Information Technology"
+},
+{
+"t": "CHDN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CHE",
+"s": "Health Care"
+},
+{
+"t": "CHH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CHRD",
+"s": "Energy"
+},
+{
+"t": "CHWY",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CHYM",
+"s": "Financials"
+},
+{
+"t": "CLF",
+"s": "Materials"
+},
+{
+"t": "CLH",
+"s": "Industrials"
+},
+{
+"t": "CMC",
+"s": "Materials"
+},
+{
+"t": "CNH",
+"s": "Industrials"
+},
+{
+"t": "CNM",
+"s": "Industrials"
+},
+{
+"t": "CNO",
+"s": "Financials"
+},
+{
+"t": "CNX",
+"s": "Energy"
+},
+{
+"t": "COKE",
+"s": "Consumer Staples"
+},
+{
+"t": "COLB",
+"s": "Financials"
+},
+{
+"t": "COLM",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CORT",
+"s": "Health Care"
+},
+{
+"t": "CR",
+"s": "Industrials"
+},
+{
+"t": "CRBG",
+"s": "Financials"
+},
+{
+"t": "CROX",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CRS",
+"s": "Industrials"
+},
+{
+"t": "CRUS",
+"s": "Information Technology"
+},
+{
+"t": "CSL",
+"s": "Industrials"
+},
+{
+"t": "CTRE",
+"s": "Real Estate"
+},
+{
+"t": "CTVA",
+"s": "Materials"
+},
+{
+"t": "CUBE",
+"s": "Real Estate"
+},
+{
+"t": "CUZ",
+"s": "Real Estate"
+},
+{
+"t": "CVLT",
+"s": "Information Technology"
+},
+{
+"t": "CW",
+"s": "Industrials"
+},
+{
+"t": "CXT",
+"s": "Information Technology"
+},
+{
+"t": "CYTK",
+"s": "Health Care"
+},
+{
+"t": "DAR",
+"s": "Consumer Staples"
+},
+{
+"t": "DBX",
+"s": "Information Technology"
+},
+{
+"t": "DCI",
+"s": "Industrials"
+},
+{
+"t": "DINO",
+"s": "Energy"
+},
+{
+"t": "DKS",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DLB",
+"s": "Information Technology"
+},
+{
+"t": "DOCN",
+"s": "Information Technology"
+},
+{
+"t": "DOCS",
+"s": "Health Care"
+},
+{
+"t": "DOCU",
+"s": "Information Technology"
+},
+{
+"t": "DT",
+"s": "Information Technology"
+},
+{
+"t": "DTM",
+"s": "Energy"
+},
+{
+"t": "DUOL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DY",
+"s": "Industrials"
+},
+{
+"t": "EAT",
+"s": "Consumer Discretionary"
+},
+{
+"t": "EEFT",
+"s": "Financials"
+},
+{
+"t": "EGP",
+"s": "Real Estate"
+},
+{
+"t": "EHC",
+"s": "Health Care"
+},
+{
+"t": "ELAN",
+"s": "Health Care"
+},
+{
+"t": "ELF",
+"s": "Consumer Staples"
+},
+{
+"t": "ELS",
+"s": "Real Estate"
+},
+{
+"t": "ENS",
+"s": "Industrials"
+},
+{
+"t": "ENSG",
+"s": "Health Care"
+},
+{
+"t": "ENTG",
+"s": "Information Technology"
+},
+{
+"t": "EPR",
+"s": "Real Estate"
+},
+{
+"t": "EQH",
+"s": "Financials"
+},
+{
+"t": "ESAB",
+"s": "Industrials"
+},
+{
+"t": "ESNT",
+"s": "Financials"
+},
+{
+"t": "EVR",
+"s": "Financials"
+},
+{
+"t": "EWBC",
+"s": "Financials"
+},
+{
+"t": "EXEL",
+"s": "Health Care"
+},
+{
+"t": "EXLS",
+"s": "Industrials"
+},
+{
+"t": "EXP",
+"s": "Materials"
+},
+{
+"t": "EXPO",
+"s": "Industrials"
+},
+{
+"t": "FAF",
+"s": "Financials"
+},
+{
+"t": "FBIN",
+"s": "Industrials"
+},
+{
+"t": "FCFS",
+"s": "Financials"
+},
+{
+"t": "FCN",
+"s": "Industrials"
+},
+{
+"t": "FFIN",
+"s": "Financials"
+},
+{
+"t": "FHI",
+"s": "Financials"
+},
+{
+"t": "FHN",
+"s": "Financials"
+},
+{
+"t": "FIVE",
+"s": "Consumer Discretionary"
+},
+{
+"t": "FLG",
+"s": "Financials"
+},
+{
+"t": "FLR",
+"s": "Industrials"
+},
+{
+"t": "FLS",
+"s": "Industrials"
+},
+{
+"t": "FN",
+"s": "Information Technology"
+},
+{
+"t": "FNB",
+"s": "Financials"
+},
+{
+"t": "FND",
+"s": "Consumer Discretionary"
+},
+{
+"t": "FNF",
+"s": "Financials"
+},
+{
+"t": "FORM",
+"s": "Information Technology"
+},
+{
+"t": "FOUR",
+"s": "Financials"
+},
+{
+"t": "FR",
+"s": "Real Estate"
+},
+{
+"t": "FTI",
+"s": "Energy"
+},
+{
+"t": "G",
+"s": "Industrials"
+},
+{
+"t": "GAP",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GATX",
+"s": "Industrials"
+},
+{
+"t": "GBCI",
+"s": "Financials"
+},
+{
+"t": "GEF",
+"s": "Materials"
+},
+{
+"t": "GGG",
+"s": "Industrials"
+},
+{
+"t": "GHC",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GKOS",
+"s": "Health Care"
+},
+{
+"t": "GLPI",
+"s": "Real Estate"
+},
+{
+"t": "GME",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GMED",
+"s": "Health Care"
+},
+{
+"t": "GNTX",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GPK",
+"s": "Materials"
+},
+{
+"t": "GWRE",
+"s": "Information Technology"
+},
+{
+"t": "GXO",
+"s": "Industrials"
+},
+{
+"t": "H",
+"s": "Consumer Discretionary"
+},
+{
+"t": "HAE",
+"s": "Health Care"
+},
+{
+"t": "HALO",
+"s": "Health Care"
+},
+{
+"t": "HGV",
+"s": "Consumer Discretionary"
+},
+{
+"t": "HIMS",
+"s": "Health Care"
+},
+{
+"t": "HL",
+"s": "Materials"
+},
+{
+"t": "HLI",
+"s": "Financials"
+},
+{
+"t": "HLNE",
+"s": "Financials"
+},
+{
+"t": "HOG",
+"s": "Consumer Discretionary"
+},
+{
+"t": "HOMB",
+"s": "Financials"
+},
+{
+"t": "HQY",
+"s": "Health Care"
+},
+{
+"t": "HR",
+"s": "Real Estate"
+},
+{
+"t": "HRB",
+"s": "Consumer Discretionary"
+},
+{
+"t": "HUBS",
+"s": "Information Technology"
+},
+{
+"t": "HWC",
+"s": "Financials"
+},
+{
+"t": "HXL",
+"s": "Industrials"
+},
+{
+"t": "HZN",
+"s": "Utilities"
+},
+{
+"t": "IBOC",
+"s": "Financials"
+},
+{
+"t": "IDA",
+"s": "Utilities"
+},
+{
+"t": "IDCC",
+"s": "Information Technology"
+},
+{
+"t": "IESC",
+"s": "Industrials"
+},
+{
+"t": "INGR",
+"s": "Consumer Staples"
+},
+{
+"t": "IPGP",
+"s": "Information Technology"
+},
+{
+"t": "IRT",
+"s": "Real Estate"
+},
+{
+"t": "ITT",
+"s": "Industrials"
+},
+{
+"t": "JAZZ",
+"s": "Health Care"
+},
+{
+"t": "JEF",
+"s": "Financials"
+},
+{
+"t": "JHX",
+"s": "Materials"
+},
+{
+"t": "JLL",
+"s": "Real Estate"
+},
+{
+"t": "KBH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "KBR",
+"s": "Industrials"
+},
+{
+"t": "KD",
+"s": "Information Technology"
+},
+{
+"t": "KEX",
+"s": "Industrials"
+},
+{
+"t": "KNF",
+"s": "Materials"
+},
+{
+"t": "KNSL",
+"s": "Financials"
+},
+{
+"t": "KNX",
+"s": "Industrials"
+},
+{
+"t": "KRC",
+"s": "Real Estate"
+},
+{
+"t": "KRG",
+"s": "Real Estate"
+},
+{
+"t": "KRYS",
+"s": "Health Care"
+},
+{
+"t": "KTOS",
+"s": "Industrials"
+},
+{
+"t": "LAD",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LAMR",
+"s": "Real Estate"
+},
+{
+"t": "LEA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LECO",
+"s": "Industrials"
+},
+{
+"t": "LFUS",
+"s": "Information Technology"
+},
+{
+"t": "LIVN",
+"s": "Health Care"
+},
+{
+"t": "LNTH",
+"s": "Health Care"
+},
+{
+"t": "LOPE",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LPX",
+"s": "Industrials"
+},
+{
+"t": "LSCC",
+"s": "Information Technology"
+},
+{
+"t": "LSTR",
+"s": "Industrials"
+},
+{
+"t": "M",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MANH",
+"s": "Information Technology"
+},
+{
+"t": "MAT",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MEDP",
+"s": "Health Care"
+},
+{
+"t": "MIDD",
+"s": "Industrials"
+},
+{
+"t": "MKSI",
+"s": "Information Technology"
+},
+{
+"t": "MLI",
+"s": "Industrials"
+},
+{
+"t": "MMS",
+"s": "Industrials"
+},
+{
+"t": "MOG-A",
+"s": "Industrials"
+},
+{
+"t": "MOH",
+"s": "Health Care"
+},
+{
+"t": "MORN",
+"s": "Financials"
+},
+{
+"t": "MP",
+"s": "Materials"
+},
+{
+"t": "MSA",
+"s": "Industrials"
+},
+{
+"t": "MSM",
+"s": "Industrials"
+},
+{
+"t": "MTDR",
+"s": "Energy"
+},
+{
+"t": "MTG",
+"s": "Financials"
+},
+{
+"t": "MTN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MTSI",
+"s": "Information Technology"
+},
+{
+"t": "MTZ",
+"s": "Industrials"
+},
+{
+"t": "MUR",
+"s": "Energy"
+},
+{
+"t": "MUSA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MZTI",
+"s": "Consumer Staples"
+},
+{
+"t": "NBIX",
+"s": "Health Care"
+},
+{
+"t": "NEU",
+"s": "Materials"
+},
+{
+"t": "NFG",
+"s": "Utilities"
+},
+{
+"t": "NJR",
+"s": "Utilities"
+},
+{
+"t": "NLY",
+"s": "Financials"
+},
+{
+"t": "NNN",
+"s": "Real Estate"
+},
+{
+"t": "NOV",
+"s": "Energy"
+},
+{
+"t": "NOVT",
+"s": "Information Technology"
+},
+{
+"t": "NTNX",
+"s": "Information Technology"
+},
+{
+"t": "NVST",
+"s": "Health Care"
+},
+{
+"t": "NVT",
+"s": "Industrials"
+},
+{
+"t": "NXST",
+"s": "Communication Services"
+},
+{
+"t": "NXT",
+"s": "Industrials"
+},
+{
+"t": "NYT",
+"s": "Communication Services"
+},
+{
+"t": "OC",
+"s": "Industrials"
+},
+{
+"t": "OGE",
+"s": "Utilities"
+},
+{
+"t": "OGS",
+"s": "Utilities"
+},
+{
+"t": "OHI",
+"s": "Real Estate"
+},
+{
+"t": "OLED",
+"s": "Information Technology"
+},
+{
+"t": "OLLI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ONB",
+"s": "Financials"
+},
+{
+"t": "ONTO",
+"s": "Information Technology"
+},
+{
+"t": "OPCH",
+"s": "Health Care"
+},
+{
+"t": "ORA",
+"s": "Utilities"
+},
+{
+"t": "ORI",
+"s": "Financials"
+},
+{
+"t": "OSK",
+"s": "Industrials"
+},
+{
+"t": "OVV",
+"s": "Energy"
+},
+{
+"t": "OZK",
+"s": "Financials"
+},
+{
+"t": "PAG",
+"s": "Consumer Discretionary"
+},
+{
+"t": "PATH",
+"s": "Information Technology"
+},
+{
+"t": "PB",
+"s": "Financials"
+},
+{
+"t": "PBF",
+"s": "Energy"
+},
+{
+"t": "PCTY",
+"s": "Industrials"
+},
+{
+"t": "PEGA",
+"s": "Information Technology"
+},
+{
+"t": "PEN",
+"s": "Health Care"
+},
+{
+"t": "PFGC",
+"s": "Consumer Staples"
+},
+{
+"t": "PII",
+"s": "Consumer Discretionary"
+},
+{
+"t": "PINS",
+"s": "Communication Services"
+},
+{
+"t": "PK",
+"s": "Real Estate"
+},
+{
+"t": "PLNT",
+"s": "Consumer Discretionary"
+},
+{
+"t": "PNFP",
+"s": "Financials"
+},
+{
+"t": "POR",
+"s": "Utilities"
+},
+{
+"t": "POST",
+"s": "Consumer Staples"
+},
+{
+"t": "PPC",
+"s": "Consumer Staples"
+},
+{
+"t": "PR",
+"s": "Energy"
+},
+{
+"t": "PRI",
+"s": "Financials"
+},
+{
+"t": "PSN",
+"s": "Industrials"
+},
+{
+"t": "PVH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "QLYS",
+"s": "Information Technology"
+},
+{
+"t": "R",
+"s": "Industrials"
+},
+{
+"t": "RBA",
+"s": "Industrials"
+},
+{
+"t": "RBC",
+"s": "Industrials"
+},
+{
+"t": "REXR",
+"s": "Real Estate"
+},
+{
+"t": "RGA",
+"s": "Financials"
+},
+{
+"t": "RGEN",
+"s": "Health Care"
+},
+{
+"t": "RGLD",
+"s": "Materials"
+},
+{
+"t": "RH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "RLI",
+"s": "Financials"
+},
+{
+"t": "RMBS",
+"s": "Information Technology"
+},
+{
+"t": "RNR",
+"s": "Financials"
+},
+{
+"t": "ROIV",
+"s": "Health Care"
+},
+{
+"t": "RPM",
+"s": "Materials"
+},
+{
+"t": "RRC",
+"s": "Energy"
+},
+{
+"t": "RRX",
+"s": "Industrials"
+},
+{
+"t": "RS",
+"s": "Materials"
+},
+{
+"t": "RYAN",
+"s": "Financials"
+},
+{
+"t": "RYN",
+"s": "Real Estate"
+},
+{
+"t": "SAIA",
+"s": "Industrials"
+},
+{
+"t": "SAIC",
+"s": "Industrials"
+},
+{
+"t": "SANM",
+"s": "Information Technology"
+},
+{
+"t": "SARO",
+"s": "Industrials"
+},
+{
+"t": "SBRA",
+"s": "Real Estate"
+},
+{
+"t": "SCI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SEIC",
+"s": "Financials"
+},
+{
+"t": "SF",
+"s": "Financials"
+},
+{
+"t": "SFM",
+"s": "Consumer Staples"
+},
+{
+"t": "SGI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SHC",
+"s": "Health Care"
+},
+{
+"t": "SIGI",
+"s": "Financials"
+},
+{
+"t": "SIRI",
+"s": "Communication Services"
+},
+{
+"t": "SITM",
+"s": "Information Technology"
+},
+{
+"t": "SLAB",
+"s": "Information Technology"
+},
+{
+"t": "SLGN",
+"s": "Materials"
+},
+{
+"t": "SLM",
+"s": "Financials"
+},
+{
+"t": "SMG",
+"s": "Materials"
+},
+{
+"t": "SMTC",
+"s": "Information Technology"
+},
+{
+"t": "SN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SNX",
+"s": "Information Technology"
+},
+{
+"t": "SOLS",
+"s": "Materials"
+},
+{
+"t": "SON",
+"s": "Materials"
+},
+{
+"t": "SPXC",
+"s": "Industrials"
+},
+{
+"t": "SR",
+"s": "Utilities"
+},
+{
+"t": "SSB",
+"s": "Financials"
+},
+{
+"t": "SSD",
+"s": "Industrials"
+},
+{
+"t": "ST",
+"s": "Industrials"
+},
+{
+"t": "STAG",
+"s": "Real Estate"
+},
+{
+"t": "STRL",
+"s": "Industrials"
+},
+{
+"t": "STWD",
+"s": "Financials"
+},
+{
+"t": "SUI",
+"s": "Real Estate"
+},
+{
+"t": "SWX",
+"s": "Utilities"
+},
+{
+"t": "SYNA",
+"s": "Information Technology"
+},
+{
+"t": "TCBI",
+"s": "Financials"
+},
+{
+"t": "TEX",
+"s": "Industrials"
+},
+{
+"t": "THC",
+"s": "Health Care"
+},
+{
+"t": "THG",
+"s": "Financials"
+},
+{
+"t": "THO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "TKR",
+"s": "Industrials"
+},
+{
+"t": "TLN",
+"s": "Utilities"
+},
+{
+"t": "TNL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "TOL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "TOST",
+"s": "Financials"
+},
+{
+"t": "TREX",
+"s": "Industrials"
+},
+{
+"t": "TRU",
+"s": "Industrials"
+},
+{
+"t": "TTC",
+"s": "Industrials"
+},
+{
+"t": "TTEK",
+"s": "Industrials"
+},
+{
+"t": "TTMI",
+"s": "Information Technology"
+},
+{
+"t": "TXNM",
+"s": "Utilities"
+},
+{
+"t": "TXRH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "UBSI",
+"s": "Financials"
+},
+{
+"t": "UFPI",
+"s": "Industrials"
+},
+{
+"t": "UGI",
+"s": "Utilities"
+},
+{
+"t": "ULS",
+"s": "Industrials"
+},
+{
+"t": "UMBF",
+"s": "Financials"
+},
+{
+"t": "UNM",
+"s": "Financials"
+},
+{
+"t": "USFD",
+"s": "Consumer Staples"
+},
+{
+"t": "UTHR",
+"s": "Health Care"
+},
+{
+"t": "VAL",
+"s": "Energy"
+},
+{
+"t": "VC",
+"s": "Consumer Discretionary"
+},
+{
+"t": "VFC",
+"s": "Consumer Discretionary"
+},
+{
+"t": "VIAV",
+"s": "Information Technology"
+},
+{
+"t": "VICR",
+"s": "Industrials"
+},
+{
+"t": "VLY",
+"s": "Financials"
+},
+{
+"t": "VMI",
+"s": "Industrials"
+},
+{
+"t": "VNO",
+"s": "Real Estate"
+},
+{
+"t": "VNOM",
+"s": "Energy"
+},
+{
+"t": "VNT",
+"s": "Information Technology"
+},
+{
+"t": "VOYA",
+"s": "Financials"
+},
+{
+"t": "VVV",
+"s": "Consumer Discretionary"
+},
+{
+"t": "WAL",
+"s": "Financials"
+},
+{
+"t": "WCC",
+"s": "Industrials"
+},
+{
+"t": "WEX",
+"s": "Financials"
+},
+{
+"t": "WFRD",
+"s": "Energy"
+},
+{
+"t": "WH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "WHR",
+"s": "Consumer Discretionary"
+},
+{
+"t": "WING",
+"s": "Consumer Discretionary"
+},
+{
+"t": "WLK",
+"s": "Materials"
+},
+{
+"t": "WMG",
+"s": "Communication Services"
+},
+{
+"t": "WMS",
+"s": "Industrials"
+},
+{
+"t": "WPC",
+"s": "Real Estate"
+},
+{
+"t": "WSO",
+"s": "Industrials"
+},
+{
+"t": "WTFC",
+"s": "Financials"
+},
+{
+"t": "WTRG",
+"s": "Utilities"
+},
+{
+"t": "WTS",
+"s": "Industrials"
+},
+{
+"t": "WWD",
+"s": "Industrials"
+},
+{
+"t": "XPO",
+"s": "Industrials"
+},
+{
+"t": "XRAY",
+"s": "Health Care"
+},
+{
+"t": "YETI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ZION",
+"s": "Financials"
+}
+],
+"sp600": [
+{
+"t": "AAMI",
+"s": "Financials"
+},
+{
+"t": "AAP",
+"s": "Consumer Discretionary"
+},
+{
+"t": "AAT",
+"s": "Real Estate"
+},
+{
+"t": "ABCB",
+"s": "Financials"
+},
+{
+"t": "ABG",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ABM",
+"s": "Industrials"
+},
+{
+"t": "ABR",
+"s": "Financials"
+},
+{
+"t": "ACA",
+"s": "Industrials"
+},
+{
+"t": "ACAD",
+"s": "Health Care"
+},
+{
+"t": "ACHC",
+"s": "Health Care"
+},
+{
+"t": "ACIW",
+"s": "Information Technology"
+},
+{
+"t": "ACLS",
+"s": "Information Technology"
+},
+{
+"t": "ACMR",
+"s": "Information Technology"
+},
+{
+"t": "ACT",
+"s": "Financials"
+},
+{
+"t": "ADAM",
+"s": "Real Estate"
+},
+{
+"t": "ADEA",
+"s": "Information Technology"
+},
+{
+"t": "ADIG",
+"s": "Information Technology"
+},
+{
+"t": "ADMA",
+"s": "Health Care"
+},
+{
+"t": "ADNT",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ADT",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ADUS",
+"s": "Health Care"
+},
+{
+"t": "AEO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "AESI",
+"s": "Energy"
+},
+{
+"t": "AGNT",
+"s": "Real Estate"
+},
+{
+"t": "AGO",
+"s": "Financials"
+},
+{
+"t": "AGX",
+"s": "Industrials"
+},
+{
+"t": "AGYS",
+"s": "Information Technology"
+},
+{
+"t": "AHCO",
+"s": "Health Care"
+},
+{
+"t": "AIN",
+"s": "Industrials"
+},
+{
+"t": "AIR",
+"s": "Industrials"
+},
+{
+"t": "AKR",
+"s": "Real Estate"
+},
+{
+"t": "ALG",
+"s": "Industrials"
+},
+{
+"t": "ALGT",
+"s": "Industrials"
+},
+{
+"t": "ALHC",
+"s": "Health Care"
+},
+{
+"t": "ALKS",
+"s": "Health Care"
+},
+{
+"t": "ALRM",
+"s": "Financials"
+},
+{
+"t": "AMN",
+"s": "Health Care"
+},
+{
+"t": "AMPH",
+"s": "Health Care"
+},
+{
+"t": "AMR",
+"s": "Materials"
+},
+{
+"t": "AMRX",
+"s": "Health Care"
+},
+{
+"t": "AMSF",
+"s": "Financials"
+},
+{
+"t": "AMTM",
+"s": "Industrials"
+},
+{
+"t": "ANDE",
+"s": "Consumer Staples"
+},
+{
+"t": "ANIP",
+"s": "Health Care"
+},
+{
+"t": "AORT",
+"s": "Health Care"
+},
+{
+"t": "AOSL",
+"s": "Information Technology"
+},
+{
+"t": "APAM",
+"s": "Financials"
+},
+{
+"t": "APLE",
+"s": "Real Estate"
+},
+{
+"t": "APOG",
+"s": "Industrials"
+},
+{
+"t": "ARCB",
+"s": "Industrials"
+},
+{
+"t": "ARLO",
+"s": "Information Technology"
+},
+{
+"t": "AROC",
+"s": "Energy"
+},
+{
+"t": "ARR",
+"s": "Real Estate"
+},
+{
+"t": "ASO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ASTE",
+"s": "Industrials"
+},
+{
+"t": "ASTH",
+"s": "Health Care"
+},
+{
+"t": "ATEN",
+"s": "Information Technology"
+},
+{
+"t": "ATMU",
+"s": "Industrials"
+},
+{
+"t": "AUB",
+"s": "Financials"
+},
+{
+"t": "AVA",
+"s": "Utilities"
+},
+{
+"t": "AWI",
+"s": "Industrials"
+},
+{
+"t": "AWR",
+"s": "Utilities"
+},
+{
+"t": "AX",
+"s": "Financials"
+},
+{
+"t": "AZTA",
+"s": "Health Care"
+},
+{
+"t": "AZZ",
+"s": "Industrials"
+},
+{
+"t": "BANC",
+"s": "Financials"
+},
+{
+"t": "BANF",
+"s": "Financials"
+},
+{
+"t": "BANR",
+"s": "Financials"
+},
+{
+"t": "BBT",
+"s": "Financials"
+},
+{
+"t": "BCC",
+"s": "Industrials"
+},
+{
+"t": "BCPC",
+"s": "Materials"
+},
+{
+"t": "BFAM",
+"s": "Consumer Discretionary"
+},
+{
+"t": "BFH",
+"s": "Financials"
+},
+{
+"t": "BFS",
+"s": "Real Estate"
+},
+{
+"t": "BGC",
+"s": "Financials"
+},
+{
+"t": "BHE",
+"s": "Information Technology"
+},
+{
+"t": "BJRI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "BKE",
+"s": "Consumer Discretionary"
+},
+{
+"t": "BKU",
+"s": "Financials"
+},
+{
+"t": "BL",
+"s": "Information Technology"
+},
+{
+"t": "BLFS",
+"s": "Health Care"
+},
+{
+"t": "BLKB",
+"s": "Information Technology"
+},
+{
+"t": "BMI",
+"s": "Information Technology"
+},
+{
+"t": "BNL",
+"s": "Real Estate"
+},
+{
+"t": "BOH",
+"s": "Financials"
+},
+{
+"t": "BOOT",
+"s": "Consumer Discretionary"
+},
+{
+"t": "BOX",
+"s": "Information Technology"
+},
+{
+"t": "BRC",
+"s": "Industrials"
+},
+{
+"t": "BTU",
+"s": "Energy"
+},
+{
+"t": "BXMT",
+"s": "Financials"
+},
+{
+"t": "CACC",
+"s": "Financials"
+},
+{
+"t": "CAG",
+"s": "Consumer Staples"
+},
+{
+"t": "CAKE",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CALM",
+"s": "Consumer Staples"
+},
+{
+"t": "CALX",
+"s": "Information Technology"
+},
+{
+"t": "CALY",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CARG",
+"s": "Communication Services"
+},
+{
+"t": "CASH",
+"s": "Financials"
+},
+{
+"t": "CATY",
+"s": "Financials"
+},
+{
+"t": "CBRL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CBU",
+"s": "Financials"
+},
+{
+"t": "CC",
+"s": "Materials"
+},
+{
+"t": "CCOI",
+"s": "Communication Services"
+},
+{
+"t": "CCS",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CE",
+"s": "Materials"
+},
+{
+"t": "CENT",
+"s": "Consumer Staples"
+},
+{
+"t": "CENTA",
+"s": "Consumer Staples"
+},
+{
+"t": "CENX",
+"s": "Materials"
+},
+{
+"t": "CERT",
+"s": "Health Care"
+},
+{
+"t": "CFFN",
+"s": "Financials"
+},
+{
+"t": "CHCO",
+"s": "Financials"
+},
+{
+"t": "CHEF",
+"s": "Consumer Staples"
+},
+{
+"t": "CLSK",
+"s": "Information Technology"
+},
+{
+"t": "CNK",
+"s": "Communication Services"
+},
+{
+"t": "CNMD",
+"s": "Health Care"
+},
+{
+"t": "CNR",
+"s": "Energy"
+},
+{
+"t": "CNS",
+"s": "Financials"
+},
+{
+"t": "CNXC",
+"s": "Industrials"
+},
+{
+"t": "CNXN",
+"s": "Information Technology"
+},
+{
+"t": "COCO",
+"s": "Consumer Staples"
+},
+{
+"t": "COHU",
+"s": "Information Technology"
+},
+{
+"t": "COLL",
+"s": "Health Care"
+},
+{
+"t": "CON",
+"s": "Health Care"
+},
+{
+"t": "CORT",
+"s": "Health Care"
+},
+{
+"t": "COTY",
+"s": "Consumer Staples"
+},
+{
+"t": "CPB",
+"s": "Consumer Staples"
+},
+{
+"t": "CPF",
+"s": "Financials"
+},
+{
+"t": "CPK",
+"s": "Utilities"
+},
+{
+"t": "CRC",
+"s": "Energy"
+},
+{
+"t": "CRGY",
+"s": "Energy"
+},
+{
+"t": "CRI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CRK",
+"s": "Energy"
+},
+{
+"t": "CRSR",
+"s": "Information Technology"
+},
+{
+"t": "CRVL",
+"s": "Health Care"
+},
+{
+"t": "CSR",
+"s": "Real Estate"
+},
+{
+"t": "CSW",
+"s": "Industrials"
+},
+{
+"t": "CTS",
+"s": "Information Technology"
+},
+{
+"t": "CUBI",
+"s": "Financials"
+},
+{
+"t": "CURB",
+"s": "Real Estate"
+},
+{
+"t": "CVBF",
+"s": "Financials"
+},
+{
+"t": "CVCO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CVI",
+"s": "Energy"
+},
+{
+"t": "CVSA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "CWEN",
+"s": "Utilities"
+},
+{
+"t": "CWEN-A",
+"s": "Utilities"
+},
+{
+"t": "CWK",
+"s": "Real Estate"
+},
+{
+"t": "CWST",
+"s": "Industrials"
+},
+{
+"t": "CWT",
+"s": "Utilities"
+},
+{
+"t": "CXM",
+"s": "Information Technology"
+},
+{
+"t": "CXW",
+"s": "Industrials"
+},
+{
+"t": "CZR",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DAN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DAVE",
+"s": "Financials"
+},
+{
+"t": "DBD",
+"s": "Information Technology"
+},
+{
+"t": "DCH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DCOM",
+"s": "Financials"
+},
+{
+"t": "DEA",
+"s": "Real Estate"
+},
+{
+"t": "DEI",
+"s": "Real Estate"
+},
+{
+"t": "DFH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DFIN",
+"s": "Financials"
+},
+{
+"t": "DGII",
+"s": "Information Technology"
+},
+{
+"t": "DIOD",
+"s": "Information Technology"
+},
+{
+"t": "DLX",
+"s": "Industrials"
+},
+{
+"t": "DMC",
+"s": "Consumer Staples"
+},
+{
+"t": "DNOW",
+"s": "Industrials"
+},
+{
+"t": "DORM",
+"s": "Consumer Discretionary"
+},
+{
+"t": "DRH",
+"s": "Real Estate"
+},
+{
+"t": "DV",
+"s": "Communication Services"
+},
+{
+"t": "DXC",
+"s": "Information Technology"
+},
+{
+"t": "DXPE",
+"s": "Industrials"
+},
+{
+"t": "EAT",
+"s": "Consumer Discretionary"
+},
+{
+"t": "EBC",
+"s": "Financials"
+},
+{
+"t": "ECG",
+"s": "Industrials"
+},
+{
+"t": "ECPG",
+"s": "Financials"
+},
+{
+"t": "EFC",
+"s": "Financials"
+},
+{
+"t": "EFOR",
+"s": "Information Technology"
+},
+{
+"t": "EGBN",
+"s": "Financials"
+},
+{
+"t": "EIG",
+"s": "Financials"
+},
+{
+"t": "EMN",
+"s": "Materials"
+},
+{
+"t": "ENOV",
+"s": "Health Care"
+},
+{
+"t": "ENPH",
+"s": "Information Technology"
+},
+{
+"t": "ENR",
+"s": "Consumer Staples"
+},
+{
+"t": "ENVA",
+"s": "Financials"
+},
+{
+"t": "EPAC",
+"s": "Industrials"
+},
+{
+"t": "EPAM",
+"s": "Information Technology"
+},
+{
+"t": "EPC",
+"s": "Consumer Staples"
+},
+{
+"t": "EPRT",
+"s": "Real Estate"
+},
+{
+"t": "ESE",
+"s": "Industrials"
+},
+{
+"t": "ESI",
+"s": "Materials"
+},
+{
+"t": "ETSY",
+"s": "Consumer Discretionary"
+},
+{
+"t": "EVTC",
+"s": "Financials"
+},
+{
+"t": "EXTR",
+"s": "Information Technology"
+},
+{
+"t": "EYE",
+"s": "Consumer Discretionary"
+},
+{
+"t": "EZPW",
+"s": "Financials"
+},
+{
+"t": "FA",
+"s": "Industrials"
+},
+{
+"t": "FBK",
+"s": "Financials"
+},
+{
+"t": "FBNC",
+"s": "Financials"
+},
+{
+"t": "FBP",
+"s": "Financials"
+},
+{
+"t": "FBRT",
+"s": "Real Estate"
+},
+{
+"t": "FCF",
+"s": "Financials"
+},
+{
+"t": "FCPT",
+"s": "Real Estate"
+},
+{
+"t": "FELE",
+"s": "Industrials"
+},
+{
+"t": "FFBC",
+"s": "Financials"
+},
+{
+"t": "FG",
+"s": "Financials"
+},
+{
+"t": "FHB",
+"s": "Financials"
+},
+{
+"t": "FIBK",
+"s": "Financials"
+},
+{
+"t": "FIVN",
+"s": "Information Technology"
+},
+{
+"t": "FIZZ",
+"s": "Consumer Staples"
+},
+{
+"t": "FLO",
+"s": "Consumer Staples"
+},
+{
+"t": "FMC",
+"s": "Materials"
+},
+{
+"t": "FORM",
+"s": "Information Technology"
+},
+{
+"t": "FOXF",
+"s": "Consumer Discretionary"
+},
+{
+"t": "FRPT",
+"s": "Consumer Staples"
+},
+{
+"t": "FSS",
+"s": "Industrials"
+},
+{
+"t": "FTDR",
+"s": "Consumer Discretionary"
+},
+{
+"t": "FTRE",
+"s": "Health Care"
+},
+{
+"t": "FUL",
+"s": "Materials"
+},
+{
+"t": "FULT",
+"s": "Financials"
+},
+{
+"t": "FUN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GBX",
+"s": "Industrials"
+},
+{
+"t": "GEO",
+"s": "Industrials"
+},
+{
+"t": "GFF",
+"s": "Industrials"
+},
+{
+"t": "GIII",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GKOS",
+"s": "Health Care"
+},
+{
+"t": "GNL",
+"s": "Real Estate"
+},
+{
+"t": "GNW",
+"s": "Financials"
+},
+{
+"t": "GO",
+"s": "Consumer Staples"
+},
+{
+"t": "GOLF",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GPI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GPOR",
+"s": "Energy"
+},
+{
+"t": "GRBK",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GSHD",
+"s": "Financials"
+},
+{
+"t": "GT",
+"s": "Consumer Discretionary"
+},
+{
+"t": "GTES",
+"s": "Industrials"
+},
+{
+"t": "GTM",
+"s": "Communication Services"
+},
+{
+"t": "GTY",
+"s": "Real Estate"
+},
+{
+"t": "GVA",
+"s": "Industrials"
+},
+{
+"t": "HAFC",
+"s": "Financials"
+},
+{
+"t": "HASI",
+"s": "Financials"
+},
+{
+"t": "HAYW",
+"s": "Industrials"
+},
+{
+"t": "HCC",
+"s": "Materials"
+},
+{
+"t": "HCI",
+"s": "Financials"
+},
+{
+"t": "HCSG",
+"s": "Industrials"
+},
+{
+"t": "HE",
+"s": "Utilities"
+},
+{
+"t": "HFWA",
+"s": "Financials"
+},
+{
+"t": "HIW",
+"s": "Real Estate"
+},
+{
+"t": "HLIT",
+"s": "Information Technology"
+},
+{
+"t": "HLX",
+"s": "Energy"
+},
+{
+"t": "HMN",
+"s": "Financials"
+},
+{
+"t": "HNI",
+"s": "Industrials"
+},
+{
+"t": "HOPE",
+"s": "Financials"
+},
+{
+"t": "HP",
+"s": "Energy"
+},
+{
+"t": "HRMY",
+"s": "Health Care"
+},
+{
+"t": "HSTM",
+"s": "Health Care"
+},
+{
+"t": "HTH",
+"s": "Financials"
+},
+{
+"t": "HTLD",
+"s": "Industrials"
+},
+{
+"t": "HTO",
+"s": "Utilities"
+},
+{
+"t": "HUBG",
+"s": "Industrials"
+},
+{
+"t": "HWKN",
+"s": "Materials"
+},
+{
+"t": "HZO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "IART",
+"s": "Health Care"
+},
+{
+"t": "IBP",
+"s": "Consumer Discretionary"
+},
+{
+"t": "ICHR",
+"s": "Information Technology"
+},
+{
+"t": "ICUI",
+"s": "Health Care"
+},
+{
+"t": "IIPR",
+"s": "Real Estate"
+},
+{
+"t": "INDB",
+"s": "Financials"
+},
+{
+"t": "INDV",
+"s": "Health Care"
+},
+{
+"t": "INSP",
+"s": "Health Care"
+},
+{
+"t": "INSW",
+"s": "Energy"
+},
+{
+"t": "INVA",
+"s": "Health Care"
+},
+{
+"t": "INVX",
+"s": "Energy"
+},
+{
+"t": "IOSP",
+"s": "Materials"
+},
+{
+"t": "IPAR",
+"s": "Consumer Staples"
+},
+{
+"t": "IRDM",
+"s": "Communication Services"
+},
+{
+"t": "ITGR",
+"s": "Health Care"
+},
+{
+"t": "ITRI",
+"s": "Information Technology"
+},
+{
+"t": "IVT",
+"s": "Real Estate"
+},
+{
+"t": "JBGS",
+"s": "Real Estate"
+},
+{
+"t": "JBLU",
+"s": "Industrials"
+},
+{
+"t": "JBSS",
+"s": "Consumer Staples"
+},
+{
+"t": "JBTM",
+"s": "Industrials"
+},
+{
+"t": "JJSF",
+"s": "Consumer Staples"
+},
+{
+"t": "JOE",
+"s": "Real Estate"
+},
+{
+"t": "JXN",
+"s": "Financials"
+},
+{
+"t": "KAI",
+"s": "Industrials"
+},
+{
+"t": "KALU",
+"s": "Materials"
+},
+{
+"t": "KFY",
+"s": "Industrials"
+},
+{
+"t": "KGS",
+"s": "Energy"
+},
+{
+"t": "KLIC",
+"s": "Information Technology"
+},
+{
+"t": "KMPR",
+"s": "Financials"
+},
+{
+"t": "KMT",
+"s": "Industrials"
+},
+{
+"t": "KMX",
+"s": "Consumer Discretionary"
+},
+{
+"t": "KN",
+"s": "Information Technology"
+},
+{
+"t": "KNTK",
+"s": "Energy"
+},
+{
+"t": "KOP",
+"s": "Materials"
+},
+{
+"t": "KRMN",
+"s": "Industrials"
+},
+{
+"t": "KSS",
+"s": "Consumer Discretionary"
+},
+{
+"t": "KTB",
+"s": "Consumer Discretionary"
+},
+{
+"t": "KWR",
+"s": "Materials"
+},
+{
+"t": "LAUR",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LAZ",
+"s": "Financials"
+},
+{
+"t": "LBRT",
+"s": "Energy"
+},
+{
+"t": "LCII",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LEG",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LEU",
+"s": "Energy"
+},
+{
+"t": "LFST",
+"s": "Health Care"
+},
+{
+"t": "LGIH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LIF",
+"s": "Information Technology"
+},
+{
+"t": "LGND",
+"s": "Health Care"
+},
+{
+"t": "LKFN",
+"s": "Financials"
+},
+{
+"t": "LKQ",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LMAT",
+"s": "Health Care"
+},
+{
+"t": "LNC",
+"s": "Financials"
+},
+{
+"t": "LNN",
+"s": "Materials"
+},
+{
+"t": "LPG",
+"s": "Energy"
+},
+{
+"t": "LQDA",
+"s": "Health Care"
+},
+{
+"t": "LQDT",
+"s": "Industrials"
+},
+{
+"t": "LRN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LTC",
+"s": "Real Estate"
+},
+{
+"t": "LTH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "LUMN",
+"s": "Communication Services"
+},
+{
+"t": "LW",
+"s": "Consumer Staples"
+},
+{
+"t": "LXP",
+"s": "Real Estate"
+},
+{
+"t": "LYFT",
+"s": "Industrials"
+},
+{
+"t": "LZ",
+"s": "Industrials"
+},
+{
+"t": "LZB",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MAC",
+"s": "Real Estate"
+},
+{
+"t": "MAN",
+"s": "Industrials"
+},
+{
+"t": "MARA",
+"s": "Information Technology"
+},
+{
+"t": "MATW",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MATX",
+"s": "Industrials"
+},
+{
+"t": "MBC",
+"s": "Industrials"
+},
+{
+"t": "MBGL",
+"s": "Industrials"
+},
+{
+"t": "MBIN",
+"s": "Financials"
+},
+{
+"t": "MC",
+"s": "Financials"
+},
+{
+"t": "MCRI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MCY",
+"s": "Financials"
+},
+{
+"t": "MD",
+"s": "Health Care"
+},
+{
+"t": "MDU",
+"s": "Utilities"
+},
+{
+"t": "MFP",
+"s": "Industrials"
+},
+{
+"t": "MGEE",
+"s": "Utilities"
+},
+{
+"t": "MGY",
+"s": "Energy"
+},
+{
+"t": "MHK",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MHO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MIR",
+"s": "Information Technology"
+},
+{
+"t": "MKTX",
+"s": "Financials"
+},
+{
+"t": "MLKN",
+"s": "Industrials"
+},
+{
+"t": "MMI",
+"s": "Real Estate"
+},
+{
+"t": "MMSI",
+"s": "Health Care"
+},
+{
+"t": "MPT",
+"s": "Real Estate"
+},
+{
+"t": "MRCY",
+"s": "Industrials"
+},
+{
+"t": "MRP",
+"s": "Real Estate"
+},
+{
+"t": "MRTN",
+"s": "Industrials"
+},
+{
+"t": "MSEX",
+"s": "Utilities"
+},
+{
+"t": "MSGK",
+"s": "Communication Services"
+},
+{
+"t": "MTCH",
+"s": "Communication Services"
+},
+{
+"t": "MTH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "MTRN",
+"s": "Materials"
+},
+{
+"t": "MTUS",
+"s": "Materials"
+},
+{
+"t": "MTX",
+"s": "Materials"
+},
+{
+"t": "MWA",
+"s": "Industrials"
+},
+{
+"t": "MXL",
+"s": "Information Technology"
+},
+{
+"t": "MYRG",
+"s": "Industrials"
+},
+{
+"t": "NABL",
+"s": "Information Technology"
+},
+{
+"t": "NATL",
+"s": "Financials"
+},
+{
+"t": "NAVI",
+"s": "Financials"
+},
+{
+"t": "NBHC",
+"s": "Financials"
+},
+{
+"t": "NBTB",
+"s": "Financials"
+},
+{
+"t": "NE",
+"s": "Energy"
+},
+{
+"t": "NEO",
+"s": "Health Care"
+},
+{
+"t": "NEOG",
+"s": "Health Care"
+},
+{
+"t": "NGVT",
+"s": "Materials"
+},
+{
+"t": "NHC",
+"s": "Health Care"
+},
+{
+"t": "NHI",
+"s": "Real Estate"
+},
+{
+"t": "NIC",
+"s": "Financials"
+},
+{
+"t": "NMIH",
+"s": "Financials"
+},
+{
+"t": "NOG",
+"s": "Energy"
+},
+{
+"t": "NPK",
+"s": "Industrials"
+},
+{
+"t": "NPO",
+"s": "Industrials"
+},
+{
+"t": "NSIT",
+"s": "Industrials"
+},
+{
+"t": "NSP",
+"s": "Industrials"
+},
+{
+"t": "NSSC",
+"s": "Information Technology"
+},
+{
+"t": "NTCT",
+"s": "Information Technology"
+},
+{
+"t": "NTST",
+"s": "Real Estate"
+},
+{
+"t": "NWBI",
+"s": "Financials"
+},
+{
+"t": "NWL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "NWN",
+"s": "Utilities"
+},
+{
+"t": "NX",
+"s": "Industrials"
+},
+{
+"t": "NXRT",
+"s": "Real Estate"
+},
+{
+"t": "OFG",
+"s": "Financials"
+},
+{
+"t": "OGN",
+"s": "Health Care"
+},
+{
+"t": "OI",
+"s": "Materials"
+},
+{
+"t": "OII",
+"s": "Energy"
+},
+{
+"t": "OMCL",
+"s": "Health Care"
+},
+{
+"t": "OPLN",
+"s": "Industrials"
+},
+{
+"t": "OSIS",
+"s": "Information Technology"
+},
+{
+"t": "OSW",
+"s": "Consumer Discretionary"
+},
+{
+"t": "OTTR",
+"s": "Utilities"
+},
+{
+"t": "OUT",
+"s": "Real Estate"
+},
+{
+"t": "PAHC",
+"s": "Health Care"
+},
+{
+"t": "PARR",
+"s": "Energy"
+},
+{
+"t": "PAYC",
+"s": "Industrials"
+},
+{
+"t": "PAYO",
+"s": "Financials"
+},
+{
+"t": "PATK",
+"s": "Consumer Discretionary"
+},
+{
+"t": "PBH",
+"s": "Health Care"
+},
+{
+"t": "PBI",
+"s": "Industrials"
+},
+{
+"t": "PCRX",
+"s": "Health Care"
+},
+{
+"t": "PDFS",
+"s": "Information Technology"
+},
+{
+"t": "PEB",
+"s": "Real Estate"
+},
+{
+"t": "PECO",
+"s": "Real Estate"
+},
+{
+"t": "PENG",
+"s": "Information Technology"
+},
+{
+"t": "PENN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "PFBC",
+"s": "Financials"
+},
+{
+"t": "PFS",
+"s": "Financials"
+},
+{
+"t": "PGNY",
+"s": "Health Care"
+},
+{
+"t": "PHIN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "PI",
+"s": "Information Technology"
+},
+{
+"t": "PIPR",
+"s": "Financials"
+},
+{
+"t": "PJT",
+"s": "Financials"
+},
+{
+"t": "PLAB",
+"s": "Information Technology"
+},
+{
+"t": "PLMR",
+"s": "Financials"
+},
+{
+"t": "PLUS",
+"s": "Information Technology"
+},
+{
+"t": "PLXS",
+"s": "Information Technology"
+},
+{
+"t": "PMT",
+"s": "Real Estate"
+},
+{
+"t": "POOL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "POWI",
+"s": "Information Technology"
+},
+{
+"t": "POWL",
+"s": "Industrials"
+},
+{
+"t": "PPLI",
+"s": "Communication Services"
+},
+{
+"t": "PRDO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "PRG",
+"s": "Financials"
+},
+{
+"t": "PRGO",
+"s": "Health Care"
+},
+{
+"t": "PRGS",
+"s": "Information Technology"
+},
+{
+"t": "PRIM",
+"s": "Industrials"
+},
+{
+"t": "PRK",
+"s": "Financials"
+},
+{
+"t": "PRKS",
+"s": "Consumer Discretionary"
+},
+{
+"t": "PRLB",
+"s": "Industrials"
+},
+{
+"t": "PRSU",
+"s": "Consumer Discretionary"
+},
+{
+"t": "PRVA",
+"s": "Health Care"
+},
+{
+"t": "PSMT",
+"s": "Consumer Staples"
+},
+{
+"t": "PTCT",
+"s": "Health Care"
+},
+{
+"t": "PTEN",
+"s": "Energy"
+},
+{
+"t": "PTGX",
+"s": "Health Care"
+},
+{
+"t": "PTON",
+"s": "Consumer Discretionary"
+},
+{
+"t": "PZZA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "QDEL",
+"s": "Health Care"
+},
+{
+"t": "QNST",
+"s": "Communication Services"
+},
+{
+"t": "QRVO",
+"s": "Information Technology"
+},
+{
+"t": "QTWO",
+"s": "Information Technology"
+},
+{
+"t": "RAMP",
+"s": "Information Technology"
+},
+{
+"t": "RAL",
+"s": "Information Technology"
+},
+{
+"t": "RCUS",
+"s": "Health Care"
+},
+{
+"t": "RDN",
+"s": "Financials"
+},
+{
+"t": "RDNT",
+"s": "Health Care"
+},
+{
+"t": "RELY",
+"s": "Financials"
+},
+{
+"t": "RES",
+"s": "Energy"
+},
+{
+"t": "REYN",
+"s": "Consumer Staples"
+},
+{
+"t": "REX",
+"s": "Energy"
+},
+{
+"t": "REZI",
+"s": "Industrials"
+},
+{
+"t": "RHI",
+"s": "Industrials"
+},
+{
+"t": "RHP",
+"s": "Real Estate"
+},
+{
+"t": "RITM",
+"s": "Financials"
+},
+{
+"t": "RNG",
+"s": "Information Technology"
+},
+{
+"t": "RNST",
+"s": "Financials"
+},
+{
+"t": "ROAD",
+"s": "Industrials"
+},
+{
+"t": "ROCK",
+"s": "Industrials"
+},
+{
+"t": "ROG",
+"s": "Information Technology"
+},
+{
+"t": "RRR",
+"s": "Consumer Discretionary"
+},
+{
+"t": "RSI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "RUN",
+"s": "Industrials"
+},
+{
+"t": "RUSHA",
+"s": "Industrials"
+},
+{
+"t": "RXO",
+"s": "Industrials"
+},
+{
+"t": "SAFE",
+"s": "Real Estate"
+},
+{
+"t": "SABR",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SAFT",
+"s": "Financials"
+},
+{
+"t": "SAH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SBCF",
+"s": "Financials"
+},
+{
+"t": "SBH",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SBSI",
+"s": "Financials"
+},
+{
+"t": "SCHL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SCL",
+"s": "Materials"
+},
+{
+"t": "SCSC",
+"s": "Information Technology"
+},
+{
+"t": "SDGR",
+"s": "Health Care"
+},
+{
+"t": "SEDG",
+"s": "Information Technology"
+},
+{
+"t": "SEI",
+"s": "Energy"
+},
+{
+"t": "SEZL",
+"s": "Financials"
+},
+{
+"t": "SFBS",
+"s": "Financials"
+},
+{
+"t": "SFNC",
+"s": "Financials"
+},
+{
+"t": "SHAK",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SHEN",
+"s": "Communication Services"
+},
+{
+"t": "SHO",
+"s": "Real Estate"
+},
+{
+"t": "SHOO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SIG",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SKT",
+"s": "Real Estate"
+},
+{
+"t": "SKY",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SKYW",
+"s": "Industrials"
+},
+{
+"t": "SLG",
+"s": "Real Estate"
+},
+{
+"t": "SLVM",
+"s": "Materials"
+},
+{
+"t": "SM",
+"s": "Energy"
+},
+{
+"t": "SMP",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SMPL",
+"s": "Consumer Staples"
+},
+{
+"t": "SNDR",
+"s": "Industrials"
+},
+{
+"t": "SNEX",
+"s": "Financials"
+},
+{
+"t": "SONO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SPHR",
+"s": "Communication Services"
+},
+{
+"t": "SPNT",
+"s": "Financials"
+},
+{
+"t": "SPSC",
+"s": "Information Technology"
+},
+{
+"t": "SRPT",
+"s": "Health Care"
+},
+{
+"t": "STAA",
+"s": "Health Care"
+},
+{
+"t": "STBA",
+"s": "Financials"
+},
+{
+"t": "STC",
+"s": "Financials"
+},
+{
+"t": "STEP",
+"s": "Financials"
+},
+{
+"t": "STRA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "SUPN",
+"s": "Health Care"
+},
+{
+"t": "SXI",
+"s": "Industrials"
+},
+{
+"t": "SXT",
+"s": "Materials"
+},
+{
+"t": "TALO",
+"s": "Energy"
+},
+{
+"t": "TBBK",
+"s": "Financials"
+},
+{
+"t": "TDC",
+"s": "Information Technology"
+},
+{
+"t": "TDS",
+"s": "Communication Services"
+},
+{
+"t": "TDW",
+"s": "Energy"
+},
+{
+"t": "TFIN",
+"s": "Financials"
+},
+{
+"t": "TFX",
+"s": "Health Care"
+},
+{
+"t": "TGTX",
+"s": "Health Care"
+},
+{
+"t": "THRM",
+"s": "Consumer Discretionary"
+},
+{
+"t": "TILE",
+"s": "Industrials"
+},
+{
+"t": "TMDX",
+"s": "Health Care"
+},
+{
+"t": "TMP",
+"s": "Financials"
+},
+{
+"t": "TNC",
+"s": "Industrials"
+},
+{
+"t": "TNDM",
+"s": "Health Care"
+},
+{
+"t": "TPC",
+"s": "Industrials"
+},
+{
+"t": "TR",
+"s": "Consumer Staples"
+},
+{
+"t": "TRIP",
+"s": "Communication Services"
+},
+{
+"t": "TRMK",
+"s": "Financials"
+},
+{
+"t": "TRN",
+"s": "Industrials"
+},
+{
+"t": "TRNO",
+"s": "Real Estate"
+},
+{
+"t": "TRST",
+"s": "Financials"
+},
+{
+"t": "TRUP",
+"s": "Financials"
+},
+{
+"t": "UA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "UAA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "UCB",
+"s": "Financials"
+},
+{
+"t": "UCTT",
+"s": "Information Technology"
+},
+{
+"t": "UE",
+"s": "Real Estate"
+},
+{
+"t": "UFCS",
+"s": "Financials"
+},
+{
+"t": "UFPT",
+"s": "Health Care"
+},
+{
+"t": "UNF",
+"s": "Industrials"
+},
+{
+"t": "UNFI",
+"s": "Consumer Staples"
+},
+{
+"t": "UNIT",
+"s": "Communication Services"
+},
+{
+"t": "UPBD",
+"s": "Consumer Discretionary"
+},
+{
+"t": "UPWK",
+"s": "Industrials"
+},
+{
+"t": "URBN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "USLM",
+"s": "Materials"
+},
+{
+"t": "USPH",
+"s": "Health Care"
+},
+{
+"t": "UTI",
+"s": "Consumer Discretionary"
+},
+{
+"t": "UTL",
+"s": "Utilities"
+},
+{
+"t": "UVV",
+"s": "Consumer Staples"
+},
+{
+"t": "VAC",
+"s": "Consumer Discretionary"
+},
+{
+"t": "VCEL",
+"s": "Health Care"
+},
+{
+"t": "VCTR",
+"s": "Financials"
+},
+{
+"t": "VCYT",
+"s": "Health Care"
+},
+{
+"t": "VECO",
+"s": "Information Technology"
+},
+{
+"t": "VGNT",
+"s": "Consumer Discretionary"
+},
+{
+"t": "VIR",
+"s": "Health Care"
+},
+{
+"t": "VIRT",
+"s": "Financials"
+},
+{
+"t": "VRRM",
+"s": "Industrials"
+},
+{
+"t": "VRTS",
+"s": "Financials"
+},
+{
+"t": "VSAT",
+"s": "Information Technology"
+},
+{
+"t": "VSEC",
+"s": "Industrials"
+},
+{
+"t": "VSH",
+"s": "Information Technology"
+},
+{
+"t": "VSNT",
+"s": "Communication Services"
+},
+{
+"t": "VSTS",
+"s": "Industrials"
+},
+{
+"t": "VSXY",
+"s": "Consumer Discretionary"
+},
+{
+"t": "VTOL",
+"s": "Energy"
+},
+{
+"t": "VVX",
+"s": "Industrials"
+},
+{
+"t": "VYX",
+"s": "Information Technology"
+},
+{
+"t": "WABC",
+"s": "Financials"
+},
+{
+"t": "WAFD",
+"s": "Financials"
+},
+{
+"t": "WAY",
+"s": "Health Care"
+},
+{
+"t": "WD",
+"s": "Financials"
+},
+{
+"t": "WDFC",
+"s": "Consumer Staples"
+},
+{
+"t": "WEN",
+"s": "Consumer Discretionary"
+},
+{
+"t": "WERN",
+"s": "Industrials"
+},
+{
+"t": "WGO",
+"s": "Consumer Discretionary"
+},
+{
+"t": "WHD",
+"s": "Energy"
+},
+{
+"t": "WINA",
+"s": "Consumer Discretionary"
+},
+{
+"t": "WKC",
+"s": "Energy"
+},
+{
+"t": "WLY",
+"s": "Communication Services"
+},
+{
+"t": "WOR",
+"s": "Industrials"
+},
+{
+"t": "WRBY",
+"s": "Consumer Discretionary"
+},
+{
+"t": "WRLD",
+"s": "Financials"
+},
+{
+"t": "WS",
+"s": "Materials"
+},
+{
+"t": "WSBC",
+"s": "Financials"
+},
+{
+"t": "WSC",
+"s": "Industrials"
+},
+{
+"t": "WSFS",
+"s": "Financials"
+},
+{
+"t": "WT",
+"s": "Financials"
+},
+{
+"t": "WU",
+"s": "Financials"
+},
+{
+"t": "WWW",
+"s": "Consumer Discretionary"
+},
+{
+"t": "XHR",
+"s": "Real Estate"
+},
+{
+"t": "XNCR",
+"s": "Health Care"
+},
+{
+"t": "XPEL",
+"s": "Consumer Discretionary"
+},
+{
+"t": "YELP",
+"s": "Communication Services"
+},
+{
+"t": "YOU",
+"s": "Information Technology"
+},
+{
+"t": "ZD",
+"s": "Communication Services"
+},
+{
+"t": "ZWS",
+"s": "Industrials"
+}
+]
+}
