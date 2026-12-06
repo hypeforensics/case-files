@@ -1,0 +1,182 @@
+[
+ {
+  "stop": null,
+  "trades": 314,
+  "winRate": 0.8184713375796179,
+  "avgWin": 0.15609783759268558,
+  "avgLoss": -0.16201735148077465,
+  "stopsHit": 0,
+  "marketsProfitable": 17,
+  "marketsBeatBH": 2,
+  "C": {
+   "total": -0.7221113584718046,
+   "worstTrade": -0.9165384322930406,
+   "trades": 26
+  },
+  "AIG": {
+   "total": -0.9109420382833225,
+   "worstTrade": -0.9694044603632326,
+   "trades": 24
+  },
+  "QQQ99": {
+   "total": -0.6029751181262537,
+   "worstTrade": -0.48825689006335216,
+   "trades": 6
+  },
+  "SPY93": {
+   "total": 3.556766806617916,
+   "worstTrade": -0.3041707687351256,
+   "trades": 29
+  }
+ },
+ {
+  "stop": 0.05,
+  "trades": 692,
+  "winRate": 0.3106936416184971,
+  "avgWin": 0.21632041207521557,
+  "avgLoss": -0.05461101198963558,
+  "stopsHit": 473,
+  "marketsProfitable": 16,
+  "marketsBeatBH": 1,
+  "C": {
+   "total": -0.5484543234902032,
+   "worstTrade": -0.1020001850133071,
+   "trades": 87
+  },
+  "AIG": {
+   "total": -0.907001472027554,
+   "worstTrade": -0.07786260517651222,
+   "trades": 107
+  },
+  "QQQ99": {
+   "total": -0.4493633480765137,
+   "worstTrade": -0.10168319099708556,
+   "trades": 23
+  },
+  "SPY93": {
+   "total": 4.138934877583545,
+   "worstTrade": -0.08398523009558911,
+   "trades": 50
+  }
+ },
+ {
+  "stop": 0.1,
+  "trades": 529,
+  "winRate": 0.499054820415879,
+  "avgWin": 0.20676601745733486,
+  "avgLoss": -0.1027178301791817,
+  "stopsHit": 258,
+  "marketsProfitable": 16,
+  "marketsBeatBH": 0,
+  "C": {
+   "total": 0.436941968950346,
+   "worstTrade": -0.17974421713388766,
+   "trades": 62
+  },
+  "AIG": {
+   "total": -0.7832212166256038,
+   "worstTrade": -0.1445651048218124,
+   "trades": 76
+  },
+  "QQQ99": {
+   "total": -0.6381565462897157,
+   "worstTrade": -0.13394427995712666,
+   "trades": 16
+  },
+  "SPY93": {
+   "total": 3.415185323272447,
+   "worstTrade": -0.12920067044145533,
+   "trades": 40
+  }
+ },
+ {
+  "stop": 0.15,
+  "trades": 439,
+  "winRate": 0.6195899772209568,
+  "avgWin": 0.1940783307288634,
+  "avgLoss": -0.14747491581989913,
+  "stopsHit": 156,
+  "marketsProfitable": 17,
+  "marketsBeatBH": 2,
+  "C": {
+   "total": 0.03779654971103508,
+   "worstTrade": -0.34098325219322123,
+   "trades": 54
+  },
+  "AIG": {
+   "total": -0.2440527966692403,
+   "worstTrade": -0.21628597272408578,
+   "trades": 55
+  },
+  "QQQ99": {
+   "total": -0.6125364518080001,
+   "worstTrade": -0.15496933139812463,
+   "trades": 13
+  },
+  "SPY93": {
+   "total": 4.111493586614139,
+   "worstTrade": -0.18718047464684973,
+   "trades": 34
+  }
+ },
+ {
+  "stop": 0.2,
+  "trades": 402,
+  "winRate": 0.6990049751243781,
+  "avgWin": 0.1824032151214589,
+  "avgLoss": -0.18443469864621653,
+  "stopsHit": 106,
+  "marketsProfitable": 17,
+  "marketsBeatBH": 2,
+  "C": {
+   "total": -0.524486006004849,
+   "worstTrade": -0.34098325219322123,
+   "trades": 46
+  },
+  "AIG": {
+   "total": 0.13828892940976334,
+   "worstTrade": -0.24117363734347574,
+   "trades": 47
+  },
+  "QQQ99": {
+   "total": -0.4843874235679052,
+   "worstTrade": -0.2199895365755261,
+   "trades": 12
+  },
+  "SPY93": {
+   "total": 4.029970673147111,
+   "worstTrade": -0.2026711109761964,
+   "trades": 33
+  }
+ },
+ {
+  "stop": 0.3,
+  "trades": 358,
+  "winRate": 0.7737430167597765,
+  "avgWin": 0.17844899029722164,
+  "avgLoss": -0.22012569259909362,
+  "stopsHit": 51,
+  "marketsProfitable": 17,
+  "marketsBeatBH": 1,
+  "C": {
+   "total": -0.4053720045861152,
+   "worstTrade": -0.35504204891023206,
+   "trades": 35
+  },
+  "AIG": {
+   "total": 0.06937219276859041,
+   "worstTrade": -0.30200000000000005,
+   "trades": 39
+  },
+  "QQQ99": {
+   "total": -0.6247633215134722,
+   "worstTrade": -0.3038564665417227,
+   "trades": 9
+  },
+  "SPY93": {
+   "total": 2.4876754206013727,
+   "worstTrade": -0.31631967713764875,
+   "trades": 30
+  }
+ }
+]
