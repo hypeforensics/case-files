@@ -8,17 +8,27 @@
 | Buy when RSI(14) closes below 30, sell when it closes above 70 | **OVERHYPED** |
 | "91% win rate" Triple RSI on the S&P 500 since 1993 (Quantified Strategies, post on X with ~76K views) | **OVERHYPED** (the win rate is real; the returns are not) |
 
+## Corrections to the video
+The numbers in this folder are right; a few lines in the video said them less precisely:
+- **0:08** The classic rule won 254 of 304 closed trades (83.6%). Ten of the 314 trades were still open at the end.
+- **0:25** The $10,000-to-about-$300 example is a separate AIG stress test of the classic rule, not part of the 20-market test.
+- **3:18** The rule beat 1,998 of 2,000 random runs on SPY, 1,995 on QQQ and all 2,000 on the DAX (not "every run" on all three).
+- **4:49** Counting all trades at the end of the test, the win rate fell from 81.85% without a stop to 31.07% with the 5% stop.
+- **6:16** We did not reproduce 91% exactly. The published rules gave 78%. Connors' version gave 89% at the close before costs, and 79% at the next open with costs.
+- **Title** "It Still Lost" means it trailed buy and hold in 18 of 20 markets; it made money in 17 of 20.
+- **7:19 English captions** said "175"; the narration says "84 and 91". Fixed.
+
 ## Claim 1: RSI 30/70 (`rsi_backtest.py`)
 20 markets: SPY, QQQ, Apple, Microsoft, Amazon, Nvidia, Tesla, Google, Meta, JPMorgan, GLD, Bitcoin, Ethereum, EUR/USD, BIST 100, Turkish Airlines, Aselsan, Garanti BBVA, DAX, USO.
 
 | | Result |
 |---|---|
 | Trades (closed) | 314 (304) |
-| Win rate, closed trades | **84%** |
+| Win rate, closed trades | **84%** (254 of 304; 82% counting the 10 open trades at their end value) |
 | Average win / average loss | +15.7% / **-16.8%** |
 | Markets with a profit | 17 / 20 |
 | Markets where the rule beat buy and hold | **2 / 20** (DAX, and oil where it lost less) |
-| Markets where it beat the median of 2,000 random-entry runs | 13 / 20 (all 2,000 runs on SPY, QQQ and DAX) |
+| Markets where it beat the median of 2,000 random-entry runs | 13 / 20 (SPY 1,998, QQQ 1,995 and DAX all 2,000 of 2,000 runs) |
 | Time in the market | about one third |
 | $10,000 in SPY, 2010 | rule ≈ $36K, buy and hold ≈ $88K |
 | Nvidia | rule +44%, buy and hold +49,389% |
@@ -47,7 +57,7 @@ A tight stop removes the disaster and the win rate with it. No setting wins ofte
 
 ## Claim 2: "91% win rate" Triple RSI (`triple_rsi.py`)
 - **As written on the page** (SPY 1993-2026, at the close, no costs): 41 trades, 78%. It does not reproduce the claim.
-- **Larry Connors' original rules** reproduce it: 5-day RSI below 30, falling three days in a row, below 60 three days ago, close above the 200-day average; exit when the 5-day RSI rises above 50. At the close, no costs: **92 trades, 89% winners, +1.35% per trade** (claim: 91%, +1.4%).
+- **Larry Connors' original rules** come close, but do not reproduce it exactly: 5-day RSI below 30, falling three days in a row, below 60 three days ago, close above the 200-day average; exit when the 5-day RSI rises above 50. At the close, no costs: **92 trades, 89% winners, +1.35% per trade** (claim: 91%, +1.4%). At the next day's open with no costs: 81.5%; with 0.2% cost: 79.4%.
 
 | SPY since 1993 | Result |
 |---|---|
