@@ -2,7 +2,7 @@
 
 **Claim:** a MACD + 200 EMA strategy with an 86% win rate, from a viral video with 4.6M+ views.
 **What we found:** the 86% figure never appears inside the original video (only in its title), and no backtest is shown.
-**Our test:** 20 markets, daily candles, 2010–2025, real costs, no hindsight.
+**Our test:** 20 markets, daily candles, 2010–2025 (later start for Bitcoin, Ethereum, Meta and Tesla), real costs, no hindsight.
 
 ## Verdict: OVERHYPED
 
@@ -17,6 +17,15 @@
 | Original video's stop (below the 200 EMA) | 569 trades, **47%** win rate |
 
 The strategy is not useless: it has a small positive edge in some markets. But 86% does not show up in any of the 20 markets, and simply holding the asset beat it almost everywhere.
+
+## Notes on the video
+The numbers in this folder are right; a few lines in the video were less precise:
+- **"15 years, 2010–2025"** applies to most markets. Bitcoin (2015), Ethereum (2018), Meta (2013) and Tesla (2011) have shorter histories.
+- **Strategy vs buy and hold:** the strategy risks 1% of the account per trade and sits in cash most of the time, so its returns are not directly comparable to fully invested buy and hold.
+- **"Made around 10% at best"** (5:08): the best was Apple at 13%.
+- **0.3R target, 77%:** that version made 897 trades, not 697 (shorter trades free up more entries).
+- **Break-even at 40%** is before costs; with the 0.2% cost it is slightly higher.
+- A trade still open at the end of the data is not counted.
 
 ## Rules we tested
 - **Long:** close above the 200 EMA, MACD line crosses above the signal line **below zero**

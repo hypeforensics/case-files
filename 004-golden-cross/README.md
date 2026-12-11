@@ -9,6 +9,17 @@
 | It makes you more money than holding | **FALSE** (beat buy and hold in 2 of 20) |
 | Overall | **HALF TRUE**: it is insurance, and insurance has a premium |
 
+## Corrections to the video
+The numbers in this folder are right; a few lines in the video were less precise:
+- **2:16 Treasury bill interest** applies to the long S&P test from 1993 only. In the 20-market test, cash earns 0%.
+- **"2010 to November 2026"**: younger assets start later (Bitcoin 2015, Ethereum 2018, Meta 2013, Tesla 2011).
+- **5:54 "In 17 or 18 of the 20 markets, all three versions fell behind":** each version trailed buy and hold in 17 or 18 markets (200-day 18, golden cross 17, 10-month 17); all three together trailed in 16.
+- **4:18 "+16%" and "+24%"** use signal-day closes. At the next day's open, where the rule trades, the sale was 11% off the low and the buy-back 28% higher.
+- **"12 times in five months"** counts every switch (6 exits + 6 entries); **"108 times"** counts round trips.
+- **"19 out of 20" smaller worst fall** is for the 200-day rule. The 10-month rule: 15 of 20; golden cross: 14 of 20. In some markets the difference is small (Tesla −74% → −71%).
+- **Jones' words** on screen are paraphrased from his 2014 interview in Tony Robbins' book, not a verbatim quote.
+- **0:11 "$100 into 5 million"** refers to the monthly (10-month) version from 1900.
+
 ## 20 markets, 2010 – Nov 2026 (cash earns 0%)
 SPY, QQQ, Apple, Microsoft, Amazon, Nvidia, Tesla, Google, Meta, JPMorgan, GLD, Bitcoin, Ethereum, EUR/USD, BIST 100, Turkish Airlines, Aselsan, Garanti BBVA, DAX, USO.
 

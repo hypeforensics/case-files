@@ -1,7 +1,7 @@
 # Case #002: AI trading bots (Claude & ChatGPT)
 
 **Claims:** four viral "AI trading bot" claims with over 1 million combined views.
-**Our tests:** 7 years of Bitcoin 5-minute candles, 10 years of US stock data, more than a million simulated portfolios, and a 24-month blind test of Claude.
+**Our tests:** 7 years of Bitcoin 5-minute candles, 10 years of US stock data, about 640,000 simulated portfolios, and a 24-month blind test of Claude.
 
 | Claim | Verdict |
 |---|---|
@@ -9,6 +9,15 @@
 | "I Tested Letting Claude Trade For A Month and Made $102k" (AI Pathways, 394K views) | **OVERHYPED** |
 | "ChatGPT Trading Strategy 88% Win Rate" (Trading with DaviddTech, 557K views) | **OVERHYPED** |
 | Copy-paste "AI arbitrage bots", "source code in the description" | **EMPTY PROMISE** |
+
+## Corrections to the video
+The numbers in this folder are right; these lines in the video were wrong or too strong:
+- **0:22 "More than a million simulated portfolios"** is wrong: the tests used about **640,000** (10,000 for May 2026, 130 months × 3,000, and 24 × 10,000 in the blind test).
+- **5:37–5:53 "Same strategy"** is too strong. The sanity check matched the version **without** the MACD filter (116 trades at 69% vs his 111 at 70%). With the filter, the version behind the 88% claim, our code made 81 trades on the same dates, against his 25. So the filtered setup may differ from his. The 6,056-trade result uses the filtered version as we read the rules.
+- **2:40 "Plus 48%. Not 155."** +48% is our equal-weight Black-Scholes estimate. His +155% is his real account, with position sizes and option prices we can't see.
+- **"1,500 US stocks"** are today's S&P 500/400/600 members; companies that died since are missing (survivorship bias).
+- **0.15%** is per round trip (fee plus slippage), on the cheap side for retail.
+- **"Seven years of Bitcoin data"**: January 2020 to October 2026, almost seven years.
 
 ## Claim 1: +1,322% in 48 hours
 No account, no trade history, no strategy: just a post and a number. Nothing to test.
