@@ -1,0 +1,1 @@
+{"picks": ["S09","S10","S07","S47","S29"], "reason": "Favoring the strongest 1-3 month momentum leaders trading above their 200dma (S09, S10, S07, S47) plus low-vol uptrending defensive S29 to buffer the weak, below-200dma market."}

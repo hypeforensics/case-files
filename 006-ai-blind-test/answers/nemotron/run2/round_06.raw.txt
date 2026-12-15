@@ -1,0 +1,1 @@
+{"picks": ["S95","S41","S09","S33","S18"], "reason": "Top momentum names with strongest 1-month returns, near 12-month highs, and well above their 200-day moving averages."}

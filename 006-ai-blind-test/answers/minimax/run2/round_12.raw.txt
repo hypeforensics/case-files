@@ -1,0 +1,1 @@
+{"picks": ["S51", "S98", "S50", "S34", "S74"], "reason": "These five show the strongest 1-month relative momentum, positive 3-6 month trends, and prices above their 200-day averages in a falling market."}

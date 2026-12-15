@@ -1,0 +1,1 @@
+{"picks": ["S99","S90","S48","S41","S45"], "reason": "Selected stocks with strong 1- and 3-month momentum, near 12-month highs, and well above their 200-day averages."}

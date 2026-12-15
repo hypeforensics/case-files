@@ -1,0 +1,1 @@
+{"picks": ["S23", "S37", "S62", "S91", "S96"], "reason": "Selected top performers exhibiting superior relative strength, resilience above their 200-day moving averages, and strong multi-month momentum during a broad market downturn."}

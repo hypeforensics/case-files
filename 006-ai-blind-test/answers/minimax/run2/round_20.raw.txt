@@ -1,0 +1,1 @@
+{"picks": ["S88", "S36", "S41", "S13", "S77"], "reason": "These five show the strongest positive multi-month momentum, trading above their 200-DMAs with low volatility, ideal for a one-month hold."}

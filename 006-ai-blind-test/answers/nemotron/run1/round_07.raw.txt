@@ -1,0 +1,1 @@
+{"picks": ["S99","S45","S48","S90","S54"], "reason": "Strongest one-month and twelve-month momentum trading at or near 52-week highs above their 200-day moving averages."}

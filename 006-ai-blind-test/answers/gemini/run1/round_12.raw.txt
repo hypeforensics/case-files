@@ -1,0 +1,1 @@
+{"picks": ["S98", "S51", "S50", "S74", "S34"], "reason": "Selected leaders exhibiting exceptional relative strength and positive momentum well above their 200-day moving averages during a market correction."}

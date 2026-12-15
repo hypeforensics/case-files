@@ -1,0 +1,1 @@
+{"picks": ["S22", "S36", "S39", "S55", "S77"], "reason": "Selected top performers exhibiting strong multi-month relative momentum, positive recent returns, and trading near 52-week highs."}

@@ -1,0 +1,1 @@
+{"picks": ["S01","S32","S34","S41","S96"], "reason": "Targeting top multi-timeframe momentum leaders trading near 52-week highs in a strong bull market."}

@@ -1,0 +1,1 @@
+{"picks": ["S60", "S81", "S35", "S88", "S30"], "reason": "Selected high-momentum sector leaders demonstrating exceptional relative strength and near-52-week highs despite a declining broader market."}

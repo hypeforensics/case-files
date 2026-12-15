@@ -1,0 +1,1 @@
+{"picks": ["S98","S51","S50","S34","S55"], "reason": "In a sharp index pullback, I'm buying the strongest relative-strength winners (top 12m returns, positive recent momentum) still holding above their 200-day averages, as they historically bounce back hardest."}

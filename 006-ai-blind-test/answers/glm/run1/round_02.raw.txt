@@ -1,0 +1,1 @@
+{"picks": ["S50","S46","S54","S29","S98"], "reason": "Strong 1m/3m momentum, near 12-month highs, and well above rising 200dma across diversified sectors."}

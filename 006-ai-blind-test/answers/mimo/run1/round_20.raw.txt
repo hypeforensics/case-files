@@ -1,0 +1,1 @@
+{"picks": ["S88","S72","S77","S13","S41"], "reason": "Strongest momentum and above-200dma relative strength in a down market with controlled volatility."}

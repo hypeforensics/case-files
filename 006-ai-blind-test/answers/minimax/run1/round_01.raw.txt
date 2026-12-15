@@ -1,0 +1,1 @@
+{"picks": ["S04", "S65", "S85", "S87", "S93"], "reason": "These screen strongest on one-month momentum and relative strength near 52-week highs and above 200-day averages in a falling market."}

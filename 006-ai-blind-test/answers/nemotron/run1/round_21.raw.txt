@@ -1,0 +1,1 @@
+{"picks": ["S01","S32","S34","S53","S96"], "reason": "Strong multi-period momentum at or near 52-week highs in a market above its 200-day average."}

@@ -1,0 +1,1 @@
+{"picks": ["S01","S29","S38","S82","S92"], "reason": "Best combination of positive one-month momentum, proximity to 12-month highs, and strength above the 200-day moving average."}

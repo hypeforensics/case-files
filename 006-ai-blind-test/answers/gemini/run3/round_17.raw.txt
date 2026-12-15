@@ -1,0 +1,1 @@
+{"picks": ["S09","S10","S47","S07","S33"], "reason": "Selected top performers exhibiting the strongest multi-timeframe momentum, high relative strength versus the index, and trading nearest to their 52-week highs."}

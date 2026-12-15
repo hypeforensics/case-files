@@ -1,0 +1,44 @@
+ROUND 23 of 24. Date hidden. Stock names hidden (IDs are random and change every round).
+Market index: {"index_ret1m%": -0.9, "index_ret3m%": -7.6, "index_ret12m%": 10.5, "index_vs200dma%": -2.7, "index_vol60d%": 33}
+
+id,sector,ret1m%,ret3m%,ret6m%,ret12m%,offHigh12m%,vol60d%,vs200dma%
+S01,Health Care,-21.4,-23.2,-26.5,-15.6,-33.7,62,-24.2
+S02,Health Care,-5.6,-12.8,-35.7,-32.1,-50.1,42,-29.0
+S03,Financials,-3.2,-14.5,-3.7,11.9,-18.6,44,-4.7
+S05,Consumer Discretionary,10.7,8.2,17.7,46.0,-3.6,39,13.5
+S07,Information Technology,0.2,-17.6,-25.5,-32.9,-33.9,41,-16.8
+S09,Financials,-5.0,0.6,-4.3,6.5,-9.3,31,-0.2
+S10,Consumer Discretionary,6.1,-7.5,-22.1,-23.4,-32.7,62,-12.5
+S14,Information Technology,-6.6,-10.6,-10.3,17.9,-16.0,35,-7.4
+S18,Industrials,-1.4,-3.5,-14.9,4.6,-23.9,40,-10.1
+S22,Real Estate,-2.1,2.2,3.6,28.8,-6.3,27,1.7
+S24,Industrials,5.0,10.5,7.9,21.4,-2.9,32,9.8
+S27,Consumer Staples,5.2,3.3,11.9,36.9,-7.6,31,7.1
+S36,Industrials,-0.0,3.3,14.1,26.9,-1.6,28,8.5
+S40,Information Technology,0.5,-11.9,-23.0,24.2,-27.1,69,-13.0
+S41,Consumer Discretionary,-4.9,-17.5,-34.7,-26.2,-41.1,35,-26.0
+S42,Industrials,5.1,4.4,-12.1,4.7,-15.9,25,-1.8
+S44,Consumer Discretionary,-0.2,1.2,-5.4,-15.8,-26.9,44,-0.9
+S47,Real Estate,4.4,23.8,2.9,35.6,-4.9,30,9.0
+S48,Information Technology,-5.3,-24.2,-8.3,36.0,-41.2,92,-14.0
+S50,Financials,-8.0,-15.0,-14.9,-2.8,-19.7,40,-10.7
+S55,Industrials,-8.7,-13.1,-5.3,-9.2,-14.8,29,-8.8
+S57,Industrials,-0.5,-8.9,-2.2,10.4,-14.4,51,-3.2
+S58,Health Care,-0.8,2.3,0.8,11.3,-8.6,25,0.5
+S59,Financials,-2.3,1.5,0.0,32.7,-4.8,30,2.8
+S61,Consumer Staples,-7.3,-30.4,-35.0,-39.5,-39.5,44,-27.2
+S63,Health Care,-3.7,-8.3,-11.4,2.1,-19.7,27,-7.9
+S64,Information Technology,-3.4,-13.1,-11.9,-8.6,-33.6,53,-8.4
+S65,Industrials,-12.8,-23.6,-24.8,-11.9,-28.7,37,-19.7
+S68,Consumer Discretionary,5.6,3.9,13.7,35.3,-1.5,24,8.1
+S69,Industrials,-6.3,-16.6,-9.9,3.1,-23.5,43,-10.6
+S71,Materials,1.1,-1.9,-1.3,16.1,-11.5,31,-1.1
+S72,Energy,-15.7,-14.0,-17.4,-28.9,-29.0,53,-16.0
+S73,Health Care,-11.6,-24.3,-19.6,-7.7,-26.7,43,-18.8
+S79,Industrials,0.8,11.8,13.6,12.7,-1.5,20,8.4
+S86,Financials,-3.6,-7.8,-6.9,15.5,-14.0,33,-4.7
+S88,Consumer Discretionary,-11.2,-26.0,-27.7,-39.0,-41.1,55,-24.2
+S89,Materials,-17.3,-23.9,-31.2,-39.4,-39.5,52,-27.2
+S90,Health Care,-6.0,12.3,5.8,26.7,-9.1,31,5.2
+S92,Health Care,9.1,-22.8,-21.0,-43.9,-43.9,48,-18.4
+S95,Materials,-7.5,-16.7,-13.7,17.7,-19.3,35,-7.8

@@ -1,0 +1,168 @@
+{
+ "round": 3,
+ "decision_date": "2016-05-31",
+ "exit_date": "2016-06-30",
+ "spy_next%": 0.348,
+ "stocks": {
+  "S03": {
+   "ticker": "C",
+   "ret_next%": -8.976
+  },
+  "S04": {
+   "ticker": "USB",
+   "ret_next%": -5.19
+  },
+  "S09": {
+   "ticker": "NRG",
+   "ret_next%": -8.486
+  },
+  "S13": {
+   "ticker": "EFX",
+   "ret_next%": 2.124
+  },
+  "S14": {
+   "ticker": "CDW",
+   "ret_next%": -5.827
+  },
+  "S16": {
+   "ticker": "IFF",
+   "ret_next%": -1.838
+  },
+  "S17": {
+   "ticker": "EXPD",
+   "ret_next%": 1.009
+  },
+  "S26": {
+   "ticker": "MSCI",
+   "ret_next%": -3.346
+  },
+  "S28": {
+   "ticker": "BF-B",
+   "ret_next%": 2.08
+  },
+  "S29": {
+   "ticker": "WELL",
+   "ret_next%": 10.535
+  },
+  "S32": {
+   "ticker": "NFLX",
+   "ret_next%": -10.812
+  },
+  "S33": {
+   "ticker": "ROK",
+   "ret_next%": -1.06
+  },
+  "S34": {
+   "ticker": "FIX",
+   "ret_next%": 1.781
+  },
+  "S36": {
+   "ticker": "EXR",
+   "ret_next%": 0.421
+  },
+  "S40": {
+   "ticker": "BBY",
+   "ret_next%": -3.987
+  },
+  "S45": {
+   "ticker": "PSA",
+   "ret_next%": 1.497
+  },
+  "S46": {
+   "ticker": "PRU",
+   "ret_next%": -9.981
+  },
+  "S47": {
+   "ticker": "NCLH",
+   "ret_next%": -14.156
+  },
+  "S49": {
+   "ticker": "NI",
+   "ret_next%": 11.148
+  },
+  "S56": {
+   "ticker": "AVY",
+   "ret_next%": 0.497
+  },
+  "S57": {
+   "ticker": "EVRG",
+   "ret_next%": 0.25
+  },
+  "S61": {
+   "ticker": "DIS",
+   "ret_next%": -1.411
+  },
+  "S65": {
+   "ticker": "AKAM",
+   "ret_next%": 2.473
+  },
+  "S67": {
+   "ticker": "ALGN",
+   "ret_next%": 2.182
+  },
+  "S70": {
+   "ticker": "MDT",
+   "ret_next%": 7.816
+  },
+  "S74": {
+   "ticker": "CTSH",
+   "ret_next%": -6.836
+  },
+  "S75": {
+   "ticker": "APO",
+   "ret_next%": -7.734
+  },
+  "S76": {
+   "ticker": "L",
+   "ret_next%": 1.507
+  },
+  "S77": {
+   "ticker": "XYL",
+   "ret_next%": -0.022
+  },
+  "S79": {
+   "ticker": "LII",
+   "ret_next%": 4.149
+  },
+  "S80": {
+   "ticker": "DAL",
+   "ret_next%": -16.176
+  },
+  "S82": {
+   "ticker": "KLAC",
+   "ret_next%": 0.439
+  },
+  "S88": {
+   "ticker": "IT",
+   "ret_next%": -4.143
+  },
+  "S89": {
+   "ticker": "SYF",
+   "ret_next%": -18.974
+  },
+  "S91": {
+   "ticker": "PSX",
+   "ret_next%": -1.269
+  },
+  "S92": {
+   "ticker": "AOS",
+   "ret_next%": 7.059
+  },
+  "S94": {
+   "ticker": "MCO",
+   "ret_next%": -4.998
+  },
+  "S96": {
+   "ticker": "MDLZ",
+   "ret_next%": 2.715
+  },
+  "S98": {
+   "ticker": "AXON",
+   "ret_next%": 11.22
+  },
+  "S99": {
+   "ticker": "ATO",
+   "ret_next%": 11.55
+  }
+ }
+}

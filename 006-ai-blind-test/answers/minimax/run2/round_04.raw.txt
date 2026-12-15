@@ -1,0 +1,1 @@
+{"picks": ["S18", "S51", "S71", "S88", "S99"], "reason": "All five show positive momentum across 1/3/6/12-month windows, are at 12-month highs, trade well above their 200DMAs, and carry relatively low volatility."}

@@ -1,0 +1,1 @@
+{"picks": ["S88","S57","S77","S67","S16"], "reason": "Strong multi-timeframe momentum with stocks near 12-month highs, above rising 200dma, and moderate volatility favors one-month continuation."}

@@ -1,0 +1,1 @@
+{"picks":["S15","S34","S52","S61","S93"],"reason":"These stocks combine the strongest multi-horizon momentum with prices at or near their 12-month highs."}

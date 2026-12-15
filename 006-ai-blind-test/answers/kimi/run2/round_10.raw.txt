@@ -1,0 +1,1 @@
+{"picks":["S60","S81","S88","S35","S30"],"reason":"These stocks combine strong recent relative strength with persistent medium-term momentum and prices near their highs."}

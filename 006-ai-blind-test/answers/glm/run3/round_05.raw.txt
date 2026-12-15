@@ -1,0 +1,1 @@
+{"picks": ["S64","S08","S11","S23","S78"], "reason": "These show the strongest 1-month momentum with positive 3-12M trends, near 12-month highs, and above their 200-day averages in a low-volatility uptrending market."}

@@ -1,0 +1,1 @@
+{"picks": ["S58", "S16", "S98", "S01", "S34"], "reason": "All five show strong positive momentum, near 12-month highs, and trading well above their 200-day moving averages."}

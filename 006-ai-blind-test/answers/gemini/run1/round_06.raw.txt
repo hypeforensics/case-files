@@ -1,0 +1,1 @@
+{"picks": ["S95", "S41", "S09", "S18", "S33"], "reason": "Selected top momentum leaders showing consistent multi-timeframe outperformance and trading at or near 52-week highs."}

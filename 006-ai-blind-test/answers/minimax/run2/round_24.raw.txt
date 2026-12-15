@@ -1,0 +1,1 @@
+{"picks": ["S93", "S52", "S34", "S61", "S26"], "reason": "Each is at or near its 12-month high with positive 1m/3m/6m/12m momentum and prices above their 200-day moving averages."}

@@ -1,0 +1,1 @@
+{"picks": ["S08","S11","S23","S64","S78"], "reason": "Strongest one-month momentum names trading near their 12-month highs and well above the 200-day average."}

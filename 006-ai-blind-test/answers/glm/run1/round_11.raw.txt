@@ -1,0 +1,1 @@
+{"picks": ["S66","S43","S77","S44","S11"], "reason": "These five have the strongest multi-horizon momentum, trade near 12-month highs well above their 200-day averages, and span different sectors to balance risk."}

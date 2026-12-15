@@ -1,0 +1,1 @@
+{"picks": ["S95","S20","S64","S11","S15"], "reason": "Strongest multi-month momentum trading near 12-month highs and well above the 200-day average."}

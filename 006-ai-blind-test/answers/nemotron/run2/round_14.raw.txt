@@ -1,0 +1,1 @@
+{"picks": ["S08","S69","S78","S99","S77"], "reason": "Strongest relative strength and momentum near highs while the market declined"}

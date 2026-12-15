@@ -1,0 +1,1 @@
+{"picks": ["S02", "S60", "S72", "S90", "S92"], "reason": "Selected diversified sector leaders trading within 3% of 52-week highs with dominant multi-month momentum and strong moving average support."}

@@ -1,0 +1,1 @@
+{"picks": ["S18", "S99", "S71", "S51", "S88"], "reason": "All five trade at 12-month highs well above their 200-day lines with strong 1-12 month momentum and moderate volatility, favoring continuation."}

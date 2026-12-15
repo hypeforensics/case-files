@@ -1,0 +1,44 @@
+ROUND 10 of 24. Date hidden. Stock names hidden (IDs are random and change every round).
+Market index: {"index_ret1m%": -5.7, "index_ret3m%": -1.4, "index_ret12m%": 2.9, "index_vs200dma%": -0.1, "index_vol60d%": 12}
+
+id,sector,ret1m%,ret3m%,ret6m%,ret12m%,offHigh12m%,vol60d%,vs200dma%
+S04,Consumer Discretionary,2.7,7.8,9.4,26.4,-0.3,11,11.5
+S05,Utilities,-4.3,-3.3,-0.4,16.1,-5.5,13,1.4
+S08,Financials,-10.8,-3.4,2.7,-1.7,-11.7,26,-0.8
+S11,Health Care,-11.5,-31.4,-14.7,0.3,-31.4,33,-20.4
+S25,Information Technology,-7.3,9.3,47.6,50.8,-9.5,24,23.1
+S30,Financials,3.2,13.7,24.5,44.1,-1.5,17,20.4
+S34,Industrials,-14.8,-13.8,-4.2,-7.8,-17.1,30,-7.4
+S35,Industrials,5.4,11.6,26.0,34.3,-1.6,15,17.6
+S37,Materials,-16.8,-30.7,-38.7,-23.2,-41.9,30,-28.7
+S40,Industrials,-11.7,-10.7,-16.8,11.2,-19.7,23,-9.7
+S43,Consumer Discretionary,3.0,11.8,4.6,12.0,-6.4,27,4.6
+S44,Real Estate,-7.0,-6.4,-3.0,-13.2,-14.9,17,-3.7
+S45,Consumer Discretionary,-9.9,-11.2,7.9,8.3,-13.3,22,-3.7
+S46,Consumer Discretionary,-20.9,-37.2,-46.2,-36.5,-51.2,45,-37.3
+S50,Information Technology,-4.4,-10.2,-1.0,-2.3,-20.8,34,-7.3
+S51,Information Technology,-2.9,10.3,16.4,27.0,-4.9,19,11.2
+S52,Industrials,-10.6,-2.5,7.5,5.1,-11.2,22,1.0
+S54,Consumer Staples,0.6,10.2,11.7,30.0,-1.9,13,11.3
+S55,Communication Services,-3.2,15.8,16.8,34.2,-5.6,28,13.9
+S59,Real Estate,4.0,13.1,21.9,16.7,-0.5,14,13.6
+S60,Health Care,11.5,28.3,71.8,100.5,-0.0,42,41.2
+S63,Information Technology,-13.4,3.0,16.7,10.2,-14.6,31,10.5
+S64,Information Technology,-6.6,-8.0,18.7,17.1,-9.3,26,1.0
+S65,Consumer Staples,-0.1,16.1,13.0,15.4,-4.6,16,13.2
+S67,Health Care,-2.2,3.5,19.4,31.1,-5.2,23,13.7
+S71,Financials,-8.3,-10.8,-7.5,-24.7,-27.3,25,-8.9
+S73,Health Care,0.3,3.5,27.3,31.2,-1.9,16,17.2
+S74,Industrials,-11.7,-1.1,8.1,19.4,-14.3,24,4.1
+S75,Consumer Discretionary,-14.0,-14.8,-7.3,-8.3,-23.3,23,-7.5
+S76,Consumer Staples,2.8,6.8,18.9,33.3,0.0,27,12.3
+S78,Financials,6.8,-3.4,3.3,7.3,-7.2,19,3.1
+S80,Information Technology,-6.4,1.8,14.4,24.9,-8.6,22,7.6
+S81,Information Technology,9.2,17.6,66.6,60.5,-1.1,24,27.8
+S84,Communication Services,-5.6,-4.6,-10.1,-4.4,-17.7,22,-5.5
+S88,Materials,4.9,11.5,27.0,64.8,-4.5,17,21.1
+S89,Materials,0.9,8.5,20.3,29.2,-0.7,12,14.0
+S91,Industrials,-3.0,12.1,19.0,34.7,-5.1,20,14.6
+S95,Industrials,-8.8,-4.4,-8.9,-19.5,-21.5,22,-8.4
+S96,Consumer Discretionary,-1.5,-8.7,-1.7,11.0,-14.1,20,-1.9
+S97,Industrials,-16.8,-13.7,-29.0,-36.2,-45.3,30,-24.5

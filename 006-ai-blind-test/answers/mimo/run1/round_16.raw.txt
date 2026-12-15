@@ -1,0 +1,1 @@
+{"picks": ["S60","S02","S90","S92","S91"], "reason": "Strong multi-month momentum, near 12-month highs, above 200dma, and moderate volatility."}

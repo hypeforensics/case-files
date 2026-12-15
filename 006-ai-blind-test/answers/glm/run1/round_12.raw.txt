@@ -1,0 +1,1 @@
+{"picks": ["S98","S50","S51","S34","S74"], "reason": "Favor stocks with strongest recent momentum, positive 3-month returns, and prices above their 200dma while the market breaks down."}

@@ -1,0 +1,1 @@
+{"picks": ["S41","S01","S55","S81","S96"], "reason": "Highest one-month momentum near 12-month highs with strong volume and positive trend versus the 200-day average"}

@@ -1,0 +1,1 @@
+{"picks": ["S22","S39","S55","S97","S71"], "reason": "Strongest momentum leaders near 12-month highs, well above their 200-day moving averages, in an otherwise weak market."}

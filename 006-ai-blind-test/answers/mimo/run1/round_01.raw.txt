@@ -1,0 +1,1 @@
+{"picks": ["S04","S93","S52","S65","S87"], "reason": "All show strong positive momentum (top ret1m) with price at or near 12-month highs and above 200DMA, favoring trend continuation in a down market."}

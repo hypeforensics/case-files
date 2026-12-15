@@ -1,0 +1,1 @@
+{"picks": ["S18", "S99", "S71", "S51", "S88"], "reason": "Each shows strong 1-month momentum with positive multi-month trends, near 12-month highs, and low volatility, favoring continued upside."}

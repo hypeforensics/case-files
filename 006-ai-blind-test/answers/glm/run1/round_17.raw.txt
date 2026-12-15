@@ -1,0 +1,1 @@
+{"picks": ["S09","S10","S47","S07","S29"], "reason": "Favoring the strongest relative-strength names trading near 12-month highs above their 200dma (S09, S10, S47, S07) plus low-vol uptrending defensive S29 to hedge a weak market."}

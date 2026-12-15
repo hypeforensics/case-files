@@ -1,0 +1,1 @@
+{"picks": ["S55","S84","S86","S63","S05"], "reason": "Strongest momentum names near 12-month highs with solid trends in a flat-to-bullish market."}

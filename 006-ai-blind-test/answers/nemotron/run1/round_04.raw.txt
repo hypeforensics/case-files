@@ -1,0 +1,1 @@
+{"picks": ["S48","S71","S99","S18","S88"], "reason": "Highest 1-month momentum with strong price above 200-day moving average"}

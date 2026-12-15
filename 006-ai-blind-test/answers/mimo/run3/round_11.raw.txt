@@ -1,0 +1,1 @@
+{"picks": ["S66","S77","S44","S43","S11"], "reason": "Strong multi-horizon momentum, near 12-month highs, and trading well above 200-day moving averages."}

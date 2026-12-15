@@ -1,0 +1,1 @@
+{"picks": ["S35", "S22", "S67", "S29", "S28"], "reason": "Selected high-momentum leaders across diverse sectors trading at or near 52-week highs with superior multi-horizon relative strength."}

@@ -1,0 +1,1 @@
+{"picks": ["S95","S41","S09","S33","S89"], "reason": "Strongest combined momentum with near-12-month highs, prices well above the 200-day average, and solid multi-month trends."}

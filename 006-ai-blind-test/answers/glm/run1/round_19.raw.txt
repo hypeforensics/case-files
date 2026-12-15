@@ -1,0 +1,1 @@
+{"picks": ["S16","S58","S98","S66","S93"], "reason": "Strongest multi-horizon momentum leaders near 12-month highs and above their 200dma, plus a steady uptrending staples name on a pullback."}

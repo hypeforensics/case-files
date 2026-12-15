@@ -1,0 +1,1 @@
+{"picks": ["S55", "S77", "S22", "S54", "S36"], "reason": "These five show consistent positive 1-12 month momentum with prices near 52-week highs and above their 200-day averages."}

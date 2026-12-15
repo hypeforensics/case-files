@@ -1,0 +1,168 @@
+{
+ "round": 12,
+ "decision_date": "2020-02-28",
+ "exit_date": "2020-03-31",
+ "spy_next%": -12.487,
+ "stocks": {
+  "S01": {
+   "ticker": "CASY",
+   "ret_next%": -18.728
+  },
+  "S03": {
+   "ticker": "SLB",
+   "ret_next%": -50.203
+  },
+  "S04": {
+   "ticker": "BNY",
+   "ret_next%": -15.589
+  },
+  "S05": {
+   "ticker": "MMM",
+   "ret_next%": -8.53
+  },
+  "S06": {
+   "ticker": "CVX",
+   "ret_next%": -22.37
+  },
+  "S09": {
+   "ticker": "TROW",
+   "ret_next%": -16.433
+  },
+  "S11": {
+   "ticker": "KO",
+   "ret_next%": -16.549
+  },
+  "S13": {
+   "ticker": "CF",
+   "ret_next%": -26.207
+  },
+  "S15": {
+   "ticker": "MCK",
+   "ret_next%": -3.289
+  },
+  "S17": {
+   "ticker": "MSI",
+   "ret_next%": -19.453
+  },
+  "S20": {
+   "ticker": "INTC",
+   "ret_next%": -2.522
+  },
+  "S22": {
+   "ticker": "ACN",
+   "ret_next%": -9.596
+  },
+  "S27": {
+   "ticker": "BRK-B",
+   "ret_next%": -11.394
+  },
+  "S29": {
+   "ticker": "OMC",
+   "ret_next%": -19.966
+  },
+  "S30": {
+   "ticker": "ZBRA",
+   "ret_next%": -12.973
+  },
+  "S31": {
+   "ticker": "DOC",
+   "ret_next%": -24.621
+  },
+  "S32": {
+   "ticker": "PM",
+   "ret_next%": -9.285
+  },
+  "S34": {
+   "ticker": "WST",
+   "ret_next%": 1.122
+  },
+  "S40": {
+   "ticker": "HAL",
+   "ret_next%": -59.184
+  },
+  "S41": {
+   "ticker": "KMI",
+   "ret_next%": -27.387
+  },
+  "S42": {
+   "ticker": "VST",
+   "ret_next%": -16.275
+  },
+  "S50": {
+   "ticker": "AMAT",
+   "ret_next%": -21.163
+  },
+  "S51": {
+   "ticker": "CLX",
+   "ret_next%": 8.675
+  },
+  "S53": {
+   "ticker": "HBAN",
+   "ret_next%": -31.877
+  },
+  "S55": {
+   "ticker": "HWM",
+   "ret_next%": -45.281
+  },
+  "S60": {
+   "ticker": "EBAY",
+   "ret_next%": -13.222
+  },
+  "S62": {
+   "ticker": "RTX",
+   "ret_next%": -27.766
+  },
+  "S72": {
+   "ticker": "WM",
+   "ret_next%": -16.089
+  },
+  "S73": {
+   "ticker": "BDX",
+   "ret_next%": -3.065
+  },
+  "S74": {
+   "ticker": "J",
+   "ret_next%": -14.154
+  },
+  "S75": {
+   "ticker": "EXPE",
+   "ret_next%": -42.731
+  },
+  "S77": {
+   "ticker": "EOG",
+   "ret_next%": -43.218
+  },
+  "S80": {
+   "ticker": "IP",
+   "ret_next%": -15.774
+  },
+  "S81": {
+   "ticker": "QCOM",
+   "ret_next%": -12.914
+  },
+  "S87": {
+   "ticker": "CIEN",
+   "ret_next%": 3.537
+  },
+  "S90": {
+   "ticker": "FIS",
+   "ret_next%": -12.71
+  },
+  "S91": {
+   "ticker": "TMO",
+   "ret_next%": -2.4
+  },
+  "S96": {
+   "ticker": "NUE",
+   "ret_next%": -11.825
+  },
+  "S97": {
+   "ticker": "IR",
+   "ret_next%": -24.367
+  },
+  "S98": {
+   "ticker": "SBAC",
+   "ret_next%": 2.007
+  }
+ }
+}

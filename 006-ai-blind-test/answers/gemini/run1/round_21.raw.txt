@@ -1,0 +1,1 @@
+{"picks": ["S01", "S32", "S34", "S41", "S96"], "reason": "Selected high-momentum leaders trading within 2% of 52-week highs with top-tier 1-month and 3-month relative strength."}

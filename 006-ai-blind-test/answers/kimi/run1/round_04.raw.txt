@@ -1,0 +1,1 @@
+{"picks":["S18","S51","S71","S88","S99"],"reason":"These stocks combine strong multi-period momentum, new-high price action, and relatively controlled volatility."}

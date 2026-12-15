@@ -1,0 +1,1 @@
+{"picks": ["S81","S41","S32","S26","S96"], "reason": "Strongest recent momentum stocks trading near their 12-month highs with solid upside trends."}

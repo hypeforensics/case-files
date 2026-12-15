@@ -1,0 +1,1 @@
+{"picks": ["S04","S93","S52","S87","S91"], "reason": "In a falling market, I favor stocks with positive momentum, defensive sectors, and strength above their 200-day moving average."}

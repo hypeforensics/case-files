@@ -1,0 +1,168 @@
+{
+ "round": 7,
+ "decision_date": "2017-08-31",
+ "exit_date": "2017-09-29",
+ "spy_next%": 2.015,
+ "stocks": {
+  "S02": {
+   "ticker": "CRM",
+   "ret_next%": -2.168
+  },
+  "S03": {
+   "ticker": "BALL",
+   "ret_next%": 3.276
+  },
+  "S04": {
+   "ticker": "COO",
+   "ret_next%": -5.47
+  },
+  "S05": {
+   "ticker": "AMCR",
+   "ret_next%": -3.486
+  },
+  "S06": {
+   "ticker": "L",
+   "ret_next%": 2.748
+  },
+  "S07": {
+   "ticker": "APA",
+   "ret_next%": 17.92
+  },
+  "S08": {
+   "ticker": "DRI",
+   "ret_next%": -4.032
+  },
+  "S09": {
+   "ticker": "NTRS",
+   "ret_next%": 3.876
+  },
+  "S13": {
+   "ticker": "GLW",
+   "ret_next%": 4.033
+  },
+  "S17": {
+   "ticker": "BLK",
+   "ret_next%": 6.701
+  },
+  "S18": {
+   "ticker": "HAS",
+   "ret_next%": -0.59
+  },
+  "S19": {
+   "ticker": "HPE",
+   "ret_next%": 5.504
+  },
+  "S22": {
+   "ticker": "KO",
+   "ret_next%": -0.399
+  },
+  "S24": {
+   "ticker": "ACGL",
+   "ret_next%": 1.192
+  },
+  "S26": {
+   "ticker": "TDG",
+   "ret_next%": -1.922
+  },
+  "S27": {
+   "ticker": "LYB",
+   "ret_next%": 10.436
+  },
+  "S30": {
+   "ticker": "BSX",
+   "ret_next%": 5.88
+  },
+  "S31": {
+   "ticker": "UNP",
+   "ret_next%": 10.133
+  },
+  "S33": {
+   "ticker": "HLT",
+   "ret_next%": 7.959
+  },
+  "S38": {
+   "ticker": "AVGO",
+   "ret_next%": -3.387
+  },
+  "S39": {
+   "ticker": "ACN",
+   "ret_next%": 3.296
+  },
+  "S40": {
+   "ticker": "CHRW",
+   "ret_next%": 7.745
+  },
+  "S41": {
+   "ticker": "IBKR",
+   "ret_next%": 7.417
+  },
+  "S42": {
+   "ticker": "FDX",
+   "ret_next%": 5.471
+  },
+  "S43": {
+   "ticker": "DTE",
+   "ret_next%": -3.704
+  },
+  "S45": {
+   "ticker": "MU",
+   "ret_next%": 23.022
+  },
+  "S48": {
+   "ticker": "MSCI",
+   "ret_next%": 1.998
+  },
+  "S50": {
+   "ticker": "SW",
+   "ret_next%": 11.508
+  },
+  "S53": {
+   "ticker": "ERIE",
+   "ret_next%": -0.182
+  },
+  "S54": {
+   "ticker": "AMAT",
+   "ret_next%": 15.448
+  },
+  "S62": {
+   "ticker": "CPT",
+   "ret_next%": 3.044
+  },
+  "S63": {
+   "ticker": "CTSH",
+   "ret_next%": 2.501
+  },
+  "S67": {
+   "ticker": "SHW",
+   "ret_next%": 5.532
+  },
+  "S69": {
+   "ticker": "WAB",
+   "ret_next%": 7.34
+  },
+  "S70": {
+   "ticker": "FISV",
+   "ret_next%": 4.244
+  },
+  "S72": {
+   "ticker": "TRV",
+   "ret_next%": 1.728
+  },
+  "S73": {
+   "ticker": "ALLE",
+   "ret_next%": 10.072
+  },
+  "S90": {
+   "ticker": "CI",
+   "ret_next%": 2.68
+  },
+  "S98": {
+   "ticker": "COHR",
+   "ret_next%": 14.784
+  },
+  "S99": {
+   "ticker": "NOW",
+   "ret_next%": 1.153
+  }
+ }
+}

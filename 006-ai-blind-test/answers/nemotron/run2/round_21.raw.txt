@@ -1,0 +1,1 @@
+{"picks": ["S41","S01","S34","S55","S96"], "reason": "Picked the strongest momentum names near 12-month highs with positive 200-day moving average spacing to maximize one-month continuation gains."}

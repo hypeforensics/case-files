@@ -1,0 +1,1 @@
+{"picks": ["S15", "S61", "S93", "S34", "S52"], "reason": "These are the strongest momentum leaders, trading near 12-month highs and well above their 200-day averages in a rising market."}

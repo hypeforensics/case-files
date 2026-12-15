@@ -1,0 +1,1 @@
+{"picks": ["S05", "S55", "S63", "S80", "S86"], "reason": "Selected the top five momentum leaders across distinct sectors trading near 52-week highs with strong multi-month relative strength."}

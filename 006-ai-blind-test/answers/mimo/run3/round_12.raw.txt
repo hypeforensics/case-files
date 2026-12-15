@@ -1,0 +1,1 @@
+{"picks": ["S98","S50","S55","S34","S51"], "reason": "Strongest momentum and relative strength with shallow drawdowns while the index is down 9.3%."}

@@ -1,0 +1,1 @@
+{"picks": ["S44","S77","S66","S11","S43"], "reason": "Strong multi-month momentum, near highs, and above-200DMA uptrends across these five."}

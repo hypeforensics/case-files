@@ -1,0 +1,1 @@
+{"picks": ["S28","S29","S57","S67","S35"], "reason": "Strongest combined momentum (high 1m/3m/6m/12m returns, at 12-month highs, well above 200dma) with market in an uptrend."}

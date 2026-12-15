@@ -1,0 +1,1 @@
+{"picks": ["S02", "S60", "S72", "S90", "S92"], "reason": "Each shows strong 1-month momentum with positive multi-month trends, near 52-week highs, and above their 200-day averages across five sectors."}

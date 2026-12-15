@@ -1,0 +1,1 @@
+{"picks": ["S50","S54","S29","S55","S21"], "reason": "Strongest multi-horizon momentum: leaders up big over 1-12m, trading at/near 12m highs well above their 200dma with moderate volatility."}

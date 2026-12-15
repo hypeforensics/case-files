@@ -1,0 +1,1 @@
+{"picks": ["S08", "S10", "S69", "S78", "S99"], "reason": "Selected top relative strength leaders that generated positive returns during the market pullback while trading near 52-week highs with powerful intermediate momentum."}

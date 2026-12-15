@@ -1,0 +1,1 @@
+{"picks": ["S88", "S67", "S77", "S26", "S16"], "reason": "Each shows strong positive momentum across 1-12 months while near 12-month highs and well above its 200-day moving average."}

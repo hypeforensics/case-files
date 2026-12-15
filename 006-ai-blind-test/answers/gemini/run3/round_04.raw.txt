@@ -1,0 +1,1 @@
+{"picks": ["S18", "S51", "S71", "S88", "S99"], "reason": "Selected top momentum leaders trading at new 52-week highs with strong multi-month relative strength across defensive and industrial sectors."}

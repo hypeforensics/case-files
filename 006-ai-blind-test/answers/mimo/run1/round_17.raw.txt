@@ -1,0 +1,1 @@
+{"picks": ["S09","S10","S07","S47","S33"], "reason": "Strongest combined momentum: leading 1m/3m returns, near 12-month highs, above 200-day averages in a flat market."}

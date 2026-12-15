@@ -1,0 +1,44 @@
+ROUND 18 of 24. Date hidden. Stock names hidden (IDs are random and change every round).
+Market index: {"index_ret1m%": -2.3, "index_ret3m%": -1.1, "index_ret12m%": -8.0, "index_vs200dma%": 1.4, "index_vol60d%": 17}
+
+id,sector,ret1m%,ret3m%,ret6m%,ret12m%,offHigh12m%,vol60d%,vs200dma%
+S04,Communication Services,-6.8,-5.8,-13.7,-38.8,-38.9,49,-8.8
+S06,Information Technology,-2.6,-11.8,1.6,9.3,-13.1,20,-2.5
+S08,Energy,-16.1,-16.9,-3.4,16.1,-24.2,45,-6.0
+S11,Utilities,-3.4,-3.6,-16.4,-7.4,-19.4,20,-8.5
+S12,Health Care,-9.1,-19.4,-23.9,-18.1,-29.6,24,-17.4
+S18,Energy,-4.5,-10.1,-11.9,3.1,-17.4,23,-6.5
+S19,Industrials,-5.3,-10.4,-10.2,-11.9,-20.6,26,-5.0
+S21,Health Care,-7.9,-17.6,-2.2,5.3,-19.5,17,-6.9
+S22,Consumer Discretionary,2.6,15.7,26.1,37.2,-2.4,19,20.5
+S26,Information Technology,4.4,24.5,11.4,-17.7,-25.3,32,15.7
+S28,Health Care,1.8,5.8,15.3,3.6,-3.7,18,10.9
+S31,Health Care,-4.8,-16.9,-15.4,-18.0,-21.2,18,-11.4
+S32,Health Care,-6.3,-1.1,14.5,-1.0,-9.9,28,8.5
+S33,Financials,-2.6,0.6,14.3,-17.9,-17.9,23,9.4
+S35,Real Estate,-9.2,-11.7,0.5,14.5,-16.0,29,-1.7
+S36,Industrials,1.8,15.7,19.2,12.3,-8.5,37,18.9
+S39,Consumer Discretionary,-2.5,33.1,51.5,29.1,-2.6,30,37.3
+S43,Consumer Staples,-1.0,-1.6,14.1,20.3,-3.2,17,7.0
+S44,Financials,-3.5,0.6,16.6,-1.0,-5.3,19,8.6
+S46,Industrials,1.3,3.6,15.7,11.3,-1.0,19,11.9
+S49,Utilities,-6.9,-7.9,-16.5,-5.1,-18.6,21,-9.3
+S51,Industrials,-8.9,-5.7,16.3,-1.7,-9.8,24,9.4
+S54,Consumer Discretionary,7.6,-3.0,18.8,26.8,-4.9,22,11.7
+S55,Financials,8.1,12.3,10.8,17.4,-2.3,26,13.7
+S57,Consumer Discretionary,-2.6,-2.9,4.5,8.8,-4.1,16,3.4
+S58,Utilities,0.6,1.4,-7.4,-2.0,-12.5,18,-0.9
+S64,Consumer Discretionary,1.6,-2.0,3.5,-4.2,-10.9,27,5.1
+S65,Industrials,-5.8,-4.7,-18.3,-3.3,-22.4,25,-4.9
+S67,Health Care,-6.9,-1.1,-6.9,-10.6,-13.9,18,-3.8
+S68,Materials,-3.4,0.3,-12.5,-16.2,-23.6,33,-4.8
+S71,Communication Services,-0.7,4.2,24.6,44.4,-7.2,41,15.1
+S75,Health Care,-4.1,2.3,16.6,-19.0,-19.0,24,8.2
+S76,Energy,1.2,-22.5,-32.7,48.0,-33.9,50,-16.5
+S77,Consumer Staples,9.4,2.4,5.2,18.7,-1.1,20,6.7
+S82,Industrials,3.1,-1.6,-8.7,-13.8,-23.2,31,-1.1
+S89,Communication Services,4.2,12.7,3.8,-14.5,-17.7,27,8.1
+S91,Industrials,-1.6,-0.6,15.8,9.7,-3.8,20,10.9
+S93,Financials,-0.3,2.9,8.1,-0.7,-2.8,25,9.5
+S97,Consumer Discretionary,6.6,-4.5,14.3,46.8,-5.6,20,11.7
+S99,Financials,-1.3,-3.9,5.2,-4.4,-15.1,16,3.3

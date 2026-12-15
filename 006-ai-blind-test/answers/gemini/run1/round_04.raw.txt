@@ -1,0 +1,1 @@
+{"picks": ["S18", "S51", "S71", "S78", "S88"], "reason": "All five stocks are leading distinct sectors at fresh 52-week highs with dominant multi-horizon momentum and low drawdowns."}

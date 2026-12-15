@@ -1,0 +1,1 @@
+{"picks": ["S95","S20","S64","S15","S11"], "reason": "Strongest recent momentum (top 1- and 3-month returns) while at or near 12-month highs and well above the 200-day average, positioned to extend with the rising market."}

@@ -1,0 +1,1 @@
+{"picks": ["S43","S86","S11","S26","S77"], "reason": "Strong recent momentum, near 52-week highs, and sustained uptrends above the 200-day moving average."}

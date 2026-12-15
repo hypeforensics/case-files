@@ -1,0 +1,1 @@
+{"picks": ["S08","S69","S77","S99","S10"], "reason": "Strong positive 1-month momentum with robust 3-6 month returns, near 12-month highs, and above 200-day moving averages."}

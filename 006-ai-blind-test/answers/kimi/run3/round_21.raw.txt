@@ -1,0 +1,1 @@
+{"picks":["S26","S32","S34","S96","S97"],"reason":"Strong multi-horizon momentum near 12-month highs favors continued gains without the most extreme volatility."}

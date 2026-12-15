@@ -1,0 +1,1 @@
+{"picks": ["S50","S12","S54","S21","S29"], "reason": "Strongest one-month momentum among stocks within 3% of their 12-month high and well above the 200-day average, a setup likely to keep advancing."}

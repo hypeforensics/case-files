@@ -1,0 +1,1 @@
+{"picks": ["S99","S48","S90","S45","S02"], "reason": "Picked stocks with strong multi-month momentum, prices at or near 52-week highs, and well above the 200-day moving average."}

@@ -1,0 +1,1 @@
+{"picks":["S09","S10","S47","S07","S29"],"reason":"Strong multi-horizon momentum and relative strength, with defensive ballast from staples and utilities."}

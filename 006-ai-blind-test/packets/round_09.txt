@@ -1,0 +1,44 @@
+ROUND 9 of 24. Date hidden. Stock names hidden (IDs are random and change every round).
+Market index: {"index_ret1m%": -8.4, "index_ret3m%": -13.5, "index_ret12m%": -4.9, "index_vs200dma%": -8.0, "index_vol60d%": 24}
+
+id,sector,ret1m%,ret3m%,ret6m%,ret12m%,offHigh12m%,vol60d%,vs200dma%
+S02,Real Estate,-2.2,-1.5,2.7,2.9,-6.6,23,2.0
+S03,Industrials,-8.0,-10.8,-3.1,-1.5,-12.7,25,-2.7
+S11,Industrials,-11.9,-28.4,-25.1,-21.2,-32.3,42,-20.9
+S14,Energy,-21.4,-40.1,-45.2,-44.7,-53.3,30,-39.8
+S15,Consumer Discretionary,-12.0,-5.0,0.1,46.5,-17.9,34,-1.7
+S16,Industrials,-12.1,-14.6,-10.0,-20.0,-26.3,31,-13.7
+S17,Consumer Discretionary,-15.1,-26.6,-32.8,-27.7,-40.2,36,-28.2
+S19,Consumer Staples,-6.0,-0.4,3.1,-4.4,-8.7,22,2.2
+S20,Consumer Staples,-5.3,-10.5,-7.0,-18.9,-21.6,29,-7.8
+S23,Information Technology,9.2,4.1,6.7,2.2,-2.9,41,10.0
+S30,Real Estate,-5.2,0.4,5.3,7.1,-8.4,24,3.3
+S34,Industrials,-6.7,-25.0,-4.7,-25.0,-26.8,41,-12.3
+S36,Information Technology,-8.4,-10.3,2.2,15.7,-11.2,36,-2.4
+S37,Information Technology,-4.9,-7.4,7.9,28.4,-10.1,48,4.0
+S40,Industrials,-11.9,-9.5,1.3,13.1,-12.6,27,-3.3
+S41,Real Estate,-5.5,-5.1,-1.7,-0.6,-6.7,25,-0.7
+S43,Information Technology,-6.3,-12.1,3.3,-3.5,-13.7,29,-4.5
+S47,Industrials,-10.9,-16.8,0.1,4.9,-19.5,33,-5.4
+S48,Information Technology,-6.8,-21.9,-11.6,35.4,-21.9,47,-8.0
+S51,Consumer Staples,-9.1,-5.1,-2.4,1.3,-15.2,31,-0.2
+S54,Consumer Discretionary,-6.5,-19.8,-5.3,19.1,-20.0,29,-6.6
+S59,Industrials,-10.7,-25.4,-11.6,-19.5,-28.8,38,-17.1
+S62,Real Estate,-2.7,9.3,13.7,15.4,-7.1,29,13.5
+S65,Utilities,-13.5,-48.4,-44.2,-47.0,-51.5,129,-42.6
+S67,Financials,-6.1,-15.1,2.0,9.0,-17.9,37,-5.5
+S69,Energy,-0.9,-21.4,-37.0,-39.2,-40.9,63,-25.3
+S70,Utilities,-4.1,-0.6,-2.2,5.0,-6.9,21,1.0
+S74,Consumer Discretionary,-31.0,-44.6,-21.4,66.6,-53.8,85,-19.9
+S75,Industrials,-16.1,-23.4,-9.7,-17.0,-26.0,31,-17.1
+S82,Real Estate,-9.2,-5.9,-5.2,-8.0,-12.2,23,-2.5
+S83,Health Care,-9.5,-13.4,-5.4,6.5,-14.5,26,-4.9
+S84,Energy,-15.6,-31.4,-29.4,-25.9,-33.7,44,-23.5
+S85,Consumer Discretionary,-12.3,-21.6,-40.2,-40.1,-50.1,65,-32.8
+S86,Industrials,-5.9,-16.3,-17.9,-23.5,-28.9,35,-15.1
+S89,Industrials,-7.5,-9.5,-7.2,-22.0,-27.3,29,-9.0
+S91,Consumer Discretionary,0.2,1.5,18.5,13.1,-1.6,24,8.5
+S95,Information Technology,-10.9,-9.6,-20.1,-25.0,-39.3,42,-19.4
+S96,Utilities,-1.4,2.8,7.2,-7.6,-7.6,21,4.8
+S97,Consumer Discretionary,-6.7,-10.9,-8.9,-10.1,-17.5,34,-7.2
+S99,Industrials,-12.8,-19.3,-8.5,-22.3,-26.1,33,-12.5

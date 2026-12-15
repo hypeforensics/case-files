@@ -1,0 +1,1 @@
+{"picks": ["S88","S34","S13","S18","S36"], "reason": "Strong one-month momentum with prices above the 200-day moving average and near 52-week highs"}

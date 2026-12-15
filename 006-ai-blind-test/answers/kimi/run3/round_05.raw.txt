@@ -1,0 +1,1 @@
+{"picks":["S08","S11","S23","S42","S64"],"reason":"These stocks combine strong multi-timeframe momentum, near-high technical strength, and relatively controlled volatility."}

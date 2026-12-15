@@ -1,0 +1,1 @@
+{"picks": ["S08","S99","S77","S10","S69"], "reason": "Picked five momentum leaders with positive 1-month returns, near 12-month highs, and strong above-200-DMA relative strength to capture continued outperformance."}

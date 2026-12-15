@@ -1,0 +1,1 @@
+{"picks": ["S04", "S52", "S85", "S87", "S93"], "reason": "Selected top relative-strength leaders with positive short- and medium-term momentum trading near highs above their 200-day moving averages during a market correction."}

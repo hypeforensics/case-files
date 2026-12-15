@@ -1,0 +1,1 @@
+{"picks": ["S21", "S29", "S50", "S54", "S60"], "reason": "Selected top momentum stocks trading at or near 52-week highs with strong positive returns across all time horizons."}

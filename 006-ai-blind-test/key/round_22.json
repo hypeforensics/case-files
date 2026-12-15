@@ -1,0 +1,168 @@
+{
+ "round": 22,
+ "decision_date": "2024-10-31",
+ "exit_date": "2024-11-29",
+ "spy_next%": 5.963,
+ "stocks": {
+  "S01": {
+   "ticker": "SRE",
+   "ret_next%": 12.355
+  },
+  "S05": {
+   "ticker": "WMB",
+   "ret_next%": 11.743
+  },
+  "S08": {
+   "ticker": "VST",
+   "ret_next%": 27.913
+  },
+  "S11": {
+   "ticker": "STLD",
+   "ret_next%": 11.318
+  },
+  "S14": {
+   "ticker": "PH",
+   "ret_next%": 11.118
+  },
+  "S16": {
+   "ticker": "CPT",
+   "ret_next%": 8.645
+  },
+  "S17": {
+   "ticker": "TPR",
+   "ret_next%": 31.254
+  },
+  "S19": {
+   "ticker": "DECK",
+   "ret_next%": 21.798
+  },
+  "S20": {
+   "ticker": "IDXX",
+   "ret_next%": 3.644
+  },
+  "S29": {
+   "ticker": "AAPL",
+   "ret_next%": 5.171
+  },
+  "S33": {
+   "ticker": "AMGN",
+   "ret_next%": -10.941
+  },
+  "S34": {
+   "ticker": "NOW",
+   "ret_next%": 12.481
+  },
+  "S36": {
+   "ticker": "WEC",
+   "ret_next%": 6.691
+  },
+  "S42": {
+   "ticker": "HOOD",
+   "ret_next%": 59.813
+  },
+  "S43": {
+   "ticker": "MU",
+   "ret_next%": -1.706
+  },
+  "S46": {
+   "ticker": "PSA",
+   "ret_next%": 5.771
+  },
+  "S47": {
+   "ticker": "CI",
+   "ret_next%": 7.303
+  },
+  "S51": {
+   "ticker": "LRCX",
+   "ret_next%": -0.632
+  },
+  "S54": {
+   "ticker": "BSX",
+   "ret_next%": 7.903
+  },
+  "S55": {
+   "ticker": "NCLH",
+   "ret_next%": 6.117
+  },
+  "S58": {
+   "ticker": "APD",
+   "ret_next%": 7.664
+  },
+  "S60": {
+   "ticker": "DIS",
+   "ret_next%": 22.11
+  },
+  "S61": {
+   "ticker": "KHC",
+   "ret_next%": -3.241
+  },
+  "S63": {
+   "ticker": "MRVL",
+   "ret_next%": 15.703
+  },
+  "S65": {
+   "ticker": "ATO",
+   "ret_next%": 9.672
+  },
+  "S68": {
+   "ticker": "WMT",
+   "ret_next%": 12.874
+  },
+  "S69": {
+   "ticker": "CSCO",
+   "ret_next%": 8.107
+  },
+  "S70": {
+   "ticker": "ITW",
+   "ret_next%": 6.277
+  },
+  "S75": {
+   "ticker": "ALL",
+   "ret_next%": 11.683
+  },
+  "S80": {
+   "ticker": "SNA",
+   "ret_next%": 12.657
+  },
+  "S83": {
+   "ticker": "CARR",
+   "ret_next%": 6.394
+  },
+  "S84": {
+   "ticker": "VRT",
+   "ret_next%": 16.754
+  },
+  "S86": {
+   "ticker": "RJF",
+   "ret_next%": 14.209
+  },
+  "S87": {
+   "ticker": "ECHO",
+   "ret_next%": 0.918
+  },
+  "S89": {
+   "ticker": "UDR",
+   "ret_next%": 8.699
+  },
+  "S90": {
+   "ticker": "DGX",
+   "ret_next%": 5.057
+  },
+  "S92": {
+   "ticker": "EMR",
+   "ret_next%": 22.975
+  },
+  "S95": {
+   "ticker": "NTAP",
+   "ret_next%": 6.357
+  },
+  "S96": {
+   "ticker": "PODD",
+   "ret_next%": 15.225
+  },
+  "S99": {
+   "ticker": "CMI",
+   "ret_next%": 14.566
+  }
+ }
+}

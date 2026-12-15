@@ -1,0 +1,168 @@
+{
+ "round": 19,
+ "decision_date": "2023-05-31",
+ "exit_date": "2023-06-30",
+ "spy_next%": 6.48,
+ "stocks": {
+  "S01": {
+   "ticker": "ON",
+   "ret_next%": 13.134
+  },
+  "S05": {
+   "ticker": "JCI",
+   "ret_next%": 14.784
+  },
+  "S06": {
+   "ticker": "LHX",
+   "ret_next%": 12.009
+  },
+  "S11": {
+   "ticker": "XYL",
+   "ret_next%": 12.395
+  },
+  "S15": {
+   "ticker": "GLW",
+   "ret_next%": 13.729
+  },
+  "S16": {
+   "ticker": "UBER",
+   "ret_next%": 13.815
+  },
+  "S17": {
+   "ticker": "CL",
+   "ret_next%": 3.576
+  },
+  "S19": {
+   "ticker": "WY",
+   "ret_next%": 17.703
+  },
+  "S22": {
+   "ticker": "RSG",
+   "ret_next%": 8.503
+  },
+  "S25": {
+   "ticker": "CINF",
+   "ret_next%": 1.612
+  },
+  "S26": {
+   "ticker": "INTU",
+   "ret_next%": 9.322
+  },
+  "S32": {
+   "ticker": "MCHP",
+   "ret_next%": 19.041
+  },
+  "S34": {
+   "ticker": "MCO",
+   "ret_next%": 9.732
+  },
+  "S36": {
+   "ticker": "AFL",
+   "ret_next%": 8.706
+  },
+  "S37": {
+   "ticker": "CI",
+   "ret_next%": 13.948
+  },
+  "S38": {
+   "ticker": "ATO",
+   "ret_next%": 0.92
+  },
+  "S40": {
+   "ticker": "DVN",
+   "ret_next%": 6.379
+  },
+  "S41": {
+   "ticker": "DOC",
+   "ret_next%": 0.701
+  },
+  "S42": {
+   "ticker": "ZBH",
+   "ret_next%": 14.53
+  },
+  "S43": {
+   "ticker": "HAL",
+   "ret_next%": 15.743
+  },
+  "S48": {
+   "ticker": "INCY",
+   "ret_next%": 1.137
+  },
+  "S49": {
+   "ticker": "WMT",
+   "ret_next%": 7.02
+  },
+  "S51": {
+   "ticker": "PH",
+   "ret_next%": 21.72
+  },
+  "S58": {
+   "ticker": "CPRT",
+   "ret_next%": 4.133
+  },
+  "S59": {
+   "ticker": "ROK",
+   "ret_next%": 18.252
+  },
+  "S60": {
+   "ticker": "ADP",
+   "ret_next%": 5.779
+  },
+  "S63": {
+   "ticker": "WST",
+   "ret_next%": 14.296
+  },
+  "S64": {
+   "ticker": "IBKR",
+   "ret_next%": 7.562
+  },
+  "S65": {
+   "ticker": "F",
+   "ret_next%": 26.083
+  },
+  "S66": {
+   "ticker": "WDC",
+   "ret_next%": -2.066
+  },
+  "S68": {
+   "ticker": "PODD",
+   "ret_next%": 5.138
+  },
+  "S69": {
+   "ticker": "WAT",
+   "ret_next%": 6.098
+  },
+  "S71": {
+   "ticker": "SJM",
+   "ret_next%": 0.737
+  },
+  "S79": {
+   "ticker": "KHC",
+   "ret_next%": -6.142
+  },
+  "S84": {
+   "ticker": "DE",
+   "ret_next%": 17.476
+  },
+  "S93": {
+   "ticker": "MDLZ",
+   "ret_next%": -0.115
+  },
+  "S94": {
+   "ticker": "BRO",
+   "ret_next%": 10.444
+  },
+  "S95": {
+   "ticker": "REG",
+   "ret_next%": 10.958
+  },
+  "S98": {
+   "ticker": "KLAC",
+   "ret_next%": 9.488
+  },
+  "S99": {
+   "ticker": "KMB",
+   "ret_next%": 3.722
+  }
+ }
+}

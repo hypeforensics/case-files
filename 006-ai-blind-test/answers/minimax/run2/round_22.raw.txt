@@ -1,0 +1,1 @@
+{"picks": ["S05", "S55", "S63", "S80", "S86"], "reason": "These five show the strongest one-month momentum with consistent multi-month trends, near 12-month highs, and sector diversification for a rising market."}

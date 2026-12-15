@@ -1,0 +1,1 @@
+{"picks": ["S60","S81","S30","S88","S35"], "reason": "Strongest momentum and relative strength vs200dma with positive 1m returns in a down market."}

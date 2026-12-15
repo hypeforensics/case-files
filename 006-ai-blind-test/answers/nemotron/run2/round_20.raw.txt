@@ -1,0 +1,1 @@
+{"picks": ["S88","S77","S13","S36","S41"], "reason": "Low-volatility stocks near 52-week highs with positive momentum and above-200dma relative strength."}

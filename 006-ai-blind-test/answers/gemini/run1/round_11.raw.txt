@@ -1,0 +1,1 @@
+{"picks": ["S11", "S26", "S43", "S66", "S86"], "reason": "Selected top performers exhibiting superior multi-timeframe relative strength and trading near 52-week highs."}

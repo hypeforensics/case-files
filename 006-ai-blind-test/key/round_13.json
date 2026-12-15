@@ -1,0 +1,168 @@
+{
+ "round": 13,
+ "decision_date": "2020-07-31",
+ "exit_date": "2020-08-31",
+ "spy_next%": 6.98,
+ "stocks": {
+  "S04": {
+   "ticker": "WELL",
+   "ret_next%": 8.56
+  },
+  "S07": {
+   "ticker": "HRL",
+   "ret_next%": 0.236
+  },
+  "S10": {
+   "ticker": "IBKR",
+   "ret_next%": 7.096
+  },
+  "S11": {
+   "ticker": "SHW",
+   "ret_next%": 3.779
+  },
+  "S12": {
+   "ticker": "VRT",
+   "ret_next%": 11.931
+  },
+  "S13": {
+   "ticker": "HSY",
+   "ret_next%": 2.781
+  },
+  "S14": {
+   "ticker": "HPQ",
+   "ret_next%": 11.206
+  },
+  "S15": {
+   "ticker": "ROP",
+   "ret_next%": -1.216
+  },
+  "S16": {
+   "ticker": "WAB",
+   "ret_next%": 7.195
+  },
+  "S20": {
+   "ticker": "LITE",
+   "ret_next%": -7.358
+  },
+  "S21": {
+   "ticker": "WAT",
+   "ret_next%": 1.459
+  },
+  "S24": {
+   "ticker": "BIIB",
+   "ret_next%": 4.714
+  },
+  "S26": {
+   "ticker": "GD",
+   "ret_next%": 1.779
+  },
+  "S27": {
+   "ticker": "TRV",
+   "ret_next%": 1.416
+  },
+  "S28": {
+   "ticker": "MRSH",
+   "ret_next%": -1.449
+  },
+  "S36": {
+   "ticker": "ETN",
+   "ret_next%": 10.418
+  },
+  "S38": {
+   "ticker": "HPE",
+   "ret_next%": -2.026
+  },
+  "S40": {
+   "ticker": "KMI",
+   "ret_next%": -1.986
+  },
+  "S44": {
+   "ticker": "COP",
+   "ret_next%": 1.337
+  },
+  "S45": {
+   "ticker": "USB",
+   "ret_next%": -1.194
+  },
+  "S50": {
+   "ticker": "DVA",
+   "ret_next%": -0.721
+  },
+  "S53": {
+   "ticker": "LYV",
+   "ret_next%": 21.342
+  },
+  "S54": {
+   "ticker": "IEX",
+   "ret_next%": 9.35
+  },
+  "S56": {
+   "ticker": "NTAP",
+   "ret_next%": 6.975
+  },
+  "S58": {
+   "ticker": "UBER",
+   "ret_next%": 11.137
+  },
+  "S62": {
+   "ticker": "CPT",
+   "ret_next%": 0.143
+  },
+  "S64": {
+   "ticker": "DELL",
+   "ret_next%": 10.446
+  },
+  "S68": {
+   "ticker": "XYL",
+   "ret_next%": 10.22
+  },
+  "S77": {
+   "ticker": "VMRK",
+   "ret_next%": 5.258
+  },
+  "S78": {
+   "ticker": "IVZ",
+   "ret_next%": 2.995
+  },
+  "S81": {
+   "ticker": "CBOE",
+   "ret_next%": 5.148
+  },
+  "S84": {
+   "ticker": "PAYX",
+   "ret_next%": 6.327
+  },
+  "S85": {
+   "ticker": "CNP",
+   "ret_next%": 6.364
+  },
+  "S89": {
+   "ticker": "IRM",
+   "ret_next%": 6.74
+  },
+  "S90": {
+   "ticker": "KEYS",
+   "ret_next%": -1.372
+  },
+  "S92": {
+   "ticker": "DG",
+   "ret_next%": 6.029
+  },
+  "S93": {
+   "ticker": "P",
+   "ret_next%": -14.558
+  },
+  "S95": {
+   "ticker": "CDNS",
+   "ret_next%": 1.519
+  },
+  "S97": {
+   "ticker": "LUV",
+   "ret_next%": 21.658
+  },
+  "S98": {
+   "ticker": "DRI",
+   "ret_next%": 14.19
+  }
+ }
+}

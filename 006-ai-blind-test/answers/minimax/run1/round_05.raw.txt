@@ -1,0 +1,1 @@
+{"picks": ["S64", "S11", "S08", "S23", "S78"], "reason": "These are the strongest momentum leaders, all positive over 1/3/6/12 months, at or near 52-week highs and well above their 200-day averages."}

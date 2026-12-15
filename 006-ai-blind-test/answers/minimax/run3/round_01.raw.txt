@@ -1,0 +1,1 @@
+{"picks": ["S93", "S52", "S04", "S87", "S85"], "reason": "These five show consistent positive 1-3 month momentum while trading above their 200-day averages, favoring defensives in a weak market."}

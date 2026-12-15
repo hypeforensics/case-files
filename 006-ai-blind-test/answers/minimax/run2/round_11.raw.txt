@@ -1,0 +1,1 @@
+{"picks": ["S43", "S11", "S86", "S26", "S66"], "reason": "These five show the strongest positive 1- and 3-month momentum with rising multi-month trends, near 12-month highs, and prices well above their 200-day moving averages."}

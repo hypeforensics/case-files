@@ -1,0 +1,1 @@
+{"picks":["S05","S24","S27","S47","S68"],"reason":"These stocks combine the strongest multi-period momentum and relative strength with positive 200-day trends in a weak, volatile market."}

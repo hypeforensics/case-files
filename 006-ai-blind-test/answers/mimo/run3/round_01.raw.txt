@@ -1,0 +1,1 @@
+{"picks": ["S04","S93","S52","S87","S65"], "reason": "These show the strongest momentum and relative strength versus the falling index, with positive 1-month returns and trading near or above their 200-day moving averages."}

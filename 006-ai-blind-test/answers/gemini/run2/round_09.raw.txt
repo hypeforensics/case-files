@@ -1,0 +1,1 @@
+{"picks": ["S23", "S30", "S62", "S91", "S96"], "reason": "These five stocks demonstrate exceptional relative strength, maintaining positive 3-month returns and trading above their 200-day moving averages despite severe market weakness."}

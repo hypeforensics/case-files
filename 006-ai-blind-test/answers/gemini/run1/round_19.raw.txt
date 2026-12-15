@@ -1,0 +1,1 @@
+{"picks": ["S16", "S58", "S98", "S01", "S34"], "reason": "Selected top performers displaying strong multi-horizon momentum, trading within 4% of 52-week highs and well above their 200-day moving averages."}

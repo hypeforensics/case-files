@@ -1,0 +1,1 @@
+{"picks":["S01","S29","S38","S50","S82"],"reason":"These stocks show the strongest combined short- and medium-term momentum, with most trading near their 12-month highs."}

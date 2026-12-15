@@ -1,0 +1,1 @@
+{"picks": ["S08", "S11", "S23", "S64", "S78"], "reason": "These screen strongest on 1-month momentum with multi-month confirmation, near 12-month highs, and trading well above their 200-day moving averages."}

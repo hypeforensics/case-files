@@ -1,0 +1,1 @@
+{"picks": ["S88","S72","S77","S13","S18"], "reason": "Selected the strongest momentum leaders with positive multi-month returns, price above 200dma, and low drawdowns to ride relative strength in a weak tape."}

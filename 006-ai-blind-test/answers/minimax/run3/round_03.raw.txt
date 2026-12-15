@@ -1,0 +1,1 @@
+{"picks": ["S88", "S57", "S67", "S36", "S77"], "reason": "These five show the strongest 1-month momentum while also holding consistent 3-12 month uptrends, trading near 52-week highs and well above their 200-day averages."}

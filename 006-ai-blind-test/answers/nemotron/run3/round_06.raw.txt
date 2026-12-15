@@ -1,0 +1,1 @@
+{"picks": ["S95","S41","S33","S09","S18"], "reason": "Highest 12-month momentum, within 3% of 12-month highs, and well above the 200-day average."}

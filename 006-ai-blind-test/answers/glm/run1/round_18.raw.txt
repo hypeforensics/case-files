@@ -1,0 +1,1 @@
+{"picks": ["S22","S39","S55","S77","S97"], "reason": "Selected the strongest multi-horizon momentum leaders trading near 12-month highs and well above their 200-day averages, offering the best risk-adjusted upside for a one-month hold."}

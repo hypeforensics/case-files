@@ -1,0 +1,1 @@
+{"picks": ["S22", "S55", "S77", "S54", "S28"], "reason": "These five show the strongest positive momentum across 1-12 months while trading near 12-month highs and above their 200-day moving averages."}

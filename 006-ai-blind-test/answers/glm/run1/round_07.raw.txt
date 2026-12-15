@@ -1,0 +1,1 @@
+{"picks": ["S99","S45","S41","S90","S48"], "reason": "Strong 1-3 month momentum, near 12-month highs, above 200dma, and manageable volatility across tech, financials, and healthcare leaders."}

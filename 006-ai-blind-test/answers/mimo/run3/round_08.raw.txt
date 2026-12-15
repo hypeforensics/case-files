@@ -1,0 +1,1 @@
+{"picks": ["S35", "S28", "S29", "S67", "S57"], "reason": "Strong multi-month momentum, at or near 12-month highs, and well above the 200-day moving average."}

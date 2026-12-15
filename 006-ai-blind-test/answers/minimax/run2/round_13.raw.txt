@@ -1,0 +1,1 @@
+{"picks": ["S95", "S20", "S11", "S15", "S64"], "reason": "These five show the strongest multi-month momentum while sitting near 52-week highs and well above their 200-day moving averages."}

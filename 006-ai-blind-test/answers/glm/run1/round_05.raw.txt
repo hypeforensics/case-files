@@ -1,0 +1,1 @@
+{"picks": ["S23","S08","S11","S64","S42"], "reason": "These five combine positive 1-month momentum with strong 3-6-12 month trends, sit near 12-month highs well above their 200-day averages, and carry moderate volatility, maximizing upside in a mild consolidation within an uptrend."}

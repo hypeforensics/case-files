@@ -1,0 +1,1 @@
+{"picks": ["S50", "S54", "S21", "S29", "S55"], "reason": "These five show the strongest consistent 1-6 month momentum with prices near 12-month highs and well above their 200-day averages."}

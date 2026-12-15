@@ -1,0 +1,1 @@
+{"picks": ["S97","S38","S98","S82","S29"], "reason": "Strongest 3-12 month momentum, near 12-month highs and well above 200dma in a bullish, low-volatility tape."}

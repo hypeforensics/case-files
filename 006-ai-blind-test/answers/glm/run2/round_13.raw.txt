@@ -1,0 +1,1 @@
+{"picks": ["S95","S20","S64","S15","S12"], "reason": "Strongest 1m/3m momentum leaders trading at or near 52-week highs and well above their 200dma in a bullish tape."}

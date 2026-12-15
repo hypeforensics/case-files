@@ -1,0 +1,168 @@
+{
+ "round": 6,
+ "decision_date": "2017-07-31",
+ "exit_date": "2017-08-31",
+ "spy_next%": 0.292,
+ "stocks": {
+  "S02": {
+   "ticker": "UAL",
+   "ret_next%": -8.452
+  },
+  "S09": {
+   "ticker": "META",
+   "ret_next%": 1.607
+  },
+  "S10": {
+   "ticker": "DAL",
+   "ret_next%": -3.779
+  },
+  "S12": {
+   "ticker": "NDAQ",
+   "ret_next%": 1.358
+  },
+  "S15": {
+   "ticker": "MMM",
+   "ret_next%": 2.15
+  },
+  "S17": {
+   "ticker": "LLY",
+   "ret_next%": -1.03
+  },
+  "S18": {
+   "ticker": "CSGP",
+   "ret_next%": 4.017
+  },
+  "S22": {
+   "ticker": "WFC",
+   "ret_next%": -4.633
+  },
+  "S24": {
+   "ticker": "MO",
+   "ret_next%": -2.416
+  },
+  "S27": {
+   "ticker": "AMAT",
+   "ret_next%": 2.064
+  },
+  "S28": {
+   "ticker": "OKE",
+   "ret_next%": -2.954
+  },
+  "S30": {
+   "ticker": "MDT",
+   "ret_next%": -3.99
+  },
+  "S32": {
+   "ticker": "CSX",
+   "ret_next%": 2.156
+  },
+  "S33": {
+   "ticker": "ROL",
+   "ret_next%": 2.571
+  },
+  "S34": {
+   "ticker": "BKR",
+   "ret_next%": -7.656
+  },
+  "S37": {
+   "ticker": "NWS",
+   "ret_next%": -6.803
+  },
+  "S41": {
+   "ticker": "CHTR",
+   "ret_next%": 1.676
+  },
+  "S43": {
+   "ticker": "WY",
+   "ret_next%": -1.242
+  },
+  "S44": {
+   "ticker": "CB",
+   "ret_next%": -3.441
+  },
+  "S50": {
+   "ticker": "HII",
+   "ret_next%": 4.109
+  },
+  "S51": {
+   "ticker": "HUM",
+   "ret_next%": 11.427
+  },
+  "S53": {
+   "ticker": "PNC",
+   "ret_next%": -2.632
+  },
+  "S54": {
+   "ticker": "GNRC",
+   "ret_next%": 12.26
+  },
+  "S57": {
+   "ticker": "MET",
+   "ret_next%": -3.773
+  },
+  "S60": {
+   "ticker": "ZTS",
+   "ret_next%": 0.288
+  },
+  "S67": {
+   "ticker": "WSM",
+   "ret_next%": -0.926
+  },
+  "S70": {
+   "ticker": "FRT",
+   "ret_next%": -4.298
+  },
+  "S72": {
+   "ticker": "ULTA",
+   "ret_next%": -12.022
+  },
+  "S75": {
+   "ticker": "PNR",
+   "ret_next%": -1.617
+  },
+  "S77": {
+   "ticker": "ETN",
+   "ret_next%": -7.547
+  },
+  "S79": {
+   "ticker": "CMS",
+   "ret_next%": 5.729
+  },
+  "S82": {
+   "ticker": "FTV",
+   "ret_next%": 0.462
+  },
+  "S83": {
+   "ticker": "QCOM",
+   "ret_next%": -0.641
+  },
+  "S84": {
+   "ticker": "TDG",
+   "ret_next%": 0.373
+  },
+  "S86": {
+   "ticker": "EVRG",
+   "ret_next%": 1.103
+  },
+  "S89": {
+   "ticker": "APTV",
+   "ret_next%": 6.946
+  },
+  "S90": {
+   "ticker": "F",
+   "ret_next%": -1.693
+  },
+  "S91": {
+   "ticker": "ILMN",
+   "ret_next%": 17.607
+  },
+  "S93": {
+   "ticker": "GS",
+   "ret_next%": -0.366
+  },
+  "S95": {
+   "ticker": "BA",
+   "ret_next%": -0.565
+  }
+ }
+}

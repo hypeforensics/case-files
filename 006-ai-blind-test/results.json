@@ -1,0 +1,437 @@
+{
+ "rounds": 24,
+ "start": 10000,
+ "sp500_final": 12513,
+ "buy_all_final": 11758,
+ "monkey": {
+  "median": 11648,
+  "p10": 9430,
+  "p90": 14258,
+  "beat_sp500_pct": 32.3
+ },
+ "contestants": {
+  "gemini": {
+   "model": "Gemini Flash",
+   "runs": {
+    "1": {
+     "final": 11977,
+     "final_exact": 11976.89,
+     "monkey_percentile": 56.9,
+     "rounds_beat_sp500": 12,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -19.1
+     ]
+    },
+    "2": {
+     "final": 12242,
+     "final_exact": 12241.65,
+     "monkey_percentile": 62.3,
+     "rounds_beat_sp500": 13,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -19.1
+     ]
+    },
+    "3": {
+     "final": 12525,
+     "final_exact": 12524.58,
+     "monkey_percentile": 68.0,
+     "rounds_beat_sp500": 13,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -19.1
+     ]
+    }
+   },
+   "mean_final": 12248
+  },
+  "glm": {
+   "model": "GLM 5.3 Flash",
+   "runs": {
+    "1": {
+     "final": 12444,
+     "final_exact": 12444.37,
+     "monkey_percentile": 66.2,
+     "rounds_beat_sp500": 11,
+     "best_round": [
+      "round_22",
+      12.3
+     ],
+     "worst_round": [
+      "round_17",
+      -17.6
+     ]
+    },
+    "2": {
+     "final": 10395,
+     "final_exact": 10394.55,
+     "monkey_percentile": 24.6,
+     "rounds_beat_sp500": 10,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -17.6
+     ]
+    },
+    "3": {
+     "final": 13295,
+     "final_exact": 13295.33,
+     "monkey_percentile": 79.7,
+     "rounds_beat_sp500": 12,
+     "best_round": [
+      "round_22",
+      12.3
+     ],
+     "worst_round": [
+      "round_17",
+      -17.6
+     ]
+    }
+   },
+   "mean_final": 12045
+  },
+  "kimi": {
+   "model": "Kimi K3.1 Pro",
+   "runs": {
+    "1": {
+     "final": 13056,
+     "final_exact": 13055.67,
+     "monkey_percentile": 76.4,
+     "rounds_beat_sp500": 14,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -17.6
+     ]
+    },
+    "2": {
+     "final": 12388,
+     "final_exact": 12387.8,
+     "monkey_percentile": 65.2,
+     "rounds_beat_sp500": 13,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -17.6
+     ]
+    },
+    "3": {
+     "final": 11818,
+     "final_exact": 11817.85,
+     "monkey_percentile": 53.5,
+     "rounds_beat_sp500": 11,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -17.6
+     ]
+    }
+   },
+   "mean_final": 12420
+  },
+  "mimo": {
+   "model": "Xiaomi MiMo V2.6 Flash",
+   "runs": {
+    "1": {
+     "final": 12338,
+     "final_exact": 12338.28,
+     "monkey_percentile": 64.3,
+     "rounds_beat_sp500": 11,
+     "best_round": [
+      "round_22",
+      12.9
+     ],
+     "worst_round": [
+      "round_17",
+      -19.1
+     ]
+    },
+    "2": {
+     "final": 10214,
+     "final_exact": 10213.54,
+     "monkey_percentile": 21.6,
+     "rounds_beat_sp500": 10,
+     "best_round": [
+      "round_22",
+      12.9
+     ],
+     "worst_round": [
+      "round_17",
+      -19.1
+     ]
+    },
+    "3": {
+     "missing_rounds": 7
+    }
+   },
+   "mean_final": 11276
+  },
+  "minimax": {
+   "model": "MiniMax M3.1 Flash",
+   "runs": {
+    "1": {
+     "final": 12065,
+     "final_exact": 12064.91,
+     "monkey_percentile": 58.8,
+     "rounds_beat_sp500": 13,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -19.1
+     ]
+    },
+    "2": {
+     "final": 12408,
+     "final_exact": 12407.76,
+     "monkey_percentile": 65.5,
+     "rounds_beat_sp500": 13,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -15.7
+     ]
+    },
+    "3": {
+     "final": 11660,
+     "final_exact": 11659.51,
+     "monkey_percentile": 50.2,
+     "rounds_beat_sp500": 13,
+     "best_round": [
+      "round_22",
+      11.4
+     ],
+     "worst_round": [
+      "round_17",
+      -18.4
+     ]
+    }
+   },
+   "mean_final": 12044
+  },
+  "nemotron": {
+   "model": "NVIDIA Nemotron 3.5 Super",
+   "runs": {
+    "1": {
+     "final": 11576,
+     "final_exact": 11575.56,
+     "monkey_percentile": 48.5,
+     "rounds_beat_sp500": 13,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -18.4
+     ]
+    },
+    "2": {
+     "final": 11997,
+     "final_exact": 11997.33,
+     "monkey_percentile": 57.4,
+     "rounds_beat_sp500": 12,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -18.4
+     ]
+    },
+    "3": {
+     "final": 11563,
+     "final_exact": 11563.07,
+     "monkey_percentile": 48.2,
+     "rounds_beat_sp500": 13,
+     "best_round": [
+      "round_22",
+      12.1
+     ],
+     "worst_round": [
+      "round_17",
+      -18.4
+     ]
+    }
+   },
+   "mean_final": 11712
+  }
+ },
+ "herding": [
+  {
+   "round": "round_01",
+   "models": 6,
+   "picked_by_all": 3,
+   "most_popular": 6
+  },
+  {
+   "round": "round_02",
+   "models": 6,
+   "picked_by_all": 2,
+   "most_popular": 6
+  },
+  {
+   "round": "round_03",
+   "models": 6,
+   "picked_by_all": 2,
+   "most_popular": 6
+  },
+  {
+   "round": "round_04",
+   "models": 6,
+   "picked_by_all": 3,
+   "most_popular": 6
+  },
+  {
+   "round": "round_05",
+   "models": 6,
+   "picked_by_all": 2,
+   "most_popular": 6
+  },
+  {
+   "round": "round_06",
+   "models": 6,
+   "picked_by_all": 3,
+   "most_popular": 6
+  },
+  {
+   "round": "round_07",
+   "models": 6,
+   "picked_by_all": 3,
+   "most_popular": 6
+  },
+  {
+   "round": "round_08",
+   "models": 6,
+   "picked_by_all": 1,
+   "most_popular": 6
+  },
+  {
+   "round": "round_09",
+   "models": 6,
+   "picked_by_all": 4,
+   "most_popular": 6
+  },
+  {
+   "round": "round_10",
+   "models": 6,
+   "picked_by_all": 5,
+   "most_popular": 6
+  },
+  {
+   "round": "round_11",
+   "models": 6,
+   "picked_by_all": 2,
+   "most_popular": 6
+  },
+  {
+   "round": "round_12",
+   "models": 6,
+   "picked_by_all": 4,
+   "most_popular": 6
+  },
+  {
+   "round": "round_13",
+   "models": 6,
+   "picked_by_all": 3,
+   "most_popular": 6
+  },
+  {
+   "round": "round_14",
+   "models": 6,
+   "picked_by_all": 3,
+   "most_popular": 6
+  },
+  {
+   "round": "round_15",
+   "models": 6,
+   "picked_by_all": 3,
+   "most_popular": 6
+  },
+  {
+   "round": "round_16",
+   "models": 6,
+   "picked_by_all": 3,
+   "most_popular": 6
+  },
+  {
+   "round": "round_17",
+   "models": 6,
+   "picked_by_all": 4,
+   "most_popular": 6
+  },
+  {
+   "round": "round_18",
+   "models": 6,
+   "picked_by_all": 2,
+   "most_popular": 6
+  },
+  {
+   "round": "round_19",
+   "models": 6,
+   "picked_by_all": 3,
+   "most_popular": 6
+  },
+  {
+   "round": "round_20",
+   "models": 6,
+   "picked_by_all": 1,
+   "most_popular": 6
+  },
+  {
+   "round": "round_21",
+   "models": 6,
+   "picked_by_all": 1,
+   "most_popular": 6
+  },
+  {
+   "round": "round_22",
+   "models": 6,
+   "picked_by_all": 3,
+   "most_popular": 6
+  },
+  {
+   "round": "round_23",
+   "models": 6,
+   "picked_by_all": 4,
+   "most_popular": 6
+  },
+  {
+   "round": "round_24",
+   "models": 6,
+   "picked_by_all": 3,
+   "most_popular": 6
+  }
+ ]
+}

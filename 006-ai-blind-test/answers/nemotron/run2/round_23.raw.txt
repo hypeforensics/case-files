@@ -1,0 +1,1 @@
+{"picks": ["S05","S68","S27","S24","S47"], "reason": "Picked five high-momentum stocks trading near 12-month highs above their 200-day averages to outperform the weak market."}

@@ -1,0 +1,1 @@
+{"picks": ["S55","S86","S80","S63","S05"], "reason": "Buy the five stocks with the strongest one-month momentum that are also above their 200-day moving average and near their 52-week highs."}

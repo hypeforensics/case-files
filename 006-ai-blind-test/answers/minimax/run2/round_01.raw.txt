@@ -1,0 +1,1 @@
+{"picks": ["S04", "S93", "S52", "S87", "S65"], "reason": "Strong momentum leaders near 12-month highs with positive 1m/3m trends, low volatility, and defensive tilt in a falling market."}

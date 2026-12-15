@@ -1,0 +1,1 @@
+{"picks": ["S49","S78","S23","S08","S20"], "reason": "Strongest momentum near 12-month highs with solid trends across Health Care, Financials, and Consumer Discretionary."}

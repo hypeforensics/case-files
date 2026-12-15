@@ -1,0 +1,1 @@
+{"picks": ["S95", "S41", "S09", "S33", "S18"], "reason": "Selected top relative strength leaders trading at or near 52-week highs with strong multi-horizon momentum."}

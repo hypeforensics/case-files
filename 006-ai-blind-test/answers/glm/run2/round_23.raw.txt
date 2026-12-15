@@ -1,0 +1,1 @@
+{"picks": ["S05","S47","S24","S68","S27"], "reason": "These five show the strongest positive 1m/3m momentum, trade above their 200dma near 12-month highs, and have moderate volatility in a weak tape, giving the best odds of continued relative strength over the next month."}

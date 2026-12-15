@@ -1,0 +1,1 @@
+{"picks":["S23","S91","S62","S96","S02"],"reason":"Favoring strong relative momentum and lower-volatility defensives during the broad market downturn."}

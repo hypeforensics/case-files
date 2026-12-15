@@ -1,0 +1,1 @@
+{"picks":["S50","S54","S12","S21","S64"],"reason":"Top 1-month momentum stocks trading near 12-month highs above their 200-day moving averages."}

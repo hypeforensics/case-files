@@ -1,0 +1,1 @@
+{"picks": ["S55","S77","S22","S97","S54"], "reason": "Top one-month performers with consistent multi-month momentum trading near 12-month highs"}

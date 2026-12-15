@@ -1,0 +1,168 @@
+{
+ "round": 17,
+ "decision_date": "2022-05-31",
+ "exit_date": "2022-06-30",
+ "spy_next%": -8.246,
+ "stocks": {
+  "S03": {
+   "ticker": "EXR",
+   "ret_next%": -3.628
+  },
+  "S07": {
+   "ticker": "BG",
+   "ret_next%": -23.352
+  },
+  "S09": {
+   "ticker": "APA",
+   "ret_next%": -25.76
+  },
+  "S10": {
+   "ticker": "SMCI",
+   "ret_next%": -19.397
+  },
+  "S12": {
+   "ticker": "KEY",
+   "ret_next%": -13.677
+  },
+  "S15": {
+   "ticker": "CBOE",
+   "ret_next%": 0.784
+  },
+  "S18": {
+   "ticker": "HPE",
+   "ret_next%": -14.299
+  },
+  "S21": {
+   "ticker": "LH",
+   "ret_next%": -5.01
+  },
+  "S22": {
+   "ticker": "NSC",
+   "ret_next%": -5.161
+  },
+  "S27": {
+   "ticker": "NCLH",
+   "ret_next%": -30.543
+  },
+  "S29": {
+   "ticker": "AEE",
+   "ret_next%": -4.469
+  },
+  "S31": {
+   "ticker": "PEG",
+   "ret_next%": -6.946
+  },
+  "S32": {
+   "ticker": "SNA",
+   "ret_next%": -11.2
+  },
+  "S33": {
+   "ticker": "HWM",
+   "ret_next%": -12.077
+  },
+  "S35": {
+   "ticker": "TGT",
+   "ret_next%": -12.756
+  },
+  "S38": {
+   "ticker": "KO",
+   "ret_next%": -0.024
+  },
+  "S39": {
+   "ticker": "FERG",
+   "ret_next%": -7.402
+  },
+  "S42": {
+   "ticker": "EXPD",
+   "ret_next%": -10.456
+  },
+  "S44": {
+   "ticker": "VMRK",
+   "ret_next%": -5.185
+  },
+  "S47": {
+   "ticker": "HPQ",
+   "ret_next%": -15.065
+  },
+  "S48": {
+   "ticker": "BRO",
+   "ret_next%": -1.735
+  },
+  "S52": {
+   "ticker": "STX",
+   "ret_next%": -14.792
+  },
+  "S55": {
+   "ticker": "PSA",
+   "ret_next%": -4.795
+  },
+  "S56": {
+   "ticker": "KIM",
+   "ret_next%": -15.674
+  },
+  "S58": {
+   "ticker": "WSM",
+   "ret_next%": -13.266
+  },
+  "S59": {
+   "ticker": "JBHT",
+   "ret_next%": -8.755
+  },
+  "S63": {
+   "ticker": "WAB",
+   "ret_next%": -13.106
+  },
+  "S64": {
+   "ticker": "USB",
+   "ret_next%": -12.425
+  },
+  "S67": {
+   "ticker": "WFC",
+   "ret_next%": -14.42
+  },
+  "S70": {
+   "ticker": "EQIX",
+   "ret_next%": -4.376
+  },
+  "S78": {
+   "ticker": "TRMB",
+   "ret_next%": -14.431
+  },
+  "S84": {
+   "ticker": "FE",
+   "ret_next%": -10.638
+  },
+  "S85": {
+   "ticker": "PKG",
+   "ret_next%": -11.809
+  },
+  "S86": {
+   "ticker": "CAH",
+   "ret_next%": -6.326
+  },
+  "S87": {
+   "ticker": "MDT",
+   "ret_next%": -9.696
+  },
+  "S88": {
+   "ticker": "AFL",
+   "ret_next%": -8.651
+  },
+  "S89": {
+   "ticker": "MCHP",
+   "ret_next%": -20.055
+  },
+  "S94": {
+   "ticker": "NKE",
+   "ret_next%": -13.796
+  },
+  "S95": {
+   "ticker": "IQV",
+   "ret_next%": 0.808
+  },
+  "S98": {
+   "ticker": "PANW",
+   "ret_next%": -1.758
+  }
+ }
+}

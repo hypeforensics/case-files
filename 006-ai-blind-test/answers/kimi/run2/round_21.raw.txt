@@ -1,0 +1,1 @@
+{"picks":["S01","S26","S32","S34","S96"],"reason":"These leaders combine strong multi-horizon momentum, recent price strength, and proximity to 12-month highs."}

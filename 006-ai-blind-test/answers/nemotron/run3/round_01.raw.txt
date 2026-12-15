@@ -1,0 +1,1 @@
+{"picks": ["S04","S52","S65","S93","S87"], "reason": "Strongest positive momentum and relative strength trading at or near 12-month highs"}

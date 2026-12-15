@@ -1,0 +1,1 @@
+{"picks": ["S01","S29","S38","S82","S57"], "reason": "Highest momentum stocks nearest their 12-month highs with strong relative strength versus the market."}

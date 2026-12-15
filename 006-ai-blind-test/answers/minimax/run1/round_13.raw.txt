@@ -1,0 +1,1 @@
+{"picks": ["S95", "S20", "S11", "S15", "S28"], "reason": "Each shows strong 1-3 month momentum with positive 6-12 month trends, near-12-month highs, and prices above their 200-day moving averages."}

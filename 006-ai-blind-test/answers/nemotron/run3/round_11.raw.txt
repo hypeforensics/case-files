@@ -1,0 +1,1 @@
+{"picks": ["S43","S86","S11","S26","S66"], "reason": "Strongest combined recent and longer-term momentum, closest to 12-month highs, and clearest above-200-day moving average trends."}

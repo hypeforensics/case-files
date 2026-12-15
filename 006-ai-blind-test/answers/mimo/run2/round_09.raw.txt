@@ -1,0 +1,1 @@
+{"picks": ["S62", "S23", "S91", "S30", "S96"], "reason": "Strong relative momentum above 200dma with low drawdowns in a falling market."}

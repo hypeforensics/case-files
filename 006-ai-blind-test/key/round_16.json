@@ -1,0 +1,168 @@
+{
+ "round": 16,
+ "decision_date": "2022-03-31",
+ "exit_date": "2022-04-29",
+ "spy_next%": -8.777,
+ "stocks": {
+  "S01": {
+   "ticker": "ICE",
+   "ret_next%": -12.345
+  },
+  "S02": {
+   "ticker": "COR",
+   "ret_next%": -2.211
+  },
+  "S03": {
+   "ticker": "SW",
+   "ret_next%": -2.058
+  },
+  "S06": {
+   "ticker": "CRM",
+   "ret_next%": -17.135
+  },
+  "S07": {
+   "ticker": "NXPI",
+   "ret_next%": -7.662
+  },
+  "S08": {
+   "ticker": "MKC",
+   "ret_next%": 1.135
+  },
+  "S10": {
+   "ticker": "AMZN",
+   "ret_next%": -23.753
+  },
+  "S11": {
+   "ticker": "JNJ",
+   "ret_next%": 1.823
+  },
+  "S17": {
+   "ticker": "RJF",
+   "ret_next%": -11.052
+  },
+  "S22": {
+   "ticker": "PEP",
+   "ret_next%": 2.587
+  },
+  "S24": {
+   "ticker": "CVNA",
+   "ret_next%": -51.413
+  },
+  "S25": {
+   "ticker": "FDX",
+   "ret_next%": -14.11
+  },
+  "S28": {
+   "ticker": "DLR",
+   "ret_next%": 3.047
+  },
+  "S33": {
+   "ticker": "INTC",
+   "ret_next%": -12.046
+  },
+  "S36": {
+   "ticker": "KKR",
+   "ret_next%": -12.827
+  },
+  "S37": {
+   "ticker": "WAB",
+   "ret_next%": -6.509
+  },
+  "S41": {
+   "ticker": "HD",
+   "ret_next%": 0.357
+  },
+  "S45": {
+   "ticker": "ZBRA",
+   "ret_next%": -10.645
+  },
+  "S49": {
+   "ticker": "CHRW",
+   "ret_next%": -1.448
+  },
+  "S53": {
+   "ticker": "IR",
+   "ret_next%": -12.691
+  },
+  "S54": {
+   "ticker": "LHX",
+   "ret_next%": -6.524
+  },
+  "S55": {
+   "ticker": "BE",
+   "ret_next%": -23.147
+  },
+  "S57": {
+   "ticker": "YUM",
+   "ret_next%": -1.282
+  },
+  "S58": {
+   "ticker": "PNC",
+   "ret_next%": -9.208
+  },
+  "S60": {
+   "ticker": "JKHY",
+   "ret_next%": -3.791
+  },
+  "S63": {
+   "ticker": "VMRK",
+   "ret_next%": -9.364
+  },
+  "S72": {
+   "ticker": "TDY",
+   "ret_next%": -8.692
+  },
+  "S74": {
+   "ticker": "GPN",
+   "ret_next%": 0.102
+  },
+  "S76": {
+   "ticker": "SWK",
+   "ret_next%": -14.05
+  },
+  "S82": {
+   "ticker": "LNT",
+   "ret_next%": -5.207
+  },
+  "S83": {
+   "ticker": "APTV",
+   "ret_next%": -11.119
+  },
+  "S84": {
+   "ticker": "WFC",
+   "ret_next%": -9.967
+  },
+  "S85": {
+   "ticker": "WM",
+   "ret_next%": 3.748
+  },
+  "S86": {
+   "ticker": "ROST",
+   "ret_next%": 10.292
+  },
+  "S87": {
+   "ticker": "MRNA",
+   "ret_next%": -21.973
+  },
+  "S90": {
+   "ticker": "EIX",
+   "ret_next%": -1.869
+  },
+  "S91": {
+   "ticker": "RSG",
+   "ret_next%": 1.336
+  },
+  "S92": {
+   "ticker": "AZO",
+   "ret_next%": -4.358
+  },
+  "S94": {
+   "ticker": "ETN",
+   "ret_next%": -4.441
+  },
+  "S95": {
+   "ticker": "CME",
+   "ret_next%": -7.786
+  }
+ }
+}

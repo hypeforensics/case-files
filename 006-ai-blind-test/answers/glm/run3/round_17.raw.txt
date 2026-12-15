@@ -1,0 +1,1 @@
+{"picks": ["S09","S10","S47","S07","S29"], "reason": "Concentrating in the strongest momentum leaders above their 200dma with recent price strength and proximity to highs, plus one low-vol steady uptrend for balance."}

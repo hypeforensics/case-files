@@ -1,0 +1,1 @@
+{"picks":["S78","S08","S99","S69","S10"],"reason":"These combine strong recent relative strength, multi-month momentum, and proximity to 12-month highs."}

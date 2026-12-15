@@ -1,0 +1,168 @@
+{
+ "round": 15,
+ "decision_date": "2021-06-30",
+ "exit_date": "2021-07-30",
+ "spy_next%": 2.441,
+ "stocks": {
+  "S01": {
+   "ticker": "INTU",
+   "ret_next%": 8.246
+  },
+  "S08": {
+   "ticker": "KDP",
+   "ret_next%": -0.085
+  },
+  "S13": {
+   "ticker": "AMCR",
+   "ret_next%": 0.873
+  },
+  "S14": {
+   "ticker": "TTWO",
+   "ret_next%": -2.034
+  },
+  "S18": {
+   "ticker": "AES",
+   "ret_next%": -8.522
+  },
+  "S19": {
+   "ticker": "ABT",
+   "ret_next%": 4.753
+  },
+  "S20": {
+   "ticker": "SJM",
+   "ret_next%": 1.189
+  },
+  "S21": {
+   "ticker": "RSG",
+   "ret_next%": 7.59
+  },
+  "S22": {
+   "ticker": "MNST",
+   "ret_next%": 3.251
+  },
+  "S27": {
+   "ticker": "HBAN",
+   "ret_next%": -1.331
+  },
+  "S28": {
+   "ticker": "LVS",
+   "ret_next%": -19.624
+  },
+  "S29": {
+   "ticker": "EBAY",
+   "ret_next%": -2.849
+  },
+  "S30": {
+   "ticker": "TEL",
+   "ret_next%": 9.067
+  },
+  "S35": {
+   "ticker": "WDC",
+   "ret_next%": -8.768
+  },
+  "S38": {
+   "ticker": "EXR",
+   "ret_next%": 6.3
+  },
+  "S45": {
+   "ticker": "FTV",
+   "ret_next%": 4.187
+  },
+  "S48": {
+   "ticker": "HRL",
+   "ret_next%": -2.368
+  },
+  "S50": {
+   "ticker": "DDOG",
+   "ret_next%": 6.36
+  },
+  "S51": {
+   "ticker": "PPG",
+   "ret_next%": -3.681
+  },
+  "S53": {
+   "ticker": "RTX",
+   "ret_next%": 1.922
+  },
+  "S57": {
+   "ticker": "EME",
+   "ret_next%": -1.015
+  },
+  "S58": {
+   "ticker": "NOC",
+   "ret_next%": -0.113
+  },
+  "S60": {
+   "ticker": "PHM",
+   "ret_next%": 0.55
+  },
+  "S61": {
+   "ticker": "CCI",
+   "ret_next%": -1.03
+  },
+  "S63": {
+   "ticker": "FICO",
+   "ret_next%": 4.223
+  },
+  "S66": {
+   "ticker": "DIS",
+   "ret_next%": 0.142
+  },
+  "S73": {
+   "ticker": "WMT",
+   "ret_next%": 1.085
+  },
+  "S75": {
+   "ticker": "PFG",
+   "ret_next%": -1.677
+  },
+  "S76": {
+   "ticker": "EVRG",
+   "ret_next%": 7.927
+  },
+  "S79": {
+   "ticker": "HON",
+   "ret_next%": 6.583
+  },
+  "S80": {
+   "ticker": "ETR",
+   "ret_next%": 3.23
+  },
+  "S82": {
+   "ticker": "WELL",
+   "ret_next%": 4.525
+  },
+  "S83": {
+   "ticker": "CPAY",
+   "ret_next%": 0.844
+  },
+  "S84": {
+   "ticker": "GE",
+   "ret_next%": -3.789
+  },
+  "S86": {
+   "ticker": "PPL",
+   "ret_next%": 1.43
+  },
+  "S87": {
+   "ticker": "REGN",
+   "ret_next%": 2.877
+  },
+  "S90": {
+   "ticker": "EMR",
+   "ret_next%": 4.832
+  },
+  "S92": {
+   "ticker": "AMT",
+   "ret_next%": 4.686
+  },
+  "S97": {
+   "ticker": "COF",
+   "ret_next%": 4.532
+  },
+  "S98": {
+   "ticker": "IVZ",
+   "ret_next%": -8.792
+  }
+ }
+}

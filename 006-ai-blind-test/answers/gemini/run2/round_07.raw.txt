@@ -1,0 +1,1 @@
+{"picks": ["S45", "S48", "S90", "S99", "S41"], "reason": "Selected high-momentum leaders trading at or near 52-week highs with strong intermediate relative strength."}

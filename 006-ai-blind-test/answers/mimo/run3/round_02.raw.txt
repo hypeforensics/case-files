@@ -1,0 +1,1 @@
+{"picks": ["S50","S54","S16","S81","S29"], "reason": "Strong multi-month momentum, near 52-week highs, and above 200dma with the market in an uptrend."}

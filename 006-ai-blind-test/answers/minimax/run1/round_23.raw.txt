@@ -1,0 +1,1 @@
+{"picks": ["S05", "S68", "S27", "S24", "S47"], "reason": "These leaders show positive returns across all horizons, sit near 12-month highs and above their 200-day moving averages, favoring continued one-month momentum."}

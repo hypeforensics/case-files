@@ -1,0 +1,1 @@
+{"picks": ["S50","S98","S34","S90","S74"], "reason": "Strongest relative strength versus the down market, with positive 3-month momentum, above-200dma trends, and leading 12-month returns."}

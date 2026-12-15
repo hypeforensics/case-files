@@ -1,0 +1,1 @@
+{"picks": ["S58","S16","S98","S93","S34"], "reason": "Selecting the strongest multi-horizon momentum leaders trading near 12-month highs with uptrends above the 200-day and moderate volatility, plus low-vol steady gainers S93 and S34 for stability."}

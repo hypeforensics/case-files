@@ -1,0 +1,1 @@
+{"picks": ["S01","S29","S38","S97","S57"], "reason": "Strongest momentum leaders near 12-month highs with solid 3m/6m trends and above-index relative strength."}

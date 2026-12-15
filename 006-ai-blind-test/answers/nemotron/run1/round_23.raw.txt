@@ -1,0 +1,1 @@
+{"picks":["S05","S24","S27","S47","S68"],"reason":"Positive one-month momentum, above the 200-day moving average, near 12-month highs, and outperforming the weak index."}

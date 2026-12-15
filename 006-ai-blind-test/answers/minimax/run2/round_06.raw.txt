@@ -1,0 +1,1 @@
+{"picks": ["S95", "S41", "S09", "S33", "S18"], "reason": "These five show the strongest 1-month and 3-month momentum while sitting near 52-week highs and well above their 200-day moving averages."}

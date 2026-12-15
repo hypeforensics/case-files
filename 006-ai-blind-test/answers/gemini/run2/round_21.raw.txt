@@ -1,0 +1,1 @@
+{"picks": ["S01", "S32", "S34", "S41", "S96"], "reason": "Selected top momentum leaders showing consistent multi-horizon outperformance trading within 2% of their 52-week highs."}

@@ -1,0 +1,1 @@
+{"picks": ["S60","S81","S30","S35","S88"], "reason": "Strongest recent momentum near 52-week highs with positive 200-day trend versus a weak market."}

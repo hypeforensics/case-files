@@ -1,0 +1,1 @@
+{"picks": ["S02","S60","S82","S90","S92"], "reason": "Top one-month momentum names near 12-month highs and above the 200-day average."}

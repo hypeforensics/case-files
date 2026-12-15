@@ -1,0 +1,1 @@
+{"picks": ["S99","S69","S79","S62","S78"], "reason": "Strongest momentum blends: high ret3m/ret6m, near 12-month highs, well above 200dma, and solid relative strength versus the down market."}

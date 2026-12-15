@@ -1,0 +1,1 @@
+{"picks": ["S51","S99","S18","S71","S88"], "reason": "Strong multi-month momentum, trading at 12-month highs, above 200dma with low volatility across diversified sectors."}

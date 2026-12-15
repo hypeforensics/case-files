@@ -1,0 +1,44 @@
+ROUND 11 of 24. Date hidden. Stock names hidden (IDs are random and change every round).
+Market index: {"index_ret1m%": -0.0, "index_ret3m%": 6.3, "index_ret12m%": 21.4, "index_vs200dma%": 7.8, "index_vol60d%": 9}
+
+id,sector,ret1m%,ret3m%,ret6m%,ret12m%,offHigh12m%,vol60d%,vs200dma%
+S01,Information Technology,-1.3,10.9,21.8,38.9,-10.3,37,17.6
+S04,Energy,-19.9,-11.6,-23.3,-27.3,-34.2,42,-20.8
+S06,Utilities,-6.4,-8.7,8.4,-8.9,-14.0,21,-0.8
+S07,Consumer Staples,-3.7,-2.6,5.7,21.9,-5.6,11,1.8
+S09,Financials,-0.9,5.2,11.3,9.2,-2.5,11,5.8
+S10,Financials,-3.8,4.3,-0.4,1.6,-17.1,22,-3.3
+S11,Financials,9.6,14.3,22.4,46.8,-2.2,17,18.3
+S13,Industrials,-6.4,-0.7,0.3,6.9,-10.2,21,-1.3
+S16,Energy,-12.7,5.1,-9.4,-25.6,-31.2,32,-9.9
+S17,Industrials,-4.7,0.8,-6.9,15.8,-11.1,21,-2.1
+S20,Industrials,-4.5,-5.8,-7.7,2.8,-19.9,22,-8.8
+S26,Real Estate,9.1,18.7,7.7,67.1,-2.5,22,12.9
+S30,Information Technology,-5.0,10.3,13.0,15.5,-9.6,29,12.1
+S32,Financials,-2.9,-0.3,2.3,3.3,-11.0,18,-1.4
+S33,Information Technology,-3.4,-2.6,-15.8,-0.1,-19.6,24,-7.9
+S35,Financials,-0.4,4.2,18.0,38.4,-3.0,15,11.0
+S40,Materials,-12.2,-2.2,0.1,-15.8,-21.2,23,-1.1
+S43,Utilities,10.8,14.5,29.0,53.5,-0.6,13,22.1
+S44,Information Technology,0.5,16.6,43.6,65.1,-6.5,27,26.5
+S45,Materials,-1.6,-1.9,4.0,40.7,-6.4,16,2.3
+S46,Information Technology,-11.4,-4.4,-25.8,-2.0,-26.3,30,-16.3
+S47,Health Care,2.1,12.8,15.9,15.0,-1.1,10,10.1
+S52,Materials,11.6,-2.2,-3.0,39.2,-10.4,24,5.2
+S53,Information Technology,9.8,-9.3,-18.0,4.0,-32.0,21,-6.0
+S54,Financials,-4.4,5.9,18.9,31.7,-5.6,15,11.7
+S59,Utilities,2.1,5.3,4.4,16.1,-1.0,11,4.7
+S60,Information Technology,3.7,22.0,3.3,0.1,-7.8,20,10.0
+S62,Information Technology,8.0,8.6,-2.2,23.0,-5.8,17,4.9
+S65,Financials,4.6,11.4,8.5,31.6,-1.6,13,10.8
+S66,Health Care,6.5,35.4,34.6,42.3,-4.0,30,30.7
+S75,Materials,-5.7,-0.9,8.4,50.7,-5.7,19,6.5
+S76,Materials,-6.8,2.0,15.9,33.7,-8.0,15,8.2
+S77,Industrials,3.0,11.8,46.1,95.7,-5.6,24,29.8
+S78,Consumer Staples,-5.5,1.2,7.3,44.5,-11.2,18,3.5
+S80,Materials,-8.3,-1.4,-20.5,-38.0,-40.2,41,-7.4
+S84,Consumer Staples,3.1,5.0,2.1,8.9,-3.5,12,3.8
+S86,Utilities,9.8,9.1,25.0,52.9,-0.2,13,19.7
+S91,Information Technology,-5.9,3.9,29.9,47.5,-10.5,25,16.0
+S92,Health Care,-4.7,5.5,7.5,2.5,-9.0,18,2.5
+S96,Materials,0.3,2.2,19.3,28.2,-3.7,19,11.8

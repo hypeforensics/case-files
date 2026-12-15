@@ -1,0 +1,168 @@
+{
+ "round": 24,
+ "decision_date": "2025-10-31",
+ "exit_date": "2025-11-28",
+ "spy_next%": 0.195,
+ "stocks": {
+  "S02": {
+   "ticker": "O",
+   "ret_next%": -0.166
+  },
+  "S03": {
+   "ticker": "LYV",
+   "ret_next%": -12.091
+  },
+  "S04": {
+   "ticker": "APO",
+   "ret_next%": 6.481
+  },
+  "S11": {
+   "ticker": "SBAC",
+   "ret_next%": 2.019
+  },
+  "S13": {
+   "ticker": "PTC",
+   "ret_next%": -11.64
+  },
+  "S14": {
+   "ticker": "ITW",
+   "ret_next%": 2.197
+  },
+  "S15": {
+   "ticker": "FSLR",
+   "ret_next%": 2.24
+  },
+  "S17": {
+   "ticker": "ACGL",
+   "ret_next%": 8.817
+  },
+  "S18": {
+   "ticker": "ALLE",
+   "ret_next%": 0.157
+  },
+  "S19": {
+   "ticker": "MLM",
+   "ret_next%": 1.654
+  },
+  "S22": {
+   "ticker": "WRB",
+   "ret_next%": 8.901
+  },
+  "S23": {
+   "ticker": "NKE",
+   "ret_next%": 0.062
+  },
+  "S26": {
+   "ticker": "PLD",
+   "ret_next%": 3.578
+  },
+  "S28": {
+   "ticker": "REGN",
+   "ret_next%": 19.848
+  },
+  "S29": {
+   "ticker": "CMG",
+   "ret_next%": 8.93
+  },
+  "S32": {
+   "ticker": "TDY",
+   "ret_next%": -5.182
+  },
+  "S34": {
+   "ticker": "AMZN",
+   "ret_next%": -4.504
+  },
+  "S37": {
+   "ticker": "MCD",
+   "ret_next%": 4.487
+  },
+  "S40": {
+   "ticker": "PODD",
+   "ret_next%": 4.53
+  },
+  "S43": {
+   "ticker": "PGR",
+   "ret_next%": 11.063
+  },
+  "S44": {
+   "ticker": "JBL",
+   "ret_next%": -4.571
+  },
+  "S45": {
+   "ticker": "DGX",
+   "ret_next%": 7.519
+  },
+  "S48": {
+   "ticker": "IR",
+   "ret_next%": 5.281
+  },
+  "S52": {
+   "ticker": "AME",
+   "ret_next%": -2.088
+  },
+  "S57": {
+   "ticker": "MO",
+   "ret_next%": 4.665
+  },
+  "S61": {
+   "ticker": "AMAT",
+   "ret_next%": 8.427
+  },
+  "S66": {
+   "ticker": "MRSH",
+   "ret_next%": 2.975
+  },
+  "S67": {
+   "ticker": "BSX",
+   "ret_next%": 0.854
+  },
+  "S68": {
+   "ticker": "GS",
+   "ret_next%": 4.645
+  },
+  "S70": {
+   "ticker": "ATO",
+   "ret_next%": 3.298
+  },
+  "S71": {
+   "ticker": "XOM",
+   "ret_next%": 2.251
+  },
+  "S72": {
+   "ticker": "NSC",
+   "ret_next%": 3.569
+  },
+  "S79": {
+   "ticker": "BA",
+   "ret_next%": -5.98
+  },
+  "S80": {
+   "ticker": "SPGI",
+   "ret_next%": 2.586
+  },
+  "S84": {
+   "ticker": "MOS",
+   "ret_next%": -10.783
+  },
+  "S92": {
+   "ticker": "PNC",
+   "ret_next%": 4.475
+  },
+  "S93": {
+   "ticker": "PWR",
+   "ret_next%": 3.507
+  },
+  "S94": {
+   "ticker": "AIG",
+   "ret_next%": -3.546
+  },
+  "S96": {
+   "ticker": "CSGP",
+   "ret_next%": -0.015
+  },
+  "S98": {
+   "ticker": "MAR",
+   "ret_next%": 17.242
+  }
+ }
+}

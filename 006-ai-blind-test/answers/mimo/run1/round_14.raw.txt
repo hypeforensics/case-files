@@ -1,0 +1,1 @@
+{"picks": ["S08","S20","S78","S69","S99"], "reason": "Strong multi-month momentum near 12-month highs and well above 200DMA with positive 1-month returns."}

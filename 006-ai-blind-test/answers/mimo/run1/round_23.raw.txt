@@ -1,0 +1,1 @@
+{"picks": ["S05","S47","S24","S68","S79"], "reason": "Strong momentum across 1m/3m/6m, near 12-month highs, above 200dma, with low-to-moderate volatility."}

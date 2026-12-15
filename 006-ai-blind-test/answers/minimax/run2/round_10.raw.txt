@@ -1,0 +1,1 @@
+{"picks": ["S60", "S81", "S35", "S88", "S59"], "reason": "These five show the strongest 1-month momentum with positive 3/6/12-month trends, near 12-month highs and above their 200DMAs."}

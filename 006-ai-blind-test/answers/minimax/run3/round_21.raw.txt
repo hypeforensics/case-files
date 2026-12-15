@@ -1,0 +1,1 @@
+{"picks": ["S01", "S26", "S32", "S41", "S81"], "reason": "These five show the strongest accelerating 1-month momentum with multi-month confirmation and near-high price positioning."}

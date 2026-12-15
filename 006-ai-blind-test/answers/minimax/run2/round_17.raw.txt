@@ -1,0 +1,1 @@
+{"picks": ["S10", "S47", "S07", "S88", "S33"], "reason": "These five show the strongest multi-month momentum with prices near 12-month highs and above their 200-day moving averages, favoring continuation over reversals."}

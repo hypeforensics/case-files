@@ -1,0 +1,1 @@
+{"picks": ["S23", "S91", "S62", "S96", "S37"], "reason": "These are the strongest relative performers with positive multi-month momentum and prices above their 200-day averages, best suited for a weak tape."}

@@ -1,0 +1,1 @@
+{"picks": ["S54","S77","S55","S97","S22"], "reason": "These five show the strongest and most consistent 1–12 month momentum, trade near 12-month highs with moderate volatility, and hold relative strength while the market declines."}

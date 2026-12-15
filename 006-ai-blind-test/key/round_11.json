@@ -1,0 +1,168 @@
+{
+ "round": 11,
+ "decision_date": "2020-01-31",
+ "exit_date": "2020-02-28",
+ "spy_next%": -7.917,
+ "stocks": {
+  "S01": {
+   "ticker": "MU",
+   "ret_next%": -0.998
+  },
+  "S04": {
+   "ticker": "FANG",
+   "ret_next%": -16.667
+  },
+  "S06": {
+   "ticker": "NRG",
+   "ret_next%": -9.976
+  },
+  "S07": {
+   "ticker": "WMT",
+   "ret_next%": -5.948
+  },
+  "S09": {
+   "ticker": "BRK-B",
+   "ret_next%": -8.06
+  },
+  "S10": {
+   "ticker": "IVZ",
+   "ret_next%": -15.374
+  },
+  "S11": {
+   "ticker": "TROW",
+   "ret_next%": -11.623
+  },
+  "S13": {
+   "ticker": "EXPD",
+   "ret_next%": -3.587
+  },
+  "S16": {
+   "ticker": "EOG",
+   "ret_next%": -13.235
+  },
+  "S17": {
+   "ticker": "DAL",
+   "ret_next%": -16.669
+  },
+  "S20": {
+   "ticker": "LII",
+   "ret_next%": -2.082
+  },
+  "S26": {
+   "ticker": "CSGP",
+   "ret_next%": 2.236
+  },
+  "S30": {
+   "ticker": "ON",
+   "ret_next%": -19.395
+  },
+  "S32": {
+   "ticker": "PRU",
+   "ret_next%": -16.178
+  },
+  "S33": {
+   "ticker": "CSCO",
+   "ret_next%": -13.139
+  },
+  "S35": {
+   "ticker": "AIZ",
+   "ret_next%": -7.223
+  },
+  "S40": {
+   "ticker": "STLD",
+   "ret_next%": -10.877
+  },
+  "S43": {
+   "ticker": "NEE",
+   "ret_next%": -5.265
+  },
+  "S44": {
+   "ticker": "NVDA",
+   "ret_next%": 14.297
+  },
+  "S45": {
+   "ticker": "VMC",
+   "ret_next%": -14.866
+  },
+  "S46": {
+   "ticker": "FSLR",
+   "ret_next%": -7.685
+  },
+  "S47": {
+   "ticker": "JNJ",
+   "ret_next%": -9.09
+  },
+  "S52": {
+   "ticker": "BALL",
+   "ret_next%": -2.179
+  },
+  "S53": {
+   "ticker": "ANET",
+   "ret_next%": -13.531
+  },
+  "S54": {
+   "ticker": "JPM",
+   "ret_next%": -12.277
+  },
+  "S59": {
+   "ticker": "DTE",
+   "ret_next%": -15.791
+  },
+  "S60": {
+   "ticker": "HPQ",
+   "ret_next%": -2.486
+  },
+  "S62": {
+   "ticker": "VRSN",
+   "ret_next%": -8.835
+  },
+  "S65": {
+   "ticker": "WTW",
+   "ret_next%": -10.431
+  },
+  "S66": {
+   "ticker": "DVA",
+   "ret_next%": -2.817
+  },
+  "S75": {
+   "ticker": "MLM",
+   "ret_next%": -13.543
+  },
+  "S76": {
+   "ticker": "CRH",
+   "ret_next%": -9.87
+  },
+  "S77": {
+   "ticker": "GNRC",
+   "ret_next%": -0.579
+  },
+  "S78": {
+   "ticker": "EL",
+   "ret_next%": -5.684
+  },
+  "S80": {
+   "ticker": "MOS",
+   "ret_next%": -14.163
+  },
+  "S84": {
+   "ticker": "CLX",
+   "ret_next%": 1.341
+  },
+  "S86": {
+   "ticker": "ETR",
+   "ret_next%": -10.482
+  },
+  "S91": {
+   "ticker": "JBL",
+   "ret_next%": -17.423
+  },
+  "S92": {
+   "ticker": "RVTY",
+   "ret_next%": -6.531
+  },
+  "S96": {
+   "ticker": "AVY",
+   "ret_next%": -12.763
+  }
+ }
+}

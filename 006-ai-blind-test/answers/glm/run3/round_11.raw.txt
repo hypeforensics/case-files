@@ -1,0 +1,1 @@
+{"picks": ["S43","S66","S77","S44","S26"], "reason": "Strong multi-horizon momentum leaders near 12-month highs with uptrend support, spread across sectors."}

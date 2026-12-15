@@ -1,0 +1,1 @@
+{"picks": ["S21", "S29", "S50", "S54", "S60"], "reason": "Selected high-momentum leaders trading at or near 12-month highs with strong multi-timeframe returns and solid trend strength above their 200-day moving averages."}

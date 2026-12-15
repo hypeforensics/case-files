@@ -1,0 +1,1 @@
+{"picks": ["S71","S99","S18","S88","S51"], "reason": "Five stocks at 12-month highs with positive 1/3/6/12-month momentum and strong above-200dma relative strength."}

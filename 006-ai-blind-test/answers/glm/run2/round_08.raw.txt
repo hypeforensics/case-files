@@ -1,0 +1,1 @@
+{"picks": ["S35","S22","S67","S86","S29"], "reason": "Strongest multi-horizon momentum leaders at or near 52-week highs in a bull-trend market, where recent strength most likely persists over the next month."}

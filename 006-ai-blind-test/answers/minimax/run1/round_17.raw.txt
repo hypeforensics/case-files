@@ -1,0 +1,1 @@
+{"picks": ["S09", "S10", "S47", "S33", "S07"], "reason": "All five show positive momentum across every timeframe, trade above their 200DMAs, and sit near 52-week highs, favoring continued leadership over one month."}

@@ -1,0 +1,1 @@
+{"picks": ["S95","S41","S09","S33","S18"], "reason": "Selecting the strongest multi-horizon momentum leaders trading at or near 12-month highs in a rising market to maximize one-month continuation gains."}

@@ -1,0 +1,1 @@
+{"picks": ["S09","S10","S47","S07","S85"], "reason": "Strongest momentum and uptrends vs 200dma (S09, S10, S47, S07, S85) in a weak market."}

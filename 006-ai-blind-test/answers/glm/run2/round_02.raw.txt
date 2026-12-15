@@ -1,0 +1,1 @@
+{"picks": ["S50","S54","S12","S21","S46"], "reason": "These five combine the strongest 1-month momentum with multi-month uptrends, low drawdowns from highs, and positions above their 200-day moving averages, maximizing trend-continuation odds."}

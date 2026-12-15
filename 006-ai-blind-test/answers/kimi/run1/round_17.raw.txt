@@ -1,0 +1,1 @@
+{"picks":["S07","S09","S10","S29","S47"],"reason":"Strong multi-horizon momentum and relative strength, with S29 adding low-volatility defensive exposure."}

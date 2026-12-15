@@ -1,0 +1,1 @@
+{"picks": ["S60", "S81", "S35", "S88", "S30"], "reason": "Selected high-momentum leaders showing strong relative strength and near 52-week highs during a market pullback."}

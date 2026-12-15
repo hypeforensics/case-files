@@ -1,0 +1,1 @@
+{"picks": ["S88", "S77", "S13", "S18", "S41"], "reason": "Selected top relative strength leaders trading above their 200-day moving averages with positive momentum and shallow drawdowns during market weakness."}

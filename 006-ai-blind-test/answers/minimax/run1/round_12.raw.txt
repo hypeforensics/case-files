@@ -1,0 +1,1 @@
+{"picks": ["S50", "S98", "S51", "S74", "S34"], "reason": "These screen strongest on positive 3-12 month momentum, trading above their 200-day averages and near 12-month highs despite the weak index."}

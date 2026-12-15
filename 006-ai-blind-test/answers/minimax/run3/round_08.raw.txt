@@ -1,0 +1,1 @@
+{"picks": ["S35", "S22", "S86", "S67", "S49"], "reason": "Strong recent momentum with multi-month trend confirmation, near 52-week highs, and above 200-day moving averages."}
