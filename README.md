@@ -14,6 +14,8 @@ We take a viral claim (an AI tool, a trading indicator, a "90% win rate" strateg
 | 002 | Viral AI trading bots: Claude's "$102K month", ChatGPT's "88% win rate", copy-paste arbitrage bots | 24-month blind Claude test; 6,056 BTC trades on 718,386 candles: **-99.97% after costs** | INSUFFICIENT EVIDENCE · OVERHYPED · OVERHYPED · EMPTY PROMISE | [`002-ai-trading-bots`](002-ai-trading-bots) |
 | 003 | "Buy at RSI 30, sell at 70" and the "91% win rate" Triple RSI | 20 markets, 2010–2026, 314 trades: **84% win rate, beat buy and hold in 2 of 20** | OVERHYPED · OVERHYPED | [`003-rsi-30-70`](003-rsi-30-70) |
 | 004 | Paul Tudor Jones' 200-day rule, the golden cross and the "$100 → $5 million" 10-month rule | 20 markets, 2010–2026, plus the S&P 500 since 1993: **beat buy and hold in 2 of 20, smaller worst fall in 19 of 20** | HALF TRUE | [`004-golden-cross`](004-golden-cross) |
+| 005 | YouTube's 10 most viral trading strategies (~14M views combined) | Same 20 markets and rules for all ten, 2011–2026: **beat buy and hold in 20 of 200 tests** | OVERHYPED | [`005-viral-strategies`](005-viral-strategies) |
+| 006 | "Free AI picks stocks and makes money" | 6 free AI models, 24 blind months (2016–2025), 3 runs each, vs a monkey and the S&P 500: **all 6 made money, 0 of 6 beat the S&P 500** | OVERHYPED | [`006-ai-blind-test`](006-ai-blind-test) |
 
 ## How we test
 - **Real costs:** commission and slippage are included in every trade.
