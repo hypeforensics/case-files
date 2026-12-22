@@ -1,0 +1,73 @@
+{
+  "gemini_and_glm_next_open_no_fee": {
+    "final": 64192.18,
+    "ret_pct": 541.92,
+    "trades": 41,
+    "wins": 18,
+    "win_rate_pct": 43.9
+  },
+  "check1_deepseek_starts_red_same_close": {
+    "final": 49532.06,
+    "ret_pct": 395.32,
+    "trades": 42,
+    "wins": 18,
+    "win_rate_pct": 42.86
+  },
+  "check1_deepseek_line56_changed": {
+    "final": 64398.92,
+    "ret_pct": 543.99,
+    "trades": 41,
+    "wins": 18,
+    "win_rate_pct": 43.9
+  },
+  "check3_fee_0.1pct_per_side": {
+    "final": 59136.03,
+    "ret_pct": 491.36,
+    "trades": 41,
+    "wins": 18,
+    "win_rate_pct": 43.9
+  },
+  "check3_fee_0.25pct_per_side": {
+    "final": 52280.57,
+    "ret_pct": 422.81,
+    "trades": 41,
+    "wins": 18,
+    "win_rate_pct": 43.9
+  },
+  "check4_buy_and_hold_pct": 540.75,
+  "check4_buy_and_hold_with_fee_pct": 539.47,
+  "years_with_0.1pct_fee": {
+    "2018": {
+      "strategy": -28.41,
+      "buy_hold": -72.56
+    },
+    "2019": {
+      "strategy": 103.25,
+      "buy_hold": 92.2
+    },
+    "2020": {
+      "strategy": 262.09,
+      "buy_hold": 303.16
+    },
+    "2021": {
+      "strategy": 16.42,
+      "buy_hold": 59.67
+    },
+    "2022": {
+      "strategy": -35.53,
+      "buy_hold": -64.27
+    },
+    "2023": {
+      "strategy": 63.02,
+      "buy_hold": 155.42
+    },
+    "2024": {
+      "strategy": 32.27,
+      "buy_hold": 121.05
+    },
+    "2025": {
+      "strategy": -30.65,
+      "buy_hold": -5.45
+    }
+  }
+}
