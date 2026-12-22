@@ -16,6 +16,7 @@ We take a viral claim (an AI tool, a trading indicator, a "90% win rate" strateg
 | 004 | Paul Tudor Jones' 200-day rule, the golden cross and the "$100 → $5 million" 10-month rule | 20 markets, 2010–2026, plus the S&P 500 since 1993: **beat buy and hold in 2 of 20, smaller worst fall in 19 of 20** | HALF TRUE | [`004-golden-cross`](004-golden-cross) |
 | 005 | YouTube's 10 most viral trading strategies (~14M views combined) | Same 20 markets and rules for all ten, 2011–2026: **beat buy and hold in 20 of 200 tests** | OVERHYPED | [`005-viral-strategies`](005-viral-strategies) |
 | 006 | "Free AI picks stocks and makes money" | 6 free AI models, 24 blind months (2016–2025), 3 runs each, vs a monkey and the S&P 500: **all 6 made money, 0 of 6 beat the S&P 500** | OVERHYPED | [`006-ai-blind-test`](006-ai-blind-test) |
+| 007 | How to backtest any strategy with free AI (example: Supertrend on Bitcoin) | Same prompt to 3 free AIs, scripts run unedited: **+542%, +542%, +395%**; then 5 checks and 20 markets, 2018–2025: **beat buy and hold in 5 of 20, smaller worst fall in 19 of 20** | IT WORKS, BUT NOT HOW YOU THINK | [`007-how-to-backtest`](007-how-to-backtest) |
 
 ## How we test
 - **Real costs:** commission and slippage are included in every trade.
