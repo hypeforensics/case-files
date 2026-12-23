@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Time Machine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="idle">
+<canvas id="cv"></canvas>
+<header>
+  <div class="brand">Time Machine</div>
+  <div class="where"><b id="market">Mystery market</b><span id="clock"></span></div>
+</header>
+<nav id="tools">
+  <div id="tf" class="seg" role="group" aria-label="Candle size"></div>
+  <div id="lay" class="seg" role="group" aria-label="Number of charts"></div>
+  <div id="ind" class="seg" role="group" aria-label="Indicators"></div>
+</nav>
+<div id="ohlc"></div>
+<div id="heads" hidden><div id="h0" class="mh"><div id="f0" class="seg" role="group" aria-label="Candle size, upper chart"></div><div id="m0" class="seg" role="group" aria-label="Market, upper chart"></div></div><div id="h1" class="mh"><div id="f1" class="seg" role="group" aria-label="Candle size, lower chart"></div><div id="m1" class="seg" role="group" aria-label="Market, lower chart"></div></div></div>
+<aside id="desk">
+  <div class="bal"><span>Account</span><strong id="bal">$10,000</strong><em id="day"></em></div>
+  <div id="ticket">
+    <div id="type" class="seg wide" role="group" aria-label="Order type"></div>
+    <div class="row" id="pxRow"><label for="px">Price</label><input id="px" type="number" step="any"><button id="pxNow" class="mini">Now</button></div>
+    <div class="row"><label>Risk</label><div id="riskB" class="seg" role="group" aria-label="Risk per trade"></div></div>
+    <div class="row"><label for="stop">Stop</label><input id="stop" type="range" min="0.5" max="4" step="0.25" value="1.5"><output id="stopO"></output></div>
+    <div class="row"><label for="rr">Target</label><input id="rr" type="range" min="0.5" max="5" step="0.5" value="2"><output id="rrO"></output></div>
+    <dl id="sum"></dl>
+    <div class="deal"><button id="buy" class="up"><b>Buy</b><small id="buyS"></small></button><button id="sell" class="dn"><b>Sell</b><small id="sellS"></small></button></div>
+    <p id="note" role="status"></p>
+  </div>
+  <div id="pos" hidden>
+    <div class="phead"><b id="pSide"></b><span id="pHeld"></span></div>
+    <div class="pnl"><strong id="pUsd"></strong><span id="pR"></span></div>
+    <div id="gauge"><i></i><b></b></div>
+    <dl id="pInfo"></dl>
+    <div class="three"><button id="be">Break-even</button><button id="half">Close half</button></div>
+    <button id="close" class="flat">Close trade</button>
+  </div>
+  <div id="wait" hidden><p id="wTxt"></p><button id="cancel" class="flat">Cancel order</button></div>
+  <div id="log"></div>
+</aside>
+<footer id="bar">
+  <button id="play" class="play" aria-label="Play or pause"><svg viewBox="0 0 24 24"><path id="playI" d="M7 4l13 8-13 8z"/></svg></button>
+  <button id="one" class="ghost" aria-label="One candle forward"><svg viewBox="0 0 24 24"><path d="M5 5l10 7-10 7zM17 5h2.5v14H17z"/></svg></button>
+  <div id="speed" role="group" aria-label="Speed"></div>
+  <div id="track"><i id="fill"></i><div id="dots"></div><b id="knob"></b></div>
+  <button id="clean" class="ghost" aria-label="Hide or show the panels" title="Hide the panels (C)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5v2H6v3zM15 4h5v5h-2V6h-3zM4 15h2v3h3v2H4zM18 15h2v5h-5v-2h3z"/></svg></button>
+  <button id="reveal" class="reveal">Reveal the date</button>
+</footer>
+<section id="title" aria-live="polite"><h1 id="tDate"></h1><p id="tSub"></p></section>
+<section id="card" hidden>
+  <h2 id="cHead"></h2>
+  <dl id="cStats"></dl>
+  <h3>You against 1,000 coin flips</h3>
+  <canvas id="hist"></canvas>
+  <p id="cLine"></p>
+  <p id="cLife"></p>
+  <p id="cMk"></p>
+  <div class="cbtn"><button id="again" class="play2">New mystery</button><button id="hide" class="ghost2">See the chart</button></div>
+</section>
+<section id="intro">
+  <div>
+    <h1>You are somewhere in the past.</h1>
+    <p>A real market on a real day. The name, the price and the date are hidden. Trade it candle by candle, then find out where you were.</p>
+    <div class="cbtn"><button id="goR" class="play2">Any day</button><button id="goF" class="ghost2">A famous day</button></div>
+    <p class="fine" id="msg">Real prices from Binance. No account, no real money.</p>
+  </div>
+</section>
+<script src="engine.js"></script><script src="app.js"></script>
+</body>
+</html>

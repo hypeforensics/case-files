@@ -1,0 +1,79 @@
+{
+ "candles": 3670894,
+ "from": "2016-01-03 17:00:00",
+ "to": "2025-12-31 16:57:00",
+ "runs": {
+  "tp10_sl110_spread1": {
+   "flippers": 1000,
+   "win_rate_avg": 90.97,
+   "win_rate_min": 89.95,
+   "win_rate_max": 91.96,
+   "trades_avg": 5813.3,
+   "pips_avg": -5100.7,
+   "pips_median": -5113.2,
+   "pips_best": 1825.1,
+   "pips_worst": -11598.6,
+   "ended_in_profit": 9,
+   "longest_win_streak_avg": 70.0,
+   "longest_win_streak_max": 132
+  },
+  "tp10_sl110_spread0": {
+   "flippers": 1000,
+   "win_rate_avg": 91.8,
+   "win_rate_min": 90.85,
+   "win_rate_max": 92.68,
+   "trades_avg": 6336.0,
+   "pips_avg": 818.1,
+   "pips_median": 871.5,
+   "pips_best": 7862.6,
+   "pips_worst": -6031.6,
+   "ended_in_profit": 643,
+   "longest_win_streak_avg": 76.5,
+   "longest_win_streak_max": 143
+  },
+  "tp10_sl10_spread1": {
+   "flippers": 1000,
+   "win_rate_avg": 44.89,
+   "win_rate_min": 44.26,
+   "win_rate_max": 45.61,
+   "trades_avg": 63566.6,
+   "pips_avg": -67211.9,
+   "pips_median": -67239.4,
+   "pips_best": -57582.0,
+   "pips_worst": -75358.4,
+   "ended_in_profit": 0,
+   "longest_win_streak_avg": 13.2,
+   "longest_win_streak_max": 20
+  },
+  "tp110_sl10_spread1": {
+   "flippers": 1000,
+   "win_rate_avg": 7.34,
+   "win_rate_min": 6.37,
+   "win_rate_max": 8.52,
+   "trades_avg": 6974.7,
+   "pips_avg": -9114.7,
+   "pips_median": -9071.5,
+   "pips_best": 1058.6,
+   "pips_worst": -18697.9,
+   "ended_in_profit": 1,
+   "longest_win_streak_avg": 3.1,
+   "longest_win_streak_max": 5
+  }
+ },
+ "one_flipper_seed7": {
+  "trades": 5735,
+  "wins": 5216,
+  "win_rate": 90.95,
+  "pips": -5232.5,
+  "first_losses_at": [
+   3,
+   22,
+   97,
+   100,
+   106,
+   129,
+   138,
+   139
+  ]
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "S&P 1929": {
+  "keep buying every month": {
+   "months": 1168,
+   "dark": 102,
+   "first_back_after_loss": "1930-03",
+   "last_below": "1943-01",
+   "worst": -66.2,
+   "now": 17714.5
+  },
+  "spread over 12 months": {
+   "months": 1168,
+   "dark": 262,
+   "first_back_after_loss": "1930-03",
+   "last_below": "1951-11",
+   "worst": -80.8,
+   "now": 31581.2
+  },
+  "spread over 60 months": {
+   "months": 1168,
+   "dark": 90,
+   "first_back_after_loss": "1930-03",
+   "last_below": "1942-12",
+   "worst": -66.2,
+   "now": 70629.5
+  }
+ },
+ "S&P 2000": {
+  "keep buying every month": {
+   "months": 322,
+   "dark": 68,
+   "first_back_after_loss": "2000-08",
+   "last_below": "2011-09",
+   "worst": -37.1,
+   "now": 327.3
+  },
+  "spread over 12 months": {
+   "months": 322,
+   "dark": 134,
+   "first_back_after_loss": "2000-08",
+   "last_below": "2012-07",
+   "worst": -47.7,
+   "now": 421.3
+  },
+  "spread over 60 months": {
+   "months": 322,
+   "dark": 64,
+   "first_back_after_loss": "2000-08",
+   "last_below": "2010-08",
+   "worst": -33.6,
+   "now": 561.7
+  }
+ },
+ "Nasdaq 2000": {
+  "keep buying every month": {
+   "months": 322,
+   "dark": 55,
+   "first_back_after_loss": "2000-08",
+   "last_below": "2009-08",
+   "worst": -43.7,
+   "now": 621.4
+  },
+  "spread over 12 months": {
+   "months": 322,
+   "dark": 155,
+   "first_back_after_loss": "2000-08",
+   "last_below": "2013-02",
+   "worst": -64.0,
+   "now": 661.3
+  },
+  "spread over 60 months": {
+   "months": 322,
+   "dark": 53,
+   "first_back_after_loss": "2000-08",
+   "last_below": "2009-06",
+   "worst": -43.7,
+   "now": 1197.7
+  }
+ },
+ "Nikkei 1989": {
+  "keep buying every month": {
+   "months": 444,
+   "dark": 246,
+   "first_back_after_loss": "1996-01",
+   "last_below": "2013-08",
+   "worst": -52.7,
+   "now": 278.2
+  },
+  "spread over 12 months": {
+   "months": 444,
+   "dark": 398,
+   "first_back_after_loss": "2021-03",
+   "last_below": "2023-04",
+   "worst": -74.0,
+   "now": 111.3
+  },
+  "spread over 60 months": {
+   "months": 444,
+   "dark": 339,
+   "first_back_after_loss": "1996-04",
+   "last_below": "2020-04",
+   "worst": -64.7,
+   "now": 187.0
+  }
+ },
+ "Bitcoin 2017": {
+  "keep buying every month": {
+   "months": 109,
+   "dark": 18,
+   "first_back_after_loss": "2019-05",
+   "last_below": "2020-03",
+   "worst": -46.4,
+   "now": 181.9
+  },
+  "spread over 12 months": {
+   "months": 109,
+   "dark": 19,
+   "first_back_after_loss": "2019-05",
+   "last_below": "2020-03",
+   "worst": -53.5,
+   "now": 530.2
+  },
+  "spread over 60 months": {
+   "months": 109,
+   "dark": 18,
+   "first_back_after_loss": "2019-05",
+   "last_below": "2020-03",
+   "worst": -46.4,
+   "now": 337.3
+  }
+ },
+ "Bitcoin 2021": {
+  "keep buying every month": {
+   "months": 62,
+   "dark": 17,
+   "first_back_after_loss": "2023-03",
+   "last_below": "2023-08",
+   "worst": -46.6,
+   "now": 7.7
+  },
+  "spread over 12 months": {
+   "months": 62,
+   "dark": 22,
+   "first_back_after_loss": "2023-06",
+   "last_below": "2023-09",
+   "worst": -46.6,
+   "now": 59.6
+  },
+  "spread over 60 months": {
+   "months": 62,
+   "dark": 17,
+   "first_back_after_loss": "2023-03",
+   "last_below": "2023-08",
+   "worst": -46.6,
+   "now": 8.3
+  }
+ },
+ "Bitcoin 2025": {
+  "keep buying every month": {
+   "months": 15,
+   "dark": 12,
+   "first_back_after_loss": "2026-08",
+   "last_below": "2026-12",
+   "worst": -35.0,
+   "now": -35.0
+  },
+  "spread over 12 months": {
+   "months": 15,
+   "dark": 12,
+   "first_back_after_loss": "2026-08",
+   "last_below": "2026-12",
+   "worst": -38.7,
+   "now": -38.7
+  },
+  "spread over 60 months": {
+   "months": 15,
+   "dark": 12,
+   "first_back_after_loss": "2026-08",
+   "last_below": "2026-12",
+   "worst": -35.0,
+   "now": -35.0
+  }
+ }
+}

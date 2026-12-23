@@ -1,0 +1,109 @@
+{
+ "with_spread": {
+  "before_2010_to_video": {
+   "trades": 1391,
+   "win_rate": 38.7,
+   "sum_r": -49.0,
+   "ret_1pct_risk": -44.8,
+   "max_dd": -68.7
+  },
+  "after_video": {
+   "trades": 548,
+   "win_rate": 38.9,
+   "sum_r": -18.4,
+   "ret_1pct_risk": -20.2,
+   "max_dd": -28.1
+  },
+  "nine_months_before_video": {
+   "trades": 89,
+   "win_rate": 43.8,
+   "sum_r": 8.1,
+   "ret_1pct_risk": 7.7,
+   "max_dd": -7.9
+  },
+  "same_length_after": {
+   "trades": 83,
+   "win_rate": 37.3,
+   "sum_r": -5.5,
+   "ret_1pct_risk": -5.9,
+   "max_dd": -9.7
+  }
+ },
+ "no_spread": {
+  "before_2010_to_video": {
+   "trades": 1400,
+   "win_rate": 39.9,
+   "sum_r": -7.9,
+   "ret_1pct_risk": -16.8,
+   "max_dd": -58.5
+  },
+  "after_video": {
+   "trades": 552,
+   "win_rate": 40.4,
+   "sum_r": 3.5,
+   "ret_1pct_risk": -0.6,
+   "max_dd": -23.0
+  },
+  "nine_months_before_video": {
+   "trades": 89,
+   "win_rate": 46.1,
+   "sum_r": 13.1,
+   "ret_1pct_risk": 13.2,
+   "max_dd": -7.3
+  },
+  "same_length_after": {
+   "trades": 84,
+   "win_rate": 39.3,
+   "sum_r": -1.5,
+   "ret_1pct_risk": -2.1,
+   "max_dd": -9.7
+  }
+ },
+ "copier": {
+  "start": 10000,
+  "end": 7981.35,
+  "peak": 10371.71,
+  "low": 7455.84,
+  "low_date": "2025-10-14",
+  "trades": 548
+ },
+ "nine_month_windows": {
+  "count": 182,
+  "profitable": 61,
+  "top5": [
+   [
+    "2019-11-01",
+    33.88,
+    100,
+    52.0
+   ],
+   [
+    "2019-08-01",
+    27.42,
+    95,
+    50.5
+   ],
+   [
+    "2019-09-01",
+    26.75,
+    98,
+    50.0
+   ],
+   [
+    "2019-10-01",
+    25.49,
+    99,
+    49.5
+   ],
+   [
+    "2019-06-01",
+    24.28,
+    95,
+    49.5
+   ]
+  ],
+  "rank_of_2020-07": 33,
+  "median_ret_pct": -4.279999999999999,
+  "win_56_or_more": 0
+ }
+}
